@@ -1,0 +1,1687 @@
+1
+00:00:01,500 --> 00:00:05,930
+I am currently having trouble distinguishing between the different time frames.
+
+2
+00:00:05,930 --> 00:00:08,835
+In the example, high time frame 2 and 4,
+
+3
+00:00:08,835 --> 00:00:12,505
+so I am waiting for the low time frame F2 to then identify the 2.
+
+4
+00:00:12,505 --> 00:00:14,350
+The question about the chart is,
+
+5
+00:00:14,350 --> 00:00:16,820
+is the F2 correct?
+
+6
+00:00:21,430 --> 00:00:24,245
+No, it is not.
+
+7
+00:00:24,245 --> 00:00:29,520
+I would say the F2 in this case would be sitting right... that's an equal level,
+
+8
+00:00:29,520 --> 00:00:31,070
+so it needs to...
+
+9
+00:00:31,070 --> 00:00:33,055
+And since that is an equal level right here,
+
+10
+00:00:33,055 --> 00:00:37,100
+that is the 2 that runs up and that runs lower.
+
+11
+00:00:37,100 --> 00:00:41,745
+That is also not a 2 because this breathing did not sweep that low as a continuation.
+
+12
+00:00:41,745 --> 00:00:43,610
+So therefore this is not a 2,
+
+13
+00:00:43,610 --> 00:00:44,570
+this is not a 1.
+
+14
+00:00:44,570 --> 00:00:46,885
+That is the 2 that fails right here.
+
+15
+00:00:46,885 --> 00:00:53,690
+And then you look for the next sequence which should be right around here... that is the 2
+
+16
+00:00:53,690 --> 00:00:55,310
+to go lower, okay?
+
+17
+00:00:56,570 --> 00:00:58,950
+So the 2 is actually sitting right here.
+
+18
+00:01:01,070 --> 00:01:02,025
+And when we run that,
+
+19
+00:01:02,025 --> 00:01:07,030
+too, that's when it's subjectively failed and then continue lower to find that new 2 that
+
+20
+00:01:07,030 --> 00:01:08,160
+sits here, so to say,
+
+21
+00:01:08,160 --> 00:01:08,590
+okay?
+
+22
+00:01:13,270 --> 00:01:14,460
+And a general question.
+
+23
+00:01:14,460 --> 00:01:18,110
+How far apart can the timeframes be for the trend reversal,
+
+24
+00:01:18,110 --> 00:01:18,660
+i.e.
+
+25
+00:01:18,660 --> 00:01:21,355
+F2 or 4.5, to be valid?
+
+26
+00:01:21,355 --> 00:01:23,920
+You'll go over that later on in the upcoming weeks,
+
+27
+00:01:23,920 --> 00:01:24,825
+so don't worry about that,
+
+28
+00:01:24,825 --> 00:01:25,590
+Lewis, okay?
+
+29
+00:01:27,170 --> 00:01:29,890
+I don't know if Lewis... I don't know if Lewis is here.
+
+30
+00:01:29,890 --> 00:01:30,650
+He's here on clearance.
+
+31
+00:01:35,050 --> 00:01:36,500
+Good, the next question.
+
+32
+00:01:36,500 --> 00:01:37,490
+The sequence.
+
+33
+00:01:40,770 --> 00:01:41,650
+Look at this.
+
+34
+00:01:43,190 --> 00:01:44,050
+We got a...
+
+35
+00:01:45,370 --> 00:01:46,715
+point of view, even.
+
+36
+00:01:46,715 --> 00:01:47,250
+Look at that.
+
+37
+00:01:48,390 --> 00:01:50,680
+I know... I don't know if that's an upgrade or not,
+
+38
+00:01:50,680 --> 00:01:51,270
+but...
+
+39
+00:01:53,090 --> 00:01:57,170
+If 3 runs itself, does it begin...
+
+40
+00:01:57,170 --> 00:01:59,785
+Does it begin the sequence all over again?
+
+41
+00:01:59,785 --> 00:02:01,115
+If 3 runs itself?
+
+42
+00:02:01,115 --> 00:02:02,810
+Yes, you do.
+
+43
+00:02:02,810 --> 00:02:05,040
+So that's a P2 running into this,
+
+44
+00:02:05,040 --> 00:02:06,485
+making this a 2, right?
+
+45
+00:02:06,485 --> 00:02:09,720
+So being that is the 2.
+
+46
+00:02:09,720 --> 00:02:12,155
+We run ourselves here.
+
+47
+00:02:12,155 --> 00:02:15,170
+So the next sequence would be looking for a long,
+
+48
+00:02:15,170 --> 00:02:16,990
+which should be somewhere around here,
+
+49
+00:02:16,990 --> 00:02:17,945
+basically.
+
+50
+00:02:17,945 --> 00:02:20,560
+So you would look for the next sequence to go long,
+
+51
+00:02:20,560 --> 00:02:22,010
+because when 3 runs itself,
+
+52
+00:02:22,010 --> 00:02:26,730
+it's an inefficient sequence putting that as an shit-show level to target later on.
+
+53
+00:02:27,790 --> 00:02:28,270
+Okay?
+
+54
+00:02:33,930 --> 00:02:34,985
+Thanks for the answer there,
+
+55
+00:02:34,985 --> 00:02:35,510
+Joey, as well.
+
+56
+00:02:38,950 --> 00:02:39,970
+Am I doing this right?
+
+57
+00:02:42,410 --> 00:02:43,665
+Ni hao.
+
+58
+00:02:43,665 --> 00:02:47,875
+I'm not seeing a lot of 4-5s when the 4-5 doesn't run the 3,
+
+59
+00:02:47,875 --> 00:02:48,935
+but sweeps the 2.
+
+60
+00:02:48,935 --> 00:02:50,635
+What should I... what should it be called?
+
+61
+00:02:50,635 --> 00:02:54,430
+Is this a restart of a new sequence to the opposing side?
+
+62
+00:02:54,430 --> 00:02:55,610
+When it's not...
+
+63
+00:02:56,870 --> 00:02:57,975
+an inefficient sequence,
+
+64
+00:02:57,975 --> 00:03:00,555
+do you restart the 1 and the 2 as a 7?
+
+65
+00:03:00,555 --> 00:03:01,645
+Can 2 go directly?
+
+66
+00:03:01,645 --> 00:03:02,630
+The question is this,
+
+67
+00:03:02,630 --> 00:03:03,105
+really.
+
+68
+00:03:03,105 --> 00:03:04,310
+You are in week 1.
+
+69
+00:03:06,190 --> 00:03:06,950
+No?
+
+70
+00:03:06,950 --> 00:03:08,170
+Week 2, maybe?
+
+71
+00:03:08,170 --> 00:03:09,170
+Ni hao, are you here?
+
+72
+00:03:11,350 --> 00:03:12,350
+Not even here.
+
+73
+00:03:12,350 --> 00:03:14,245
+Well, this is a week 1,
+
+74
+00:03:14,245 --> 00:03:14,985
+right?
+
+75
+00:03:14,985 --> 00:03:20,455
+So you guys continue to chat forward in that very long conversation.
+
+76
+00:03:20,455 --> 00:03:22,505
+So it looks like this is May 1st.
+
+77
+00:03:22,505 --> 00:03:25,270
+This is the 6th of May.
+
+78
+00:03:25,270 --> 00:03:27,490
+Just worked on some sequences today.
+
+79
+00:03:27,490 --> 00:03:30,355
+If you could take a look and let me know where I went wrong.
+
+80
+00:03:30,355 --> 00:03:33,970
+I'm not understanding the counting just yet.
+
+81
+00:03:33,970 --> 00:03:35,390
+I don't understand the starting point.
+
+82
+00:03:37,550 --> 00:03:39,795
+You should understand the breathing rooms,
+
+83
+00:03:39,795 --> 00:03:41,130
+again, because what we were...
+
+84
+00:03:41,130 --> 00:03:42,710
+what I'm noticing here is this.
+
+85
+00:03:44,630 --> 00:03:45,850
+You are, for example,
+
+86
+00:03:45,850 --> 00:03:49,590
+in here noticing this is the 1 and this is the 2.
+
+87
+00:03:49,590 --> 00:03:51,920
+But we never swept a breathing room.
+
+88
+00:03:51,920 --> 00:04:00,230
+For example, here, that's the breathing room for that 2 to 4 to run up into that 3.
+
+89
+00:04:02,130 --> 00:04:04,950
+And so you really need to make sure that...
+
+90
+00:04:04,950 --> 00:04:07,010
+The breathing room continues.
+
+91
+00:04:07,010 --> 00:04:09,730
+Not just does this and go lower.
+
+92
+00:04:09,730 --> 00:04:12,060
+That can't be a 2 to run higher.
+
+93
+00:04:12,060 --> 00:04:17,030
+And this should literally put chills down the spines of the people that understand the
+
+94
+00:04:17,030 --> 00:04:17,945
+shitshow sequence.
+
+95
+00:04:17,945 --> 00:04:20,655
+Because when you are looking at this from this perspective,
+
+96
+00:04:20,655 --> 00:04:22,285
+that can't be a 2.
+
+97
+00:04:22,285 --> 00:04:23,830
+Or is it just me by the way?
+
+98
+00:04:25,470 --> 00:04:28,875
+Does it give you chills down your spine when you see a 2?
+
+99
+00:04:28,875 --> 00:04:32,650
+That looks like this and somebody is putting a 2 here and go up?
+
+100
+00:04:34,030 --> 00:04:35,450
+Because I get like...
+
+101
+00:04:37,130 --> 00:04:40,380
+It's like... it doesn't feel right in my body.
+
+102
+00:04:40,380 --> 00:04:41,485
+Or is it just me?
+
+103
+00:04:41,485 --> 00:04:41,870
+No?
+
+104
+00:04:52,520 --> 00:04:54,680
+I did that mistake plenty of times at the beginning.
+
+105
+00:04:54,680 --> 00:04:55,520
+Yeah, yeah, yeah.
+
+106
+00:04:55,520 --> 00:04:59,810
+It might just be me that explains things in a bad way.
+
+107
+00:04:59,810 --> 00:05:00,740
+It might just be me.
+
+108
+00:05:04,650 --> 00:05:06,250
+But this makes me, you know...
+
+109
+00:05:07,750 --> 00:05:09,490
+Sort of tingles inside my bones.
+
+110
+00:05:13,550 --> 00:05:15,485
+But it's important that the breathing room continues.
+
+111
+00:05:15,485 --> 00:05:19,985
+Therefore that can't be a 2 because it never swept a breathing room.
+
+112
+00:05:19,985 --> 00:05:21,155
+Right?
+
+113
+00:05:21,155 --> 00:05:24,975
+This can't necessarily be a 2 because it just went up,
+
+114
+00:05:24,975 --> 00:05:26,530
+did not sweep a breathing room and continued.
+
+115
+00:05:28,610 --> 00:05:33,880
+This in here, now you are sort of putting a failed 2 in here to run here.
+
+116
+00:05:33,880 --> 00:05:35,105
+That sort of makes sense.
+
+117
+00:05:35,105 --> 00:05:39,005
+But that should not be... well this one should be regarding this.
+
+118
+00:05:39,005 --> 00:05:42,130
+So you have a 2 here as well that runs towards...
+
+119
+00:05:43,250 --> 00:05:45,295
+Well that can't be the 3.
+
+120
+00:05:45,295 --> 00:05:47,200
+You have a big 2 here because the breathing goes up,
+
+121
+00:05:47,200 --> 00:05:48,870
+down, up, sweep it.
+
+122
+00:05:50,330 --> 00:05:53,050
+Then you have... this is actually the failed 2 by the way.
+
+123
+00:05:53,050 --> 00:05:54,005
+Right here.
+
+124
+00:05:54,005 --> 00:05:57,650
+This is the new 2 inside the 2 to run higher.
+
+125
+00:05:57,650 --> 00:06:01,125
+And you have even another opportunity in here to get another 2.
+
+126
+00:06:01,125 --> 00:06:03,195
+A 2 inside the 2 inside the 2 essentially.
+
+127
+00:06:03,195 --> 00:06:04,025
+To run higher.
+
+128
+00:06:04,025 --> 00:06:06,030
+To sweep this high of the 1.
+
+129
+00:06:07,290 --> 00:06:07,730
+Okay?
+
+130
+00:06:10,690 --> 00:06:12,050
+That's what I would say in this case.
+
+131
+00:06:36,210 --> 00:06:37,130
+Let's see...
+
+132
+00:06:42,470 --> 00:06:43,035
+Alright.
+
+133
+00:06:43,035 --> 00:06:45,220
+I think that's actually all the questions.
+
+134
+00:06:45,220 --> 00:06:46,090
+Imagine that.
+
+135
+00:06:47,750 --> 00:06:48,890
+That's all the questions.
+
+136
+00:06:53,290 --> 00:06:55,355
+Do you guys have anything else to add?
+
+137
+00:06:55,355 --> 00:06:58,850
+This might be a record in terms of how fast you went over things.
+
+138
+00:06:58,850 --> 00:07:00,690
+It was literally 3 questions.
+
+139
+00:07:11,260 --> 00:07:12,455
+We usually have, you know,
+
+140
+00:07:12,455 --> 00:07:17,760
+1 hour, 2 hours of material that we have to go over.
+
+141
+00:07:18,980 --> 00:07:20,855
+By the way, I will say this as well.
+
+142
+00:07:20,855 --> 00:07:23,780
+If we have less and less questions,
+
+143
+00:07:23,780 --> 00:07:25,500
+we're just going to take away the,
+
+144
+00:07:25,500 --> 00:07:31,060
+so to say, Monday 3 live that we hold and just have it on Friday instead and just run over
+
+145
+00:07:31,060 --> 00:07:32,020
+the questions.
+
+146
+00:07:32,020 --> 00:07:35,200
+We've had an extra input of the Wednesdays,
+
+147
+00:07:35,200 --> 00:07:36,040
+meaning Monday 3.
+
+148
+00:07:36,040 --> 00:07:40,050
+Just simply because it has been so many questions recently.
+
+149
+00:07:40,050 --> 00:07:41,955
+And now it's slowing down a whole lot.
+
+150
+00:07:41,955 --> 00:07:42,840
+So we're going to have...
+
+151
+00:07:42,840 --> 00:07:44,760
+We might not have...
+
+152
+00:07:44,760 --> 00:07:46,770
+Depending on how many questions that come in,
+
+153
+00:07:46,770 --> 00:07:47,265
+so to say.
+
+154
+00:07:47,265 --> 00:07:47,660
+Okay?
+
+155
+00:07:49,560 --> 00:07:52,360
+And then just have the Monday 5 one instead.
+
+156
+00:07:53,400 --> 00:07:55,360
+And make that a bit longer.
+
+157
+00:07:55,360 --> 00:07:57,780
+I think that's reasonable.
+
+158
+00:07:57,780 --> 00:07:58,620
+In my opinion.
+
+159
+00:08:12,500 --> 00:08:15,010
+I can also tell you some good news,
+
+160
+00:08:15,010 --> 00:08:15,420
+by the way.
+
+161
+00:08:16,600 --> 00:08:21,750
+We are also working on perfecting the 6-week program even better now.
+
+162
+00:08:21,750 --> 00:08:23,395
+We're making it stronger,
+
+163
+00:08:23,395 --> 00:08:24,055
+making it better.
+
+164
+00:08:24,055 --> 00:08:28,565
+I'm sitting and working with other shitshow traders to create something even better.
+
+165
+00:08:28,565 --> 00:08:29,890
+If that's even possible.
+
+166
+00:08:29,890 --> 00:08:30,965
+Well, it is possible.
+
+167
+00:08:30,965 --> 00:08:35,765
+Because my microphone basically sucks ass in the 6-week program.
+
+168
+00:08:35,765 --> 00:08:37,335
+So now...
+
+169
+00:08:37,335 --> 00:08:38,805
+Way crispier sound.
+
+170
+00:08:38,805 --> 00:08:40,120
+Imagine that, right?
+
+171
+00:08:40,120 --> 00:08:41,405
+What a celebration.
+
+172
+00:08:41,405 --> 00:08:45,140
+But also explaining it in a different manner and actually making it...
+
+173
+00:08:45,140 --> 00:08:46,545
+Boiling it down into 4 weeks.
+
+174
+00:08:46,545 --> 00:08:48,000
+More efficient.
+
+175
+00:08:48,000 --> 00:08:49,785
+Same information.
+
+176
+00:08:49,785 --> 00:08:50,975
+Better explained.
+
+177
+00:08:50,975 --> 00:08:51,760
+More charts.
+
+178
+00:08:53,260 --> 00:08:54,100
+The good stuff.
+
+179
+00:08:55,480 --> 00:08:57,560
+So that's a good thing that is coming along.
+
+180
+00:08:57,560 --> 00:09:00,000
+So that's a lot of work regarding that.
+
+181
+00:09:00,000 --> 00:09:00,740
+A lot of work.
+
+182
+00:09:02,000 --> 00:09:04,900
+And I'll give you more information when that is coming up.
+
+183
+00:09:04,900 --> 00:09:05,240
+But...
+
+184
+00:09:07,500 --> 00:09:08,400
+Let me tell you.
+
+185
+00:09:10,580 --> 00:09:12,880
+I'll give you more information when we're coming close to that.
+
+186
+00:09:17,940 --> 00:09:21,640
+We haven't exactly decided how we're going to make sure that the action is going to be
+
+187
+00:09:21,640 --> 00:09:22,090
+given.
+
+188
+00:09:22,090 --> 00:09:22,520
+But...
+
+189
+00:09:24,100 --> 00:09:26,220
+We're working on that since I've put in...
+
+190
+00:09:26,220 --> 00:09:27,700
+I don't know how many hours.
+
+191
+00:09:27,700 --> 00:09:31,665
+It might be a record in terms of how many hours of...
+
+192
+00:09:31,665 --> 00:09:33,575
+Of, so to say, planning,
+
+193
+00:09:33,575 --> 00:09:35,455
+recording, editing.
+
+194
+00:09:35,455 --> 00:09:36,340
+I'm doing all of that.
+
+195
+00:09:37,500 --> 00:09:37,960
+As it's...
+
+196
+00:09:37,960 --> 00:09:39,580
+I want to perfect it really.
+
+197
+00:09:41,260 --> 00:09:43,780
+So I'm going to see how that is...
+
+198
+00:09:43,780 --> 00:09:44,580
+And again...
+
+199
+00:09:44,580 --> 00:09:46,620
+It's not necessarily needed for you guys.
+
+200
+00:09:46,620 --> 00:09:48,525
+You have the same information in 6 weeks.
+
+201
+00:09:48,525 --> 00:09:50,000
+So you're all good.
+
+202
+00:09:52,640 --> 00:09:54,145
+Suck my ass merch.
+
+203
+00:09:54,145 --> 00:09:54,820
+Hey!
+
+204
+00:09:54,820 --> 00:09:57,370
+Who would buy suck my ass merch?
+
+205
+00:09:57,370 --> 00:09:59,255
+I'll literally put Kenny on that shit.
+
+206
+00:09:59,255 --> 00:10:00,200
+I'm not going to do it.
+
+207
+00:10:00,200 --> 00:10:01,895
+He can suck my ass.
+
+208
+00:10:01,895 --> 00:10:03,170
+Hey!
+
+209
+00:10:03,170 --> 00:10:04,550
+Hey!
+
+210
+00:10:04,550 --> 00:10:05,515
+Look at that.
+
+211
+00:10:05,515 --> 00:10:06,780
+You can suck my ass.
+
+212
+00:10:13,760 --> 00:10:15,060
+Yeah, we should have...
+
+213
+00:10:15,060 --> 00:10:16,945
+We should have suck my ass merch,
+
+214
+00:10:16,945 --> 00:10:17,100
+man.
+
+215
+00:10:18,180 --> 00:10:19,820
+They can all suck my ass.
+
+216
+00:10:23,530 --> 00:10:27,195
+I don't know how to enter without it.
+
+217
+00:10:27,195 --> 00:10:28,585
+Umm...
+
+218
+00:10:28,585 --> 00:10:29,590
+Yeah, yeah.
+
+219
+00:10:31,130 --> 00:10:31,980
+Leo.
+
+220
+00:10:31,980 --> 00:10:33,445
+Leo wants that.
+
+221
+00:10:33,445 --> 00:10:36,330
+Leo is desperate for the one-liner merch.
+
+222
+00:10:39,670 --> 00:10:40,550
+Yeah, man.
+
+223
+00:10:40,550 --> 00:10:41,660
+Yeah.
+
+224
+00:10:41,660 --> 00:10:45,770
+But I've been working with a couple of traders.
+
+225
+00:10:48,250 --> 00:10:50,060
+Both profitable.
+
+226
+00:10:50,060 --> 00:10:52,530
+Just finished the program and whatnot.
+
+227
+00:10:52,530 --> 00:10:55,130
+So how to perfect it in a better manner.
+
+228
+00:10:56,970 --> 00:11:01,810
+But we would make some sort of good opportunity for you guys to participate in that if you
+
+229
+00:11:01,810 --> 00:11:02,260
+want to.
+
+230
+00:11:02,260 --> 00:11:03,925
+In which you do not need it.
+
+231
+00:11:03,925 --> 00:11:08,300
+Because you have the same information just explained with a worse microphone.
+
+232
+00:11:08,300 --> 00:11:12,550
+Half the work gets taken away because you now don't have to listen as closely.
+
+233
+00:11:12,550 --> 00:11:14,155
+Might be a bad move though.
+
+234
+00:11:14,155 --> 00:11:16,060
+Because in the six-week program,
+
+235
+00:11:16,060 --> 00:11:21,725
+it's such a shitty mic that everybody has to really focus and listen.
+
+236
+00:11:21,725 --> 00:11:22,475
+It's like, God dang it!
+
+237
+00:11:22,475 --> 00:11:23,085
+Missed a word!
+
+238
+00:11:23,085 --> 00:11:23,580
+Shit!
+
+239
+00:11:23,580 --> 00:11:25,180
+Have to go back.
+
+240
+00:11:25,180 --> 00:11:26,810
+Again and again.
+
+241
+00:11:26,810 --> 00:11:28,135
+So...
+
+242
+00:11:28,135 --> 00:11:29,705
+Oh, let me tell you.
+
+243
+00:11:29,705 --> 00:11:31,310
+But Barn, look at the...
+
+244
+00:11:31,310 --> 00:11:32,610
+Do you hear this sound now?
+
+245
+00:11:33,930 --> 00:11:34,995
+Imagine this.
+
+246
+00:11:34,995 --> 00:11:35,890
+This sound.
+
+247
+00:11:37,730 --> 00:11:39,575
+Imagine this sound for you.
+
+248
+00:11:39,575 --> 00:11:40,970
+Instead of that...
+
+249
+00:11:45,090 --> 00:11:46,410
+It'll be available for $99.
+
+250
+00:11:48,890 --> 00:11:49,370
+Yo!
+
+251
+00:11:49,370 --> 00:11:50,150
+Dropping a...
+
+252
+00:11:51,790 --> 00:11:53,325
+Dropping a price tag is crazy.
+
+253
+00:11:53,325 --> 00:11:54,455
+No, absolutely not.
+
+254
+00:11:54,455 --> 00:11:55,250
+Absolutely not.
+
+255
+00:11:55,250 --> 00:11:58,270
+It will be way, way less than that.
+
+256
+00:12:00,150 --> 00:12:01,510
+It's a lot of work, man.
+
+257
+00:12:01,510 --> 00:12:02,335
+It's a lot of work.
+
+258
+00:12:02,335 --> 00:12:04,075
+It's taken up a lot of brain power.
+
+259
+00:12:04,075 --> 00:12:06,675
+A lot of sleepless nights because of it.
+
+260
+00:12:06,675 --> 00:12:12,670
+I don't know how many pages I have on how to perfect it in the right manner to satisfy
+
+261
+00:12:12,670 --> 00:12:14,670
+people in the best way possible.
+
+262
+00:12:14,670 --> 00:12:16,350
+Because that's the end goal.
+
+263
+00:12:19,550 --> 00:12:20,960
+Please don't eat while you're recording.
+
+264
+00:12:20,960 --> 00:12:22,250
+That sound is very distracting.
+
+265
+00:12:23,830 --> 00:12:26,300
+That's crazy, man.
+
+266
+00:12:26,300 --> 00:12:27,030
+Yo!
+
+267
+00:12:28,610 --> 00:12:32,970
+Hey, did I actually eat during the six-week program?
+
+268
+00:12:32,970 --> 00:12:34,410
+Did that happen?
+
+269
+00:12:39,010 --> 00:12:39,650
+Yo!
+
+270
+00:12:41,890 --> 00:12:43,335
+I don't even remember.
+
+271
+00:12:43,335 --> 00:12:43,930
+That's crazy.
+
+272
+00:12:46,010 --> 00:12:48,110
+Yeah, there are videos hearing you eat.
+
+273
+00:12:50,270 --> 00:12:51,360
+Oh!
+
+274
+00:12:51,360 --> 00:12:52,530
+That shit is crazy.
+
+275
+00:12:55,630 --> 00:12:56,620
+That's so funny.
+
+276
+00:12:56,620 --> 00:12:58,000
+You eating in my ear.
+
+277
+00:12:58,000 --> 00:13:00,025
+That's so disrespectful.
+
+278
+00:13:00,025 --> 00:13:01,355
+It's crazy.
+
+279
+00:13:01,355 --> 00:13:04,170
+I don't know if I love myself for it or if I don't.
+
+280
+00:13:04,170 --> 00:13:05,930
+But, yo.
+
+281
+00:13:08,410 --> 00:13:10,525
+I was wondering how you kept talking while you ate.
+
+282
+00:13:10,525 --> 00:13:13,690
+I can promise you that I did not eat during these sessions.
+
+283
+00:13:13,690 --> 00:13:15,160
+I might take a drink or something,
+
+284
+00:13:15,160 --> 00:13:21,790
+but I've literally just sit there and edited all the videos to make sure it sounds as good
+
+285
+00:13:21,790 --> 00:13:22,395
+as possible.
+
+286
+00:13:22,395 --> 00:13:25,090
+Get all these weird pauses.
+
+287
+00:13:29,770 --> 00:13:32,145
+But, but it's funny.
+
+288
+00:13:32,145 --> 00:13:33,810
+You can hear your fork on the plate.
+
+289
+00:13:35,890 --> 00:13:37,305
+Yo, that's crazy.
+
+290
+00:13:37,305 --> 00:13:42,310
+The funny thing, people be profitable even though I'm eating in the live streams and
+
+291
+00:13:42,310 --> 00:13:42,800
+recording.
+
+292
+00:13:42,800 --> 00:13:43,330
+That's crazy.
+
+293
+00:13:43,330 --> 00:13:46,930
+You know, it can only go up from here.
+
+294
+00:13:46,930 --> 00:13:50,015
+You know, if I just speak a bit better.
+
+295
+00:13:50,015 --> 00:13:54,455
+Like, people are becoming profitable when I have lasagna in my mouth.
+
+296
+00:13:54,455 --> 00:13:54,850
+That's crazy.
+
+297
+00:13:56,210 --> 00:14:01,870
+I've never seen information that performs so well that the America sits there and slobs
+
+298
+00:14:01,870 --> 00:14:03,295
+and explains things.
+
+299
+00:14:03,295 --> 00:14:05,150
+It's like, yeah, let me just explain this real quick.
+
+300
+00:14:06,850 --> 00:14:07,890
+That's so funny, man.
+
+301
+00:14:07,890 --> 00:14:09,330
+I don't even remember that stuff.
+
+302
+00:14:09,330 --> 00:14:10,825
+I don't even remember it.
+
+303
+00:14:10,825 --> 00:14:13,125
+But I promise you it's going to be crispy.
+
+304
+00:14:13,125 --> 00:14:14,330
+It's going to be crispy,
+
+305
+00:14:14,330 --> 00:14:17,570
+better quality, high performance,
+
+306
+00:14:17,570 --> 00:14:20,975
+sped up, explained in a simpler manner,
+
+307
+00:14:20,975 --> 00:14:24,890
+but also in a more structured manner as well.
+
+308
+00:14:27,930 --> 00:14:29,690
+So, that's the plan for it.
+
+309
+00:14:29,690 --> 00:14:31,410
+It needed to be updated anyways,
+
+310
+00:14:31,410 --> 00:14:32,235
+right?
+
+311
+00:14:32,235 --> 00:14:33,885
+Terrible mic.
+
+312
+00:14:33,885 --> 00:14:34,865
+Shit.
+
+313
+00:14:34,865 --> 00:14:37,140
+My idea was just to help somebody.
+
+314
+00:14:37,140 --> 00:14:37,750
+Literally.
+
+315
+00:14:37,750 --> 00:14:39,175
+I just wanted to help somebody.
+
+316
+00:14:39,175 --> 00:14:41,410
+I didn't expect it to be 450 people,
+
+317
+00:14:41,410 --> 00:14:41,765
+whatever.
+
+318
+00:14:41,765 --> 00:14:42,845
+I didn't expect that.
+
+319
+00:14:42,845 --> 00:14:47,835
+Now I realize that 450 people have been traumatized from people eating in their ear.
+
+320
+00:14:47,835 --> 00:14:48,490
+It's crazy.
+
+321
+00:14:49,490 --> 00:14:50,590
+I don't even remember that.
+
+322
+00:14:51,710 --> 00:14:52,290
+That's good.
+
+323
+00:14:53,890 --> 00:14:55,490
+Good to see that happening.
+
+324
+00:14:55,490 --> 00:14:56,365
+Or something.
+
+325
+00:14:56,365 --> 00:14:56,850
+I don't know.
+
+326
+00:14:58,310 --> 00:14:58,730
+Yeah.
+
+327
+00:15:01,630 --> 00:15:02,815
+You're welcome.
+
+328
+00:15:02,815 --> 00:15:05,410
+Hey, I love the honesty.
+
+329
+00:15:05,410 --> 00:15:05,840
+I love that.
+
+330
+00:15:05,840 --> 00:15:06,740
+Keep it up.
+
+331
+00:15:06,740 --> 00:15:07,890
+Keep it up.
+
+332
+00:15:07,890 --> 00:15:09,120
+Sorry to be a party pooper,
+
+333
+00:15:09,120 --> 00:15:12,020
+but a member didn't get his question answered.
+
+334
+00:15:12,020 --> 00:15:12,870
+Oh, sorry.
+
+335
+00:15:12,870 --> 00:15:14,040
+I missed that.
+
+336
+00:15:14,040 --> 00:15:14,930
+Sorry, Camille.
+
+337
+00:15:18,750 --> 00:15:22,610
+Thank you, Leo, for pointing that out.
+
+338
+00:15:24,030 --> 00:15:25,990
+Man, I love Miro, man.
+
+339
+00:15:25,990 --> 00:15:27,700
+The quality is so good.
+
+340
+00:15:27,700 --> 00:15:29,810
+Even though it's really small.
+
+341
+00:15:29,810 --> 00:15:32,390
+When I want to take a higher timeframe to up,
+
+342
+00:15:33,590 --> 00:15:34,590
+which you never should,
+
+343
+00:15:34,590 --> 00:15:38,035
+then I have to always wait for the CBC like this.
+
+344
+00:15:38,035 --> 00:15:40,610
+Like on this, I have a prob...
+
+345
+00:15:40,610 --> 00:15:49,230
+I have a problem with entering to trade without CBC when I found bigger two.
+
+346
+00:15:54,340 --> 00:15:56,760
+And then trade is running but without me.
+
+347
+00:16:01,260 --> 00:16:02,715
+This is too big of a timeframe,
+
+348
+00:16:02,715 --> 00:16:03,675
+clearly, right?
+
+349
+00:16:03,675 --> 00:16:05,475
+So, in this case, I would just wait.
+
+350
+00:16:05,475 --> 00:16:06,535
+I wouldn't take a trade here.
+
+351
+00:16:06,535 --> 00:16:09,465
+I would look for this breathing to be swept and that one.
+
+352
+00:16:09,465 --> 00:16:11,255
+Whenever both of these got swept,
+
+353
+00:16:11,255 --> 00:16:12,335
+if I were to take something,
+
+354
+00:16:12,335 --> 00:16:13,045
+it would be up here.
+
+355
+00:16:13,045 --> 00:16:17,610
+But we're almost close to taking up the higher we already did.
+
+356
+00:16:17,610 --> 00:16:18,960
+So, I wouldn't even take that trade.
+
+357
+00:16:20,040 --> 00:16:20,980
+That's the first thing.
+
+358
+00:16:20,980 --> 00:16:23,780
+Again, I skip out on 50% of the trades that happen.
+
+359
+00:16:24,800 --> 00:16:28,885
+But if you want to be really aggressive in a high timeframe format like this,
+
+360
+00:16:28,885 --> 00:16:31,960
+going up, down, up, it's way too big again.
+
+361
+00:16:31,960 --> 00:16:33,265
+You would take that CBC.
+
+362
+00:16:33,265 --> 00:16:35,055
+That's the CBC 2 right here to go higher,
+
+363
+00:16:35,055 --> 00:16:35,480
+by the way.
+
+364
+00:16:37,600 --> 00:16:40,240
+But that's after the failed 2 happening here.
+
+365
+00:16:42,240 --> 00:16:44,000
+I see the CBC on the screen.
+
+366
+00:16:44,000 --> 00:16:45,620
+I just don't know how to enter without it.
+
+367
+00:16:45,620 --> 00:16:46,320
+That's good.
+
+368
+00:16:46,320 --> 00:16:50,240
+You shouldn't be entering without the CBC unless you're very advanced and start to use the
+
+369
+00:16:50,240 --> 00:16:54,820
+tick chart in terms of the failed 2s to enter on that or the 2s itself on the tick charts.
+
+370
+00:16:56,660 --> 00:17:01,280
+So, I would highly want to restrict you from operating the,
+
+371
+00:17:01,280 --> 00:17:03,200
+so to say, ...
+
+372
+00:17:05,800 --> 00:17:07,790
+... the high timeframe ones.
+
+373
+00:17:07,790 --> 00:17:08,680
+It's a bit...
+
+374
+00:17:08,680 --> 00:17:09,980
+you should be careful with that.
+
+375
+00:17:17,820 --> 00:17:18,240
+Okay?
+
+376
+00:17:18,240 --> 00:17:18,660
+Awesome.
+
+377
+00:17:19,780 --> 00:17:20,395
+Awesome.
+
+378
+00:17:20,395 --> 00:17:20,935
+Alright.
+
+379
+00:17:20,935 --> 00:17:25,190
+Any last questions before I jump into the call with you,
+
+380
+00:17:25,190 --> 00:17:25,420
+Deezy?
+
+381
+00:17:34,830 --> 00:17:35,250
+Merch.
+
+382
+00:17:35,250 --> 00:17:35,760
+When?
+
+383
+00:17:35,760 --> 00:17:37,395
+I'll discuss it with Kenny.
+
+384
+00:17:37,395 --> 00:17:38,560
+I'll discuss it with Kenny.
+
+385
+00:17:38,560 --> 00:17:39,670
+We'll see what we can figure out,
+
+386
+00:17:39,670 --> 00:17:39,830
+man.
+
+387
+00:17:43,090 --> 00:17:44,940
+We'll see what we can figure out.
+
+388
+00:17:44,940 --> 00:17:46,210
+Maybe like...
+
+389
+00:17:48,430 --> 00:17:52,775
+you can have... there will only be 10 sold forever.
+
+390
+00:17:52,775 --> 00:17:54,250
+Never to be new.
+
+391
+00:17:54,250 --> 00:17:55,145
+Right?
+
+392
+00:17:55,145 --> 00:17:56,170
+Limited access.
+
+393
+00:17:59,770 --> 00:18:00,655
+Limited access.
+
+394
+00:18:00,655 --> 00:18:01,900
+10 will be sold.
+
+395
+00:18:01,900 --> 00:18:02,630
+Something like that.
+
+396
+00:18:03,830 --> 00:18:05,365
+Something crazy.
+
+397
+00:18:05,365 --> 00:18:07,505
+Put some diamonds and shit in it.
+
+398
+00:18:07,505 --> 00:18:08,890
+Just like because...
+
+399
+00:18:10,630 --> 00:18:11,780
+Alright.
+
+400
+00:18:11,780 --> 00:18:12,945
+Well, with that said,
+
+401
+00:18:12,945 --> 00:18:13,510
+ladies and gentlemen,
+
+402
+00:18:13,510 --> 00:18:18,910
+I wish you all a wonderful weekend if you want to go out there and be gay and celebrate
+
+403
+00:18:18,910 --> 00:18:22,695
+that sort of lifestyle if that's your piece of cake.
+
+404
+00:18:22,695 --> 00:18:24,260
+But I'm not going to do that.
+
+405
+00:18:24,260 --> 00:18:25,480
+I'm going to sit here and win.
+
+406
+00:18:25,480 --> 00:18:27,140
+I'll continue to win.
+
+407
+00:18:27,140 --> 00:18:29,165
+Same as always, right?
+
+408
+00:18:29,165 --> 00:18:30,330
+I'll continue to win.
+
+409
+00:18:31,670 --> 00:18:33,430
+And my plan is not stopping.
+
+410
+00:18:34,610 --> 00:18:38,420
+So, therefore, you make your decision.
+
+411
+00:18:38,420 --> 00:18:44,670
+Either you try to beat me or you make sure that I'll continue to beat you.
+
+412
+00:18:46,110 --> 00:18:46,820
+Right?
+
+413
+00:18:46,820 --> 00:18:48,165
+Pretty standard.
+
+414
+00:18:48,165 --> 00:18:51,470
+So, with that said, I wish you all a wonderful weekend.
+
+415
+00:18:53,310 --> 00:18:53,750
+Right?
+
+416
+00:18:53,750 --> 00:18:54,645
+Get to work.
+
+417
+00:18:54,645 --> 00:18:55,715
+Get this shit done.
+
+418
+00:18:55,715 --> 00:18:56,660
+Save your family.
+
+419
+00:18:56,660 --> 00:18:57,830
+Save your bloodline.
+
+420
+00:18:57,830 --> 00:18:59,870
+If people are not worried about you,
+
+421
+00:18:59,870 --> 00:19:01,475
+you're not working hard enough.
+
+422
+00:19:01,475 --> 00:19:02,490
+Talk to you guys soon.

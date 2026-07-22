@@ -1,0 +1,4663 @@
+1
+00:00:00,000 --> 00:00:04,540
+I don't know if you guys didn't hear me at that point.
+
+2
+00:00:05,700 --> 00:00:07,410
+I'm assuming you didn't.
+
+3
+00:00:07,410 --> 00:00:08,920
+I'm assuming you did not.
+
+4
+00:00:08,920 --> 00:00:10,720
+Because I was asking a question.
+
+5
+00:00:11,820 --> 00:00:13,685
+And I was like, gosh,
+
+6
+00:00:13,685 --> 00:00:16,025
+dang, so many people are so quiet,
+
+7
+00:00:16,025 --> 00:00:16,710
+man.
+
+8
+00:00:16,710 --> 00:00:17,320
+Yeah.
+
+9
+00:00:18,740 --> 00:00:20,460
+Well, that explains it.
+
+10
+00:00:22,220 --> 00:00:25,135
+So what I was saying was,
+
+11
+00:00:25,135 --> 00:00:28,355
+please make sure to be on time.
+
+12
+00:00:28,355 --> 00:00:30,185
+I usually say that we set a standard,
+
+13
+00:00:30,185 --> 00:00:33,805
+right, of having being five minutes,
+
+14
+00:00:33,805 --> 00:00:37,715
+five minutes earlier than the lecture or live starts.
+
+15
+00:00:37,715 --> 00:00:39,075
+That means that you're on time,
+
+16
+00:00:39,075 --> 00:00:39,280
+right?
+
+17
+00:00:43,610 --> 00:00:46,405
+So that's important when it comes to this stuff.
+
+18
+00:00:46,405 --> 00:00:46,650
+All right.
+
+19
+00:00:47,750 --> 00:00:48,370
+Not.
+
+20
+00:00:48,370 --> 00:00:49,160
+Pointing any fingers,
+
+21
+00:00:49,160 --> 00:00:50,530
+but I'm just letting you know,
+
+22
+00:00:50,530 --> 00:00:52,310
+it's some good standard set.
+
+23
+00:00:55,730 --> 00:00:57,370
+Let me do this as well.
+
+24
+00:01:12,150 --> 00:01:12,790
+All right.
+
+25
+00:01:14,570 --> 00:01:15,685
+How was your homework,
+
+26
+00:01:15,685 --> 00:01:15,920
+guys?
+
+27
+00:01:15,920 --> 00:01:17,325
+That was my question before.
+
+28
+00:01:17,325 --> 00:01:19,810
+How was the homework for you guys?
+
+29
+00:01:22,010 --> 00:01:23,430
+Have you learned something out of it?
+
+30
+00:01:24,670 --> 00:01:25,935
+Started to see it more?
+
+31
+00:01:25,935 --> 00:01:26,530
+What's up?
+
+32
+00:01:26,530 --> 00:01:27,535
+Tell me something.
+
+33
+00:01:27,535 --> 00:01:32,030
+Something has got to have happened while you've done your homework,
+
+34
+00:01:32,030 --> 00:01:32,295
+right?
+
+35
+00:01:32,295 --> 00:01:34,015
+So it can be good, it can be bad,
+
+36
+00:01:34,015 --> 00:01:35,635
+it can get worse, it can get better.
+
+37
+00:01:35,635 --> 00:01:37,820
+It can be all kinds of directions,
+
+38
+00:01:37,820 --> 00:01:38,090
+right?
+
+39
+00:01:39,410 --> 00:01:40,270
+Okay.
+
+40
+00:02:08,000 --> 00:02:10,095
+I'm going?
+
+41
+00:02:10,095 --> 00:02:11,980
+You know, I think so too.
+
+42
+00:02:11,980 --> 00:02:11,980
+Yeah.
+
+43
+00:02:11,980 --> 00:02:11,980
+Okay.
+
+44
+00:02:11,980 --> 00:02:12,320
+yeah, all right.
+
+45
+00:02:16,030 --> 00:02:20,230
+I actually enjoy the homeworks to be honest I believe I see it more overall that's good
+
+46
+00:02:28,390 --> 00:02:34,150
+sequences from different time frames messing my mind yep makes sense and that's we're
+
+47
+00:02:34,150 --> 00:02:39,770
+gonna jump into that today more moving time from C forces so seeing readings better yeah
+
+48
+00:02:39,770 --> 00:02:44,190
+that's good Oh a killer B did you send in your homework by the way
+
+49
+00:02:52,310 --> 00:02:54,175
+I see a lot of twos, less,
+
+50
+00:02:54,175 --> 00:02:54,955
+one, two, four, five.
+
+51
+00:02:54,955 --> 00:02:55,435
+Not yet.
+
+52
+00:02:55,435 --> 00:02:59,260
+That should be sent in five minutes before the lecture starts,
+
+53
+00:02:59,260 --> 00:02:59,530
+right?
+
+54
+00:03:04,490 --> 00:03:09,155
+So, make sure to send that in by the end of this lecture.
+
+55
+00:03:09,155 --> 00:03:10,790
+I want you focused here right now,
+
+56
+00:03:10,790 --> 00:03:11,030
+all right?
+
+57
+00:03:12,990 --> 00:03:13,940
+Just letting you know.
+
+58
+00:03:13,940 --> 00:03:16,525
+I'm actually looking who's sending in the homework,
+
+59
+00:03:16,525 --> 00:03:16,770
+right?
+
+60
+00:03:16,770 --> 00:03:18,320
+I actually do that.
+
+61
+00:03:18,320 --> 00:03:19,775
+Believe it or not, I really do.
+
+62
+00:03:19,775 --> 00:03:21,210
+I look at the homework.
+
+63
+00:03:24,290 --> 00:03:25,410
+That's my job, right?
+
+64
+00:03:26,610 --> 00:03:28,660
+I see a lot of twos, less,
+
+65
+00:03:28,660 --> 00:03:31,120
+one, two, four, five that I thought at least for one minute.
+
+66
+00:03:31,120 --> 00:03:31,505
+Yeah, yeah.
+
+67
+00:03:31,505 --> 00:03:32,090
+That makes sense.
+
+68
+00:03:34,210 --> 00:03:35,540
+Also, I don't know something.
+
+69
+00:03:35,540 --> 00:03:40,230
+When I see an f2, the one seems to come right after.
+
+70
+00:03:40,230 --> 00:03:41,390
+Almost like immediately.
+
+71
+00:03:41,390 --> 00:03:46,765
+A lot of times CBC, but also the one to two sequence seems to come right after.
+
+72
+00:03:46,765 --> 00:03:49,315
+Almost like you mean a lot of time to CBC,
+
+73
+00:03:49,315 --> 00:03:50,190
+but also the one minute.
+
+74
+00:03:50,190 --> 00:03:50,290
+Yeah.
+
+75
+00:03:52,230 --> 00:03:54,515
+You're going to realize that pretty quick,
+
+76
+00:03:54,515 --> 00:04:00,005
+Smir, that a lot of people that have learned the sequence tend to,
+
+77
+00:04:00,005 --> 00:04:06,150
+in the beginning, love watching the f2 into a sequence because you get more confirmation
+
+78
+00:04:06,150 --> 00:04:11,370
+that we're actually turning around and then utilizing that f2 as a guidance for where
+
+79
+00:04:11,370 --> 00:04:11,730
+we're going.
+
+80
+00:04:12,890 --> 00:04:16,450
+So, f2 into a two, right?
+
+81
+00:04:16,450 --> 00:04:16,690
+So,
+
+82
+00:04:26,150 --> 00:04:27,485
+Yeah, there's a lot of people.
+
+83
+00:04:27,485 --> 00:04:37,630
+A lot of people tend to see that over time and that's usually the case for the majority of
+
+84
+00:04:37,630 --> 00:04:38,130
+us, right?
+
+85
+00:04:38,130 --> 00:04:51,470
+So it tends to... it just happened to a big majority of the people that have been going
+
+86
+00:04:51,470 --> 00:04:53,430
+through the information.
+
+87
+00:04:54,450 --> 00:04:56,675
+So that is inevitable,
+
+88
+00:04:56,675 --> 00:04:58,505
+I would say, that that happens,
+
+89
+00:04:58,505 --> 00:04:58,710
+right?
+
+90
+00:05:03,310 --> 00:05:04,280
+Really good.
+
+91
+00:05:04,280 --> 00:05:06,235
+I started seeing way more sequences,
+
+92
+00:05:06,235 --> 00:05:08,125
+but also seeing heaps of FBs.
+
+93
+00:05:08,125 --> 00:05:11,410
+So trying to figure out which ones to trust.
+
+94
+00:05:12,830 --> 00:05:13,310
+Yep.
+
+95
+00:05:13,310 --> 00:05:13,880
+Yep.
+
+96
+00:05:13,880 --> 00:05:14,070
+Yep.
+
+97
+00:05:15,110 --> 00:05:20,515
+For you, Bryce, it's understanding which one to trust and which not is the story,
+
+98
+00:05:20,515 --> 00:05:20,910
+essentially.
+
+99
+00:05:21,910 --> 00:05:26,890
+And we're going to run into that in the future as well over the course of the learning,
+
+100
+00:05:26,890 --> 00:05:27,230
+right?
+
+101
+00:05:29,870 --> 00:05:33,615
+Basically getting the direction idea of how price is moving,
+
+102
+00:05:33,615 --> 00:05:33,810
+right?
+
+103
+00:05:35,390 --> 00:05:36,065
+All right.
+
+104
+00:05:36,065 --> 00:05:36,640
+Good stuff.
+
+105
+00:05:36,640 --> 00:05:37,830
+Hitting some balls while learning.
+
+106
+00:05:37,830 --> 00:05:40,875
+Hey, that's... believe it or not,
+
+107
+00:05:40,875 --> 00:05:44,110
+but even though you hit 30 hours a week of this,
+
+108
+00:05:44,110 --> 00:05:45,565
+you still look to learn,
+
+109
+00:05:45,565 --> 00:05:45,795
+right?
+
+110
+00:05:45,795 --> 00:05:48,175
+You still look to develop as a better trader,
+
+111
+00:05:48,175 --> 00:05:48,890
+right?
+
+112
+00:05:48,890 --> 00:05:50,215
+Isn't that crazy?
+
+113
+00:05:50,215 --> 00:05:53,810
+Even though we're pulling 30 hours a week here and there,
+
+114
+00:05:53,810 --> 00:05:55,850
+back to back, back and forth,
+
+115
+00:05:55,850 --> 00:06:01,015
+we're still saying, I'm getting stuck at this one.
+
+116
+00:06:01,015 --> 00:06:01,985
+I'm getting stuck at this one,
+
+117
+00:06:01,985 --> 00:06:03,660
+even though you're pulling in heaps of hours,
+
+118
+00:06:03,660 --> 00:06:04,215
+right?
+
+119
+00:06:04,215 --> 00:06:06,795
+So that's... it's pretty fascinating,
+
+120
+00:06:06,795 --> 00:06:07,290
+isn't it?
+
+121
+00:06:09,870 --> 00:06:11,530
+It's really cool.
+
+122
+00:06:11,530 --> 00:06:15,520
+You start to get addicted to becoming a better person,
+
+123
+00:06:15,520 --> 00:06:17,820
+a better trader, a better shit show trader,
+
+124
+00:06:17,820 --> 00:06:20,350
+how you price more efficiently.
+
+125
+00:06:20,350 --> 00:06:22,975
+All of these things you tend to look into,
+
+126
+00:06:22,975 --> 00:06:23,210
+right?
+
+127
+00:06:23,210 --> 00:06:24,965
+So that's pretty cool.
+
+128
+00:06:24,965 --> 00:06:26,335
+And I enjoy it.
+
+129
+00:06:26,335 --> 00:06:27,230
+I really do.
+
+130
+00:06:30,270 --> 00:06:31,830
+This week is not so good,
+
+131
+00:06:31,830 --> 00:06:35,795
+but I do complain as I'm only training a bit few mornings or evenings.
+
+132
+00:06:35,795 --> 00:06:35,970
+Yeah.
+
+133
+00:06:35,970 --> 00:06:38,290
+Same for me.
+
+134
+00:06:38,290 --> 00:06:40,750
+It's definitely not been my best week,
+
+135
+00:06:40,750 --> 00:06:42,095
+right?
+
+136
+00:06:42,095 --> 00:06:46,570
+But that sets us up for the upcoming week,
+
+137
+00:06:46,570 --> 00:06:46,810
+right?
+
+138
+00:06:49,330 --> 00:06:52,335
+It's going to be hard to beat those 400 hours,
+
+139
+00:06:52,335 --> 00:06:53,385
+I'm pretty sure.
+
+140
+00:06:53,385 --> 00:06:59,970
+It's not going to happen until some time goes on.
+
+141
+00:06:59,970 --> 00:07:03,010
+Hey, let's dig into today's session.
+
+142
+00:07:04,290 --> 00:07:06,260
+We're going to look into advanced sequence.
+
+143
+00:07:06,260 --> 00:07:09,510
+I really want everybody to be dialed in,
+
+144
+00:07:09,510 --> 00:07:10,675
+focused, right?
+
+145
+00:07:10,675 --> 00:07:11,905
+I want you to focus.
+
+146
+00:07:11,905 --> 00:07:13,375
+I want you to have pen and paper.
+
+147
+00:07:13,375 --> 00:07:16,050
+If you're at work, you need to listen in even though you're working,
+
+148
+00:07:16,050 --> 00:07:16,750
+right?
+
+149
+00:07:16,750 --> 00:07:18,090
+It's very important.
+
+150
+00:07:18,090 --> 00:07:23,420
+This is the stuff that a lot of people tend to get stuck on as well.
+
+151
+00:07:23,420 --> 00:07:25,150
+I'm not going to point out anybody.
+
+152
+00:07:28,750 --> 00:07:32,990
+But we're going to run over somewhat tap into multi-level.
+
+153
+00:07:32,990 --> 00:07:37,350
+Multi-time from sequences and then have a whole separate section about multi-time from
+
+154
+00:07:37,350 --> 00:07:38,860
+sequences in the future as well.
+
+155
+00:07:38,860 --> 00:07:44,710
+So we're going to tap into more the understanding behind why things are happening the way
+
+156
+00:07:44,710 --> 00:07:45,645
+they are happening.
+
+157
+00:07:45,645 --> 00:07:46,230
+All right.
+
+158
+00:07:49,370 --> 00:07:55,570
+So what you should have gotten so far is understanding how the sequence is efficiently
+
+159
+00:07:55,570 --> 00:07:58,430
+moving and less efficient moving,
+
+160
+00:07:58,430 --> 00:07:58,670
+right?
+
+161
+00:07:59,890 --> 00:08:01,990
+So you should understand that.
+
+162
+00:08:01,990 --> 00:08:04,985
+If price looks like this,
+
+163
+00:08:04,985 --> 00:08:07,190
+it's an efficient sequence,
+
+164
+00:08:07,190 --> 00:08:07,915
+right?
+
+165
+00:08:07,915 --> 00:08:10,035
+That turns bearish right here.
+
+166
+00:08:10,035 --> 00:08:12,110
+We should understand that to this point.
+
+167
+00:08:15,370 --> 00:08:17,945
+When we are watching price in this manner,
+
+168
+00:08:17,945 --> 00:08:26,675
+it's very, very important that we absolutely have the big understanding of price.
+
+169
+00:08:26,675 --> 00:08:31,090
+Now, what I've seen over the time and over the weeks and over the months that I've been
+
+170
+00:08:31,090 --> 00:08:31,985
+teaching this to.
+
+171
+00:08:31,985 --> 00:08:40,430
+Other people is that people kind of get stuck in this one idea of this needs to happen in
+
+172
+00:08:40,430 --> 00:08:43,625
+order for us to play the game.
+
+173
+00:08:43,625 --> 00:08:44,617
+Right?
+
+174
+00:08:44,617 --> 00:08:46,632
+This needs to happen.
+
+175
+00:08:46,632 --> 00:08:47,770
+Keyword here is need.
+
+176
+00:08:49,290 --> 00:08:50,710
+Which is completely incorrect.
+
+177
+00:08:51,730 --> 00:08:54,650
+It definitely does not need to happen.
+
+178
+00:08:55,930 --> 00:08:59,090
+And you don't have to be right to make money.
+
+179
+00:08:59,090 --> 00:09:01,530
+And you've heard other people say that before.
+
+180
+00:09:01,530 --> 00:09:06,670
+But this time you will start to actually understand it and implement it in your trading.
+
+181
+00:09:08,010 --> 00:09:12,950
+It's going to be a whole different idea behind why you don't have to be correct.
+
+182
+00:09:12,950 --> 00:09:13,470
+All right.
+
+183
+00:09:16,490 --> 00:09:17,810
+Behind the sequence.
+
+184
+00:09:19,870 --> 00:09:20,970
+Let's do a bearish one.
+
+185
+00:09:22,930 --> 00:09:24,770
+The reason why it was created.
+
+186
+00:09:26,310 --> 00:09:31,420
+Was that I didn't understand structure in a good way.
+
+187
+00:09:31,420 --> 00:09:34,940
+Because every time I saw that being a short.
+
+188
+00:09:34,940 --> 00:09:37,055
+I got stopped out.
+
+189
+00:09:37,055 --> 00:09:40,210
+Price ran up here and then started heading back down.
+
+190
+00:09:41,370 --> 00:09:43,350
+While we were heading back down.
+
+191
+00:09:45,910 --> 00:09:48,250
+I thought we had switched to go up.
+
+192
+00:09:49,790 --> 00:09:52,350
+But price did that and then did that.
+
+193
+00:09:52,350 --> 00:09:54,690
+And then price shot right back up.
+
+194
+00:09:56,950 --> 00:09:58,295
+And then I was confused.
+
+195
+00:09:58,295 --> 00:10:01,390
+If this is the area price is going to react from.
+
+196
+00:10:01,390 --> 00:10:03,920
+Or if it's this area to be bearish again.
+
+197
+00:10:03,920 --> 00:10:05,430
+But price just went higher.
+
+198
+00:10:06,590 --> 00:10:09,270
+But what we need to understand in this instance.
+
+199
+00:10:09,270 --> 00:10:13,550
+Is that we are utilizing where everybody is getting stopped out.
+
+200
+00:10:13,550 --> 00:10:15,250
+That's the first and foremost thing.
+
+201
+00:10:16,250 --> 00:10:17,910
+Trading at the end of the day.
+
+202
+00:10:19,110 --> 00:10:20,895
+It's a psychology game.
+
+203
+00:10:20,895 --> 00:10:23,550
+You're playing with other people's emotions.
+
+204
+00:10:23,550 --> 00:10:25,770
+When somebody is losing.
+
+205
+00:10:25,770 --> 00:10:30,230
+You know that there's a higher likelihood or better price to get in at.
+
+206
+00:10:30,230 --> 00:10:33,295
+When you know where people are sitting at.
+
+207
+00:10:33,295 --> 00:10:34,730
+Taking their stop losses.
+
+208
+00:10:34,730 --> 00:10:38,915
+You will know where you are likely to get in.
+
+209
+00:10:38,915 --> 00:10:40,405
+You can play the other hand.
+
+210
+00:10:40,405 --> 00:10:42,250
+You can play the winning hand.
+
+211
+00:10:42,250 --> 00:10:43,785
+When people are losing.
+
+212
+00:10:43,785 --> 00:10:45,450
+You might be winning.
+
+213
+00:10:45,450 --> 00:10:46,870
+That's the beauty of it.
+
+214
+00:10:46,870 --> 00:10:48,345
+That's why trading works.
+
+215
+00:10:48,345 --> 00:10:51,530
+Because there's people driving the market.
+
+216
+00:10:51,530 --> 00:10:54,720
+There's big constitutions driving the market.
+
+217
+00:10:54,720 --> 00:10:57,500
+There's big events driving the market.
+
+218
+00:10:57,500 --> 00:11:00,070
+So people are trying to get ahead.
+
+219
+00:11:00,070 --> 00:11:03,435
+If you look ahead and understand where they're supposed to get in,
+
+220
+00:11:03,435 --> 00:11:05,960
+where to put your stop-loss at,
+
+221
+00:11:05,960 --> 00:11:08,870
+and if the majority does it,
+
+222
+00:11:08,870 --> 00:11:12,805
+what I tend to see is price likely sweeping that area.
+
+223
+00:11:12,805 --> 00:11:14,580
+I'm not talking about some algo,
+
+224
+00:11:14,580 --> 00:11:17,050
+I'm just talking about efficient price action.
+
+225
+00:11:19,030 --> 00:11:23,460
+The higher up we go, in this case,
+
+226
+00:11:23,460 --> 00:11:25,330
+the more likely we are to shoot down.
+
+227
+00:11:26,350 --> 00:11:27,815
+The lower down we go,
+
+228
+00:11:27,815 --> 00:11:30,000
+the more likely we are to shoot back up,
+
+229
+00:11:30,000 --> 00:11:33,010
+because people will think it's... what?
+
+230
+00:11:33,010 --> 00:11:37,750
+Well, it's basically a situation where you're getting more bang for your buck.
+
+231
+00:11:38,970 --> 00:11:47,030
+If I can buy more sneakers up here for the amount of $200...
+
+232
+00:11:49,090 --> 00:11:52,525
+or I can buy the same sneaker down here for $100,
+
+233
+00:11:52,525 --> 00:11:54,905
+which one would you choose?
+
+234
+00:11:54,905 --> 00:11:56,405
+Well, of course, the $100.
+
+235
+00:11:56,405 --> 00:11:58,370
+You'd be stupid if you buy the $200.
+
+236
+00:11:59,930 --> 00:12:01,530
+That's what people do.
+
+237
+00:12:01,530 --> 00:12:03,010
+At the end of the day,
+
+238
+00:12:03,010 --> 00:12:06,260
+the market is only, only,
+
+239
+00:12:06,260 --> 00:12:08,550
+and I'm serious about this,
+
+240
+00:12:08,550 --> 00:12:13,330
+it's only buying low and selling high.
+
+241
+00:12:13,330 --> 00:12:15,670
+Selling high and buying low.
+
+242
+00:12:17,050 --> 00:12:18,495
+That's what the market is about.
+
+243
+00:12:18,495 --> 00:12:19,910
+And we need to get that straight.
+
+244
+00:12:21,470 --> 00:12:23,825
+That's why I also say everything works,
+
+245
+00:12:23,825 --> 00:12:26,170
+but our minds doesn't.
+
+246
+00:12:26,170 --> 00:12:35,450
+And then we're looking to add this stuff to how we utilize where people are being wrong.
+
+247
+00:12:38,230 --> 00:12:38,940
+Right?
+
+248
+00:12:38,940 --> 00:12:40,885
+Where people tend to be wrong.
+
+249
+00:12:40,885 --> 00:12:42,195
+That's what we're getting in.
+
+250
+00:12:42,195 --> 00:12:43,395
+Because what you're seeing here,
+
+251
+00:12:43,395 --> 00:12:46,850
+where I used to take a stop loss right here.
+
+252
+00:12:46,850 --> 00:12:47,850
+That's just a two.
+
+253
+00:12:49,790 --> 00:12:51,795
+Which means that would be the potential one.
+
+254
+00:12:51,795 --> 00:12:55,395
+Price runs lower, I would take a stop here and that turns into a three.
+
+255
+00:12:55,395 --> 00:12:56,875
+Price runs higher up here,
+
+256
+00:12:56,875 --> 00:12:57,710
+that's a four or five.
+
+257
+00:12:59,690 --> 00:13:02,335
+And now people are too afraid because they got cooked,
+
+258
+00:13:02,335 --> 00:13:04,810
+they got cooked, they got cooked again.
+
+259
+00:13:06,970 --> 00:13:08,190
+And this time it works.
+
+260
+00:13:14,640 --> 00:13:15,080
+Right?
+
+261
+00:13:15,080 --> 00:13:16,045
+That's the sequence.
+
+262
+00:13:16,045 --> 00:13:19,400
+The sequence is utilizing where you used to be stopped out on.
+
+263
+00:13:21,300 --> 00:13:22,980
+Were you once used to be stopped out?
+
+264
+00:13:22,980 --> 00:13:23,720
+And I can promise you,
+
+265
+00:13:23,720 --> 00:13:29,015
+if you go back to watch your previous journal trades that you might have taken.
+
+266
+00:13:29,015 --> 00:13:33,620
+What you're going to see and what you're going to end up noticing is that this is exactly
+
+267
+00:13:33,620 --> 00:13:34,530
+what is happening.
+
+268
+00:13:34,530 --> 00:13:36,300
+You just didn't see it.
+
+269
+00:13:41,370 --> 00:13:44,970
+When it comes to understanding the sequence itself.
+
+270
+00:13:47,570 --> 00:13:49,310
+We understand the breathing rooms.
+
+271
+00:13:50,710 --> 00:13:52,985
+We understand that this is a P2.
+
+272
+00:13:52,985 --> 00:13:53,810
+Potential two.
+
+273
+00:13:53,810 --> 00:13:57,550
+What is
+
+274
+00:14:00,740 --> 00:14:04,620
+happening in here is that this is one time frame.
+
+275
+00:14:05,660 --> 00:14:07,840
+Let's call this the 15 second chart.
+
+276
+00:14:08,940 --> 00:14:11,120
+Multiple candles, right?
+
+277
+00:14:13,300 --> 00:14:19,570
+What we're having here is potentially 10 candles from this high to that low.
+
+278
+00:14:19,570 --> 00:14:21,525
+If there's 10 candles in here,
+
+279
+00:14:21,525 --> 00:14:26,445
+that's most likely a 15 second chart shitshow.
+
+280
+00:14:26,445 --> 00:14:28,075
+And note this down.
+
+281
+00:14:28,075 --> 00:14:31,800
+15 second chart is the shitshow level.
+
+282
+00:14:33,900 --> 00:14:40,185
+That usually represent 10 candles usually around as a guideline.
+
+283
+00:14:40,185 --> 00:14:43,075
+10 candles in the 1 minute chart,
+
+284
+00:14:43,075 --> 00:14:44,900
+which means about 40.
+
+285
+00:14:46,360 --> 00:14:48,680
+40 candles in the 15 second chart.
+
+286
+00:14:50,000 --> 00:14:55,800
+From this high to when we sweep it to the lowest point here where the P2 is.
+
+287
+00:15:00,350 --> 00:15:02,470
+That's most likely a shitshow level.
+
+288
+00:15:02,470 --> 00:15:08,885
+Now if we have the same scenario and now we have about 8 candles,
+
+289
+00:15:08,885 --> 00:15:10,925
+7 candles even.
+
+290
+00:15:10,925 --> 00:15:16,310
+Matter of fact, 4 to about 7 or 8 candles-ish.
+
+291
+00:15:17,850 --> 00:15:22,365
+That tends to be what is so called the ISS level.
+
+292
+00:15:22,365 --> 00:15:24,630
+Why do we call it the ISS?
+
+293
+00:15:24,630 --> 00:15:27,970
+It's called inside shitshow level.
+
+294
+00:15:29,730 --> 00:15:37,750
+Inside shitshow levels are not to be treated in the same manner of PYs as the 15 second
+
+295
+00:15:37,750 --> 00:15:39,790
+chart shitshow levels.
+
+296
+00:15:44,270 --> 00:15:46,010
+And then we have...
+
+297
+00:15:50,550 --> 00:15:53,410
+everybody with me by the way?
+
+298
+00:15:53,410 --> 00:15:56,690
+I just want to make sure that everybody gets the right notations down.
+
+299
+00:16:05,020 --> 00:16:05,840
+Alright, cool.
+
+300
+00:16:07,520 --> 00:16:08,690
+Then we have...
+
+301
+00:16:08,690 --> 00:16:11,000
+the 3 candle setup.
+
+302
+00:16:11,000 --> 00:16:13,450
+Which is called the CBC.
+
+303
+00:16:16,070 --> 00:16:19,415
+Now there needs to be specifically 3 candles.
+
+304
+00:16:19,415 --> 00:16:21,475
+It cannot be 4 candles.
+
+305
+00:16:21,475 --> 00:16:23,805
+It cannot be 2 candles.
+
+306
+00:16:23,805 --> 00:16:27,140
+It needs to be 3 candles specifically.
+
+307
+00:16:27,140 --> 00:16:29,620
+And I'll get into that later.
+
+308
+00:16:29,620 --> 00:16:37,450
+What you have right here is essentially how I'm utilizing the multi-time sequence playing
+
+309
+00:16:37,450 --> 00:16:37,770
+out.
+
+310
+00:16:39,010 --> 00:16:39,790
+If you are really into the multi-time sequence playing out right now.
+
+311
+00:16:39,790 --> 00:16:41,370
+You have different time frames.
+
+312
+00:16:42,590 --> 00:16:46,645
+This is 10 candles plus on the one minute chart.
+
+313
+00:16:46,645 --> 00:16:49,390
+This is 4 to 7 or 8 candles.
+
+314
+00:16:51,470 --> 00:16:54,025
+Which is on the one minute chart.
+
+315
+00:16:54,025 --> 00:16:56,060
+Everything relies on the 1 minute chart here.
+
+316
+00:16:56,060 --> 00:16:59,265
+This is 3 candles on the one minute chart.
+
+317
+00:16:59,265 --> 00:17:04,795
+So what you have here... is the SS level.
+
+318
+00:17:04,795 --> 00:17:07,290
+You have the ISS level.
+
+319
+00:17:07,290 --> 00:17:08,310
+Then you have the
+
+320
+00:17:12,530 --> 00:17:21,350
+What differentiates these levels with one another is understanding that these can all be
+
+321
+00:17:21,350 --> 00:17:23,735
+tapped into this one.
+
+322
+00:17:23,735 --> 00:17:25,870
+What do I mean?
+
+323
+00:17:25,870 --> 00:17:31,170
+Well, the ISS can be inside the shitshow level.
+
+324
+00:17:32,410 --> 00:17:36,670
+The CBC can be inside the ISS level.
+
+325
+00:17:38,310 --> 00:17:40,845
+And then you have something more advanced,
+
+326
+00:17:40,845 --> 00:17:44,225
+which is the simply the tick chart level,
+
+327
+00:17:44,225 --> 00:17:47,460
+which is on a very advanced material.
+
+328
+00:17:47,460 --> 00:17:51,430
+But that's when you're reading the ticks inside each and every single one mini candle.
+
+329
+00:17:53,230 --> 00:17:56,220
+And that's how I can have very,
+
+330
+00:17:56,220 --> 00:17:57,590
+very, very tight stop losses.
+
+331
+00:17:59,870 --> 00:18:02,250
+So this is what we got working with.
+
+332
+00:18:03,390 --> 00:18:04,655
+And this, by the way,
+
+333
+00:18:04,655 --> 00:18:07,810
+I can actually just do this.
+
+334
+00:18:10,110 --> 00:18:12,410
+And you're essentially going to see this.
+
+335
+00:18:16,410 --> 00:18:20,435
+All of this stuff is multi-time frame sequences.
+
+336
+00:18:20,435 --> 00:18:26,950
+You are utilizing all of this in here when you want to take a trade.
+
+337
+00:18:28,650 --> 00:18:32,660
+This stuff is extremely,
+
+338
+00:18:32,660 --> 00:18:40,370
+extremely powerful because you will be able to get into a trade right here with a
+
+339
+00:18:40,370 --> 00:18:44,690
+one-point stop and target the 20 points.
+
+340
+00:18:47,710 --> 00:18:49,030
+You are, for example,
+
+341
+00:18:49,030 --> 00:18:52,745
+seeing... you've seen Hakko trade as well.
+
+342
+00:18:52,745 --> 00:18:57,830
+I'm just bringing him up as he is having some sort of breakthrough through the tick charts
+
+343
+00:18:57,830 --> 00:18:58,645
+recently.
+
+344
+00:18:58,645 --> 00:19:03,750
+He's utilizing this and he might look into something like that.
+
+345
+00:19:06,670 --> 00:19:08,565
+So he's getting a very,
+
+346
+00:19:08,565 --> 00:19:14,610
+very tight entry and taking its profits before he's being correct.
+
+347
+00:19:15,830 --> 00:19:16,430
+Right?
+
+348
+00:19:18,590 --> 00:19:22,930
+So you can utilize the tick chart within the CBC,
+
+349
+00:19:22,930 --> 00:19:25,930
+within the ISS, within into the shit show level.
+
+350
+00:19:29,490 --> 00:19:34,590
+And the crazy part about this is that you also have this.
+
+351
+00:19:44,960 --> 00:19:52,580
+What you have right here is the shit show level going back into the ISS into the CBC,
+
+352
+00:19:52,580 --> 00:19:55,600
+into the tick chart for it to explode.
+
+353
+00:19:55,600 --> 00:19:58,010
+But you can utilize it backwards as well.
+
+354
+00:19:58,010 --> 00:20:00,620
+Tick chart into CBC, into ISS into shit show level.
+
+355
+00:20:02,140 --> 00:20:08,050
+So you can utilize this as some sort of ecosystem that just goes around and around.
+
+356
+00:20:08,050 --> 00:20:13,480
+What you have right here is the greatest drawing of all time.
+
+357
+00:20:15,500 --> 00:20:16,180
+So if you look at the chart here.
+
+358
+00:20:20,560 --> 00:20:29,380
+CBC, ISS, SS, or SS,
+
+359
+00:20:37,410 --> 00:20:43,910
+ISS, CBC, and maybe even tick chart.
+
+360
+00:20:51,510 --> 00:20:54,610
+And then price will explode from here.
+
+361
+00:20:55,630 --> 00:20:59,645
+So you can narrow down price into the very,
+
+362
+00:20:59,645 --> 00:21:04,250
+very last point where it has to give a huge explosion away from it.
+
+363
+00:21:06,210 --> 00:21:09,980
+Or you can see it expanding and expanding and expanding.
+
+364
+00:21:09,980 --> 00:21:14,055
+You will see that everywhere in the chart in the future.
+
+365
+00:21:14,055 --> 00:21:15,535
+And a matter of fact,
+
+366
+00:21:15,535 --> 00:21:21,215
+this doesn't stop here because price never ends to create bigger and bigger and bigger.
+
+367
+00:21:21,215 --> 00:21:24,480
+And hence, this is the reason why the market,
+
+368
+00:21:24,480 --> 00:21:27,450
+people say the market over time will only go up.
+
+369
+00:21:30,630 --> 00:21:32,350
+Because it has begun,
+
+370
+00:21:32,350 --> 00:21:34,610
+but it just has never stopped.
+
+371
+00:21:35,810 --> 00:21:38,010
+And once price did this.
+
+372
+00:21:42,840 --> 00:21:44,145
+And now it's going to expand,
+
+373
+00:21:44,145 --> 00:21:44,680
+expand, expand.
+
+374
+00:21:46,060 --> 00:21:49,115
+That's why you're also seeing why price is ever expanding.
+
+375
+00:21:49,115 --> 00:21:51,300
+That's why we're sitting at 25,000,
+
+376
+00:21:51,300 --> 00:21:52,140
+as we speak, right?
+
+377
+00:21:53,420 --> 00:21:56,155
+That's why we're sitting at these type of levels.
+
+378
+00:21:56,155 --> 00:21:58,315
+Because at the end of the day,
+
+379
+00:21:58,315 --> 00:21:59,555
+price is just...
+
+380
+00:21:59,555 --> 00:22:03,180
+ever expanding in the form of price.
+
+381
+00:22:05,220 --> 00:22:07,400
+It will only tend to expand.
+
+382
+00:22:09,340 --> 00:22:11,280
+In the beginning, when the market opened,
+
+383
+00:22:11,280 --> 00:22:13,340
+you had a daily range of 10 points.
+
+384
+00:22:16,200 --> 00:22:18,080
+Now we're sitting at 2,
+
+385
+00:22:18,080 --> 00:22:19,520
+300 and that's normal.
+
+386
+00:22:21,140 --> 00:22:25,725
+That's because price just expands into bigger and bigger and bigger and bigger and bigger,
+
+387
+00:22:25,725 --> 00:22:26,650
+right?
+
+388
+00:22:26,650 --> 00:22:28,220
+This is the reason for it.
+
+389
+00:22:30,780 --> 00:22:33,000
+So what you have right in here...
+
+390
+00:22:34,740 --> 00:22:35,480
+is this.
+
+391
+00:22:50,810 --> 00:22:52,550
+You have that big 2.
+
+392
+00:22:52,550 --> 00:22:54,160
+You have that 2 in here.
+
+393
+00:22:54,160 --> 00:22:56,050
+And then you have a CBC2.
+
+394
+00:22:58,530 --> 00:23:01,790
+Price moves lower, you can utilize CBC2s in here as well.
+
+395
+00:23:03,170 --> 00:23:04,910
+It moves down into here.
+
+396
+00:23:04,910 --> 00:23:07,370
+Price will most likely do something like that,
+
+397
+00:23:07,370 --> 00:23:07,610
+maybe.
+
+398
+00:23:09,370 --> 00:23:10,650
+That's maybe the ISS.
+
+399
+00:23:12,830 --> 00:23:14,610
+And now you can utilize the tick chart on it.
+
+400
+00:23:17,650 --> 00:23:19,510
+To take along in here to go up.
+
+401
+00:23:22,370 --> 00:23:23,670
+Matter of fact...
+
+402
+00:23:36,820 --> 00:23:37,715
+See this?
+
+403
+00:23:37,715 --> 00:23:39,510
+I would say this is an ISS.
+
+404
+00:23:39,510 --> 00:23:41,220
+It most likely looks like an ISS.
+
+405
+00:23:42,500 --> 00:23:44,015
+And what I did in here,
+
+406
+00:23:44,015 --> 00:23:47,535
+I utilized the tick chart inside the ISS.
+
+407
+00:23:47,535 --> 00:23:49,010
+To move lower.
+
+408
+00:23:49,010 --> 00:23:50,400
+Multi-time from sequence.
+
+409
+00:23:53,280 --> 00:23:58,120
+So what you are essentially watching and utilizing in here...
+
+410
+00:24:00,630 --> 00:24:04,195
+is essentially something that is very,
+
+411
+00:24:04,195 --> 00:24:05,055
+very powerful.
+
+412
+00:24:05,055 --> 00:24:08,520
+It's multi-time frame that is ever flowing,
+
+413
+00:24:08,520 --> 00:24:10,390
+ever ongoing, right?
+
+414
+00:24:10,390 --> 00:24:16,250
+So I'll dig down into what a CBC is in just a sec.
+
+415
+00:24:16,250 --> 00:24:18,010
+Because that's something we need to run over.
+
+416
+00:24:19,470 --> 00:24:21,810
+But what you have in here is that...
+
+417
+00:24:21,810 --> 00:24:27,030
+You need to understand that the more things we on-go...
+
+418
+00:24:27,030 --> 00:24:30,670
+The more things that it pushes towards these levels...
+
+419
+00:24:30,670 --> 00:24:32,910
+If you're seeing this P2 right here...
+
+420
+00:24:32,910 --> 00:24:36,495
+You can take a huge entry,
+
+421
+00:24:36,495 --> 00:24:36,880
+right?
+
+422
+00:24:36,880 --> 00:24:38,045
+Just like this.
+
+423
+00:24:38,045 --> 00:24:39,235
+Take that entry.
+
+424
+00:24:39,235 --> 00:24:40,570
+It's gonna look like this.
+
+425
+00:24:44,390 --> 00:24:47,055
+Sure, 1.6 is, I guess,
+
+426
+00:24:47,055 --> 00:24:47,330
+okay.
+
+427
+00:24:48,810 --> 00:24:50,750
+But on the inside of here...
+
+428
+00:24:50,750 --> 00:24:52,620
+You will have this happening.
+
+429
+00:24:52,620 --> 00:24:54,120
+Up, down, up, right?
+
+430
+00:24:54,120 --> 00:24:55,925
+So now your stop goes to here,
+
+431
+00:24:55,925 --> 00:24:56,150
+maybe.
+
+432
+00:24:57,730 --> 00:24:59,530
+And then inside of this one...
+
+433
+00:24:59,530 --> 00:25:01,115
+You might be utilizing this.
+
+434
+00:25:01,115 --> 00:25:02,510
+So now your stop goes up.
+
+435
+00:25:03,910 --> 00:25:05,970
+And then inside of this...
+
+436
+00:25:05,970 --> 00:25:07,930
+You might be utilizing the tick charts.
+
+437
+00:25:07,930 --> 00:25:10,975
+Which means your stop goes even further up.
+
+438
+00:25:10,975 --> 00:25:14,890
+And now from a 1.6R...
+
+439
+00:25:14,890 --> 00:25:18,505
+You all the way went back up into a 20R.
+
+440
+00:25:18,505 --> 00:25:20,745
+By utilizing the multi-time frame.
+
+441
+00:25:20,745 --> 00:25:22,670
+You can see that you have a lot of tick chart sequences that are playing out in front of
+
+442
+00:25:22,670 --> 00:25:23,100
+you.
+
+443
+00:25:23,100 --> 00:25:26,995
+And it's going to happen in the same manner...
+
+444
+00:25:26,995 --> 00:25:32,610
+That you're utilizing the basic sequence foundation that you have just sent in your
+
+445
+00:25:32,610 --> 00:25:33,210
+homework form.
+
+446
+00:25:37,000 --> 00:25:38,380
+That's what you're seeing right here.
+
+447
+00:25:41,060 --> 00:25:48,415
+So the CBCs are something that I tend to use a whole lot in my trading.
+
+448
+00:25:48,415 --> 00:25:50,540
+Some people do as well.
+
+449
+00:25:50,540 --> 00:25:57,605
+I love to use the tick chart and CBCs as just my last point in which price can go down.
+
+450
+00:25:57,605 --> 00:25:59,025
+Why do I do that?
+
+451
+00:25:59,025 --> 00:26:01,780
+Well, if that CBC does not work...
+
+452
+00:26:01,780 --> 00:26:06,520
+It means that my entire idea of that trade is most likely going to fail.
+
+453
+00:26:08,760 --> 00:26:12,760
+The reason why I'm getting in with such a tight stop loss right there...
+
+454
+00:26:12,760 --> 00:26:14,680
+Is just because if that happens...
+
+455
+00:26:14,680 --> 00:26:16,400
+If I tend to be stopped out...
+
+456
+00:26:16,400 --> 00:26:19,690
+I know that this is the point...
+
+457
+00:26:19,690 --> 00:26:24,820
+In which a whole new set of sequences are going to start off with us going to the upside.
+
+458
+00:26:26,480 --> 00:26:29,030
+Because at some point it has to change.
+
+459
+00:26:29,030 --> 00:26:29,860
+Watch it.
+
+460
+00:26:34,600 --> 00:26:35,925
+What just happened?
+
+461
+00:26:35,925 --> 00:26:36,760
+Look at this.
+
+462
+00:26:42,090 --> 00:26:42,530
+Doink.
+
+463
+00:26:46,370 --> 00:26:47,010
+See that?
+
+464
+00:26:48,230 --> 00:26:48,810
+Fascinating, huh?
+
+465
+00:26:55,690 --> 00:26:57,130
+Because what happens is...
+
+466
+00:26:57,130 --> 00:26:59,410
+If I get in here and if that gets ran...
+
+467
+00:26:59,410 --> 00:27:00,995
+A whole new sequence will set off.
+
+468
+00:27:00,995 --> 00:27:03,155
+And I don't know which way it's going at that point.
+
+469
+00:27:03,155 --> 00:27:05,710
+I just know that if price wants to go higher from here...
+
+470
+00:27:05,710 --> 00:27:07,075
+It's going to shoot back up.
+
+471
+00:27:07,075 --> 00:27:08,790
+Because price can do this very thing right here.
+
+472
+00:27:11,110 --> 00:27:12,250
+But if it doesn't...
+
+473
+00:27:12,250 --> 00:27:14,080
+It will stop me out.
+
+474
+00:27:14,080 --> 00:27:17,115
+And that means I'm wrong with my idea.
+
+475
+00:27:17,115 --> 00:27:19,760
+On the big perspective...
+
+476
+00:27:19,760 --> 00:27:21,910
+But utilizing the smaller time frame.
+
+477
+00:27:23,450 --> 00:27:27,705
+And that's the power of pulling in your stop loss into a very tight one.
+
+478
+00:27:27,705 --> 00:27:30,160
+Instead of having a huge stop loss.
+
+479
+00:27:30,160 --> 00:27:33,570
+And you know that you're already being wrong over here.
+
+480
+00:27:34,590 --> 00:27:38,090
+But there's so many people living in denial of being wrong.
+
+481
+00:27:38,090 --> 00:27:42,185
+So that they tend to hold on their trade for eternity.
+
+482
+00:27:42,185 --> 00:27:44,115
+Because they say...
+
+483
+00:27:44,115 --> 00:27:45,670
+Let me just set and forget.
+
+484
+00:27:47,210 --> 00:27:50,690
+Well there's a reason you got in.
+
+485
+00:27:50,690 --> 00:27:52,990
+If you got stopped out.
+
+486
+00:27:52,990 --> 00:27:54,860
+That means you've done something wrong.
+
+487
+00:27:54,860 --> 00:27:56,970
+You misinterpreted the market.
+
+488
+00:27:56,970 --> 00:27:59,995
+You have a misunderstanding of what's going to happen.
+
+489
+00:27:59,995 --> 00:28:02,905
+And you can realize that way before hand.
+
+490
+00:28:02,905 --> 00:28:04,430
+Way before right?
+
+491
+00:28:08,320 --> 00:28:10,400
+So that's definitely something...
+
+492
+00:28:13,890 --> 00:28:16,090
+That you can utilize and follow along with.
+
+493
+00:28:24,350 --> 00:28:29,415
+So this is in essence the basic foundation of multi time frame sequence.
+
+494
+00:28:29,415 --> 00:28:31,490
+This is the so called advanced sequence.
+
+495
+00:28:33,030 --> 00:28:37,375
+So you're going to follow along with how price is tapping into this.
+
+496
+00:28:37,375 --> 00:28:38,275
+Moving into here.
+
+497
+00:28:38,275 --> 00:28:40,240
+Now we have tapped into that too.
+
+498
+00:28:40,240 --> 00:28:43,975
+That does not mean that this too is going to succeed.
+
+499
+00:28:43,975 --> 00:28:45,330
+Because price can do this.
+
+500
+00:28:48,310 --> 00:28:49,810
+Oh there you go it failed.
+
+501
+00:28:52,250 --> 00:28:53,630
+Well or it didn't.
+
+502
+00:28:55,350 --> 00:28:57,365
+Because if price does that.
+
+503
+00:28:57,365 --> 00:28:59,740
+Price might do that.
+
+504
+00:28:59,740 --> 00:29:01,590
+How do you explain it?
+
+505
+00:29:01,590 --> 00:29:04,830
+Well if there's a 2 up top here.
+
+506
+00:29:05,970 --> 00:29:08,725
+It could definitely just be that that's a 2.
+
+507
+00:29:08,725 --> 00:29:10,020
+Into a 3.
+
+508
+00:29:10,020 --> 00:29:13,450
+And now you have a 3 inside the big 2.
+
+509
+00:29:15,770 --> 00:29:16,740
+That's numbers.
+
+510
+00:29:16,740 --> 00:29:17,580
+Characteristics.
+
+511
+00:29:17,580 --> 00:29:19,490
+Which we're going to dive into in the future as well.
+
+512
+00:29:22,850 --> 00:29:25,600
+So this very stuff right here.
+
+513
+00:29:25,600 --> 00:29:28,910
+Is extremely powerful when it comes to.
+
+514
+00:29:30,070 --> 00:29:31,050
+Understanding direction.
+
+515
+00:29:33,390 --> 00:29:34,920
+Of the market as well.
+
+516
+00:29:34,920 --> 00:29:37,755
+Multi time frame sequence is key.
+
+517
+00:29:37,755 --> 00:29:42,090
+Everybody that are making big type of Rs today.
+
+518
+00:29:43,370 --> 00:29:44,635
+Everybody.
+
+519
+00:29:44,635 --> 00:29:46,000
+In this group.
+
+520
+00:29:46,000 --> 00:29:47,730
+That are pulling in heaps.
+
+521
+00:29:47,730 --> 00:29:49,830
+And heaps of it.
+
+522
+00:29:49,830 --> 00:29:52,925
+They're utilizing the multi time frame sequence.
+
+523
+00:29:52,925 --> 00:29:56,210
+I have yet to see one single person.
+
+524
+00:29:57,430 --> 00:29:59,490
+That don't use multi time frame sequence.
+
+525
+00:30:01,930 --> 00:30:03,410
+Pulling in a lot of Rs.
+
+526
+00:30:07,830 --> 00:30:08,910
+I've yet to see it.
+
+527
+00:30:10,870 --> 00:30:13,930
+Everybody is utilizing multi time frame sequences.
+
+528
+00:30:14,990 --> 00:30:16,730
+Everybody is seeing this stuff.
+
+529
+00:30:17,730 --> 00:30:18,885
+And you are getting there.
+
+530
+00:30:18,885 --> 00:30:20,945
+And this is how you explain it.
+
+531
+00:30:20,945 --> 00:30:24,535
+The reason why a 3 can be at the 2.
+
+532
+00:30:24,535 --> 00:30:26,860
+Is because on a different time frame.
+
+533
+00:30:26,860 --> 00:30:28,220
+There might be.
+
+534
+00:30:28,220 --> 00:30:30,245
+A 2 on the downside.
+
+535
+00:30:30,245 --> 00:30:32,385
+This might be the ISS 2.
+
+536
+00:30:32,385 --> 00:30:34,935
+Because if price as with this 2.
+
+537
+00:30:34,935 --> 00:30:37,775
+Runs up higher into this big 2.
+
+538
+00:30:37,775 --> 00:30:40,800
+Now we have that 3 that wants to go lower.
+
+539
+00:30:40,800 --> 00:30:42,025
+To sweep that low.
+
+540
+00:30:42,025 --> 00:30:45,255
+And we have this big 2 that wants to go down here.
+
+541
+00:30:45,255 --> 00:30:46,290
+To sweep that 1.
+
+542
+00:30:50,350 --> 00:30:53,590
+So now we have a reason to run lower.
+
+543
+00:30:54,950 --> 00:30:56,090
+Alright so.
+
+544
+00:30:57,270 --> 00:30:59,210
+What does this tell you?
+
+545
+00:31:02,890 --> 00:31:04,510
+Well what it tells you.
+
+546
+00:31:05,530 --> 00:31:09,830
+Is that every single turning point.
+
+547
+00:31:11,950 --> 00:31:14,255
+Every turning point.
+
+548
+00:31:14,255 --> 00:31:17,540
+Has a sequence that tells you.
+
+549
+00:31:17,540 --> 00:31:19,230
+When it's going to turn around.
+
+550
+00:31:23,230 --> 00:31:26,050
+I'm talking 100%.
+
+551
+00:31:27,290 --> 00:31:30,355
+Of every turning point in the market.
+
+552
+00:31:30,355 --> 00:31:32,950
+Will be explained through the numbers.
+
+553
+00:31:34,150 --> 00:31:35,650
+And guess what my guys.
+
+554
+00:31:37,630 --> 00:31:39,130
+You will know.
+
+555
+00:31:40,610 --> 00:31:44,035
+When price is going to turn around.
+
+556
+00:31:44,035 --> 00:31:46,470
+And read it like a book.
+
+557
+00:31:52,010 --> 00:31:53,130
+That's what's happening.
+
+558
+00:31:59,450 --> 00:32:00,870
+Are you guys following along?
+
+559
+00:32:05,730 --> 00:32:08,490
+Because if there's something I want you guys.
+
+560
+00:32:08,490 --> 00:32:12,140
+To bring with you after today's lecture.
+
+561
+00:32:12,140 --> 00:32:13,585
+It's going to be.
+
+562
+00:32:13,585 --> 00:32:14,800
+The very sentence.
+
+563
+00:32:14,800 --> 00:32:16,430
+Every turning point.
+
+564
+00:32:17,690 --> 00:32:18,730
+Is a sequence.
+
+565
+00:32:21,530 --> 00:32:23,310
+And I can't stress that enough.
+
+566
+00:32:26,390 --> 00:32:29,080
+And I don't only want you to understand it.
+
+567
+00:32:29,080 --> 00:32:30,330
+I want you to believe it.
+
+568
+00:32:32,890 --> 00:32:34,120
+And if you don't.
+
+569
+00:32:34,120 --> 00:32:35,330
+I'll make sure you will.
+
+570
+00:32:36,710 --> 00:32:38,930
+You will believe it after this lecture.
+
+571
+00:32:38,930 --> 00:32:39,830
+Don't you worry about it.
+
+572
+00:32:43,730 --> 00:32:45,410
+The CBC's work in this manner.
+
+573
+00:32:51,280 --> 00:32:52,700
+A couple of rules to it.
+
+574
+00:33:14,450 --> 00:33:15,590
+It feels like I'm getting.
+
+575
+00:33:17,670 --> 00:33:19,230
+More and more efficient.
+
+576
+00:33:19,230 --> 00:33:20,820
+With drawing these out.
+
+577
+00:33:20,820 --> 00:33:22,030
+Because I've done it before.
+
+578
+00:33:22,030 --> 00:33:22,270
+Right?
+
+579
+00:33:52,250 --> 00:33:58,210
+We have three scenarios of how a sequence inside the CBC can look like.
+
+580
+00:34:05,390 --> 00:34:07,110
+I even forgot to put this on.
+
+581
+00:34:08,450 --> 00:34:24,450
+So this CBC right in here is utilizing the entirety of how price might turn around in the
+
+582
+00:34:24,450 --> 00:34:24,750
+market.
+
+583
+00:34:27,450 --> 00:34:29,750
+One rule behind CBC...
+
+584
+00:34:31,030 --> 00:34:35,310
+Well, we're actually going to run into a separate lecture because this is taking you to
+
+585
+00:34:35,310 --> 00:34:37,530
+some advanced shit.
+
+586
+00:34:37,530 --> 00:34:39,890
+So I'll simply explain this.
+
+587
+00:34:39,890 --> 00:34:44,930
+You don't need to understand why this and that because we're going to run into that as
+
+588
+00:34:44,930 --> 00:34:45,150
+well.
+
+589
+00:34:46,670 --> 00:34:49,095
+But these are the rules behind it.
+
+590
+00:34:49,095 --> 00:34:51,940
+This one is failed.
+
+591
+00:34:51,940 --> 00:34:54,275
+This one is failed.
+
+592
+00:34:54,275 --> 00:34:54,745
+This one is failed.
+
+593
+00:34:54,745 --> 00:34:56,630
+This one is successful.
+
+594
+00:34:56,630 --> 00:35:06,150
+Now, as you can see, there is more ways for the CBC to fail rather than the CBC to
+
+595
+00:35:06,150 --> 00:35:06,490
+succeed.
+
+596
+00:35:08,550 --> 00:35:09,450
+Isn't that fascinating?
+
+597
+00:35:11,290 --> 00:35:13,820
+What that should tell you is,
+
+598
+00:35:13,820 --> 00:35:20,390
+number one, the CBCs tend to fail more times than the successful ones.
+
+599
+00:35:21,410 --> 00:35:23,650
+But when you compare...
+
+600
+00:35:23,650 --> 00:35:24,700
+When you add...
+
+601
+00:35:24,700 --> 00:35:29,410
+When you add up the successful ones with a higher timeframe.
+
+602
+00:35:31,590 --> 00:35:34,595
+As we know, this is a lower timeframe one,
+
+603
+00:35:34,595 --> 00:35:35,170
+right?
+
+604
+00:35:35,170 --> 00:35:36,025
+CBCs, right?
+
+605
+00:35:36,025 --> 00:35:39,765
+We can run back into this stuff down here again.
+
+606
+00:35:39,765 --> 00:35:41,640
+CBC, ISS, SS, right?
+
+607
+00:35:41,640 --> 00:35:48,610
+But if you combine the successful with a high timeframe procedure and understanding of the
+
+608
+00:35:48,610 --> 00:35:49,950
+market, guess what?
+
+609
+00:35:49,950 --> 00:35:53,230
+That is going to be a very high likely setup.
+
+610
+00:35:56,810 --> 00:36:05,160
+What you're going to realize just now is that all of you that have done the homework,
+
+611
+00:36:05,160 --> 00:36:15,090
+all of you see that you've already done this without you even understanding it.
+
+612
+00:36:17,450 --> 00:36:18,750
+Because take a guess.
+
+613
+00:36:21,210 --> 00:36:22,320
+Up.
+
+614
+00:36:22,320 --> 00:36:23,705
+Down.
+
+615
+00:36:23,705 --> 00:36:24,470
+Up.
+
+616
+00:36:25,510 --> 00:36:26,270
+Sweep it.
+
+617
+00:36:27,870 --> 00:36:28,650
+Fail two.
+
+618
+00:36:30,690 --> 00:36:31,475
+Up.
+
+619
+00:36:31,475 --> 00:36:32,560
+Down.
+
+620
+00:36:32,560 --> 00:36:33,540
+Up.
+
+621
+00:36:33,540 --> 00:36:35,055
+Run two lows.
+
+622
+00:36:35,055 --> 00:36:35,910
+Fail two.
+
+623
+00:36:37,150 --> 00:36:37,935
+Up.
+
+624
+00:36:37,935 --> 00:36:38,840
+Down.
+
+625
+00:36:38,840 --> 00:36:39,805
+Up.
+
+626
+00:36:39,805 --> 00:36:41,115
+Sweep it.
+
+627
+00:36:41,115 --> 00:36:42,050
+Successful two.
+
+628
+00:36:51,370 --> 00:36:52,530
+Do you guys see it?
+
+629
+00:36:55,690 --> 00:36:57,085
+This is what you've been doing.
+
+630
+00:36:57,085 --> 00:37:00,750
+This is what you've been practicing through your own sequence when you've done the
+
+631
+00:37:00,750 --> 00:37:00,910
+homework.
+
+632
+00:37:05,890 --> 00:37:06,350
+And...
+
+633
+00:37:07,990 --> 00:37:13,090
+What I'm saying here and what should blow your mind is that...
+
+634
+00:37:13,090 --> 00:37:15,750
+Every single candle...
+
+635
+00:37:15,750 --> 00:37:17,485
+Let me say that again.
+
+636
+00:37:17,485 --> 00:37:24,770
+Every single candle in the market is at the end of the day a breathing room.
+
+637
+00:37:28,230 --> 00:37:30,680
+If there's two candles next to one another,
+
+638
+00:37:30,680 --> 00:37:32,170
+there's a breathing room.
+
+639
+00:37:33,730 --> 00:37:36,470
+But just on a different timeframe that you're not used to seeing.
+
+640
+00:37:37,850 --> 00:37:41,490
+And holy smokes what this is going to blow your mind.
+
+641
+00:37:42,930 --> 00:37:46,440
+When you start to read it like this after this lecture.
+
+642
+00:37:46,440 --> 00:37:48,390
+You think breathing rooms change your mind?
+
+643
+00:37:49,830 --> 00:37:50,510
+God dang.
+
+644
+00:37:59,290 --> 00:38:00,570
+Are you guys ready for this?
+
+645
+00:38:04,530 --> 00:38:05,350
+You guys ready?
+
+646
+00:38:10,370 --> 00:38:11,070
+This is...
+
+647
+00:38:11,070 --> 00:38:12,170
+This is a random...
+
+648
+00:38:12,170 --> 00:38:14,210
+This is a random point in price.
+
+649
+00:38:14,210 --> 00:38:16,310
+I can pick wherever you want to.
+
+650
+00:38:19,720 --> 00:38:22,540
+But this right here is a random point in price.
+
+651
+00:38:29,560 --> 00:38:30,780
+Look at this for example.
+
+652
+00:38:35,260 --> 00:38:35,850
+Up.
+
+653
+00:38:35,850 --> 00:38:36,690
+Down.
+
+654
+00:38:36,690 --> 00:38:37,565
+Up.
+
+655
+00:38:37,565 --> 00:38:38,845
+Runs two lows.
+
+656
+00:38:38,845 --> 00:38:39,580
+Failed two.
+
+657
+00:38:41,320 --> 00:38:42,525
+Up.
+
+658
+00:38:42,525 --> 00:38:43,525
+Down.
+
+659
+00:38:43,525 --> 00:38:44,235
+Up.
+
+660
+00:38:44,235 --> 00:38:45,835
+Run two highs.
+
+661
+00:38:45,835 --> 00:38:46,800
+Failed two.
+
+662
+00:38:47,900 --> 00:38:48,880
+Run one.
+
+663
+00:38:48,880 --> 00:38:50,100
+One low.
+
+664
+00:38:50,100 --> 00:38:50,880
+Failed two.
+
+665
+00:38:50,880 --> 00:38:51,680
+Into two.
+
+666
+00:38:51,680 --> 00:38:52,650
+This is your long.
+
+667
+00:38:52,650 --> 00:38:53,180
+Go up.
+
+668
+00:38:58,340 --> 00:38:59,395
+High.
+
+669
+00:38:59,395 --> 00:39:00,070
+Right?
+
+670
+00:39:00,070 --> 00:39:00,670
+Look at this.
+
+671
+00:39:00,670 --> 00:39:02,100
+Next couple candles.
+
+672
+00:39:03,580 --> 00:39:04,480
+Run that low.
+
+673
+00:39:06,360 --> 00:39:06,800
+Long.
+
+674
+00:39:12,620 --> 00:39:13,120
+Low.
+
+675
+00:39:13,120 --> 00:39:13,670
+Low.
+
+676
+00:39:13,670 --> 00:39:14,705
+Run both of them.
+
+677
+00:39:14,705 --> 00:39:15,425
+Failed two.
+
+678
+00:39:15,425 --> 00:39:15,680
+Right?
+
+679
+00:39:15,680 --> 00:39:17,595
+Run one high.
+
+680
+00:39:17,595 --> 00:39:18,600
+Run itself.
+
+681
+00:39:19,920 --> 00:39:20,760
+Go up.
+
+682
+00:39:20,760 --> 00:39:20,980
+Right?
+
+683
+00:39:24,040 --> 00:39:24,980
+Go down.
+
+684
+00:39:24,980 --> 00:39:25,570
+Up.
+
+685
+00:39:25,570 --> 00:39:26,350
+Down.
+
+686
+00:39:26,350 --> 00:39:27,080
+Up.
+
+687
+00:39:27,080 --> 00:39:27,840
+Failed two.
+
+688
+00:39:30,100 --> 00:39:31,700
+That also turned into a re-newo.
+
+689
+00:39:31,700 --> 00:39:32,660
+Price can do that.
+
+690
+00:39:37,820 --> 00:39:43,500
+Every turning point in the market that you see is a failed two or a successful two.
+
+691
+00:39:44,880 --> 00:39:45,660
+Every turning point.
+
+692
+00:39:52,820 --> 00:39:53,790
+Sweep one low.
+
+693
+00:39:53,790 --> 00:39:54,555
+That's a two.
+
+694
+00:39:54,555 --> 00:39:55,840
+Into a three.
+
+695
+00:39:55,840 --> 00:39:57,000
+Runs that low.
+
+696
+00:39:57,000 --> 00:39:57,860
+Four or five.
+
+697
+00:39:57,860 --> 00:39:58,725
+Goes down.
+
+698
+00:39:58,725 --> 00:39:59,740
+Goes up.
+
+699
+00:39:59,740 --> 00:40:00,870
+Failed two.
+
+700
+00:40:00,870 --> 00:40:01,980
+Goes up again.
+
+701
+00:40:01,980 --> 00:40:04,585
+Goes up in here.
+
+702
+00:40:04,585 --> 00:40:05,700
+Sweeps that low.
+
+703
+00:40:05,700 --> 00:40:06,900
+Going higher.
+
+704
+00:40:08,080 --> 00:40:08,560
+Two.
+
+705
+00:40:16,040 --> 00:40:16,640
+Question.
+
+706
+00:40:16,640 --> 00:40:18,725
+If you only count three candles in CBC,
+
+707
+00:40:18,725 --> 00:40:22,550
+doesn't that mean that we never count the four or five on CBC?
+
+708
+00:40:22,550 --> 00:40:27,065
+I never tend to do that because here's a rule to it,
+
+709
+00:40:27,065 --> 00:40:28,860
+and that was what I didn't want to get into,
+
+710
+00:40:28,860 --> 00:40:30,520
+but I'm going to get into that now anyways.
+
+711
+00:40:34,160 --> 00:40:39,620
+CBCs, in essence, should not be viewed as a separate sequence.
+
+712
+00:40:41,980 --> 00:40:43,560
+It's too low of a time frame.
+
+713
+00:40:43,560 --> 00:40:50,885
+Trading the CBCs by itself will get you stopped out more times than you succeed,
+
+714
+00:40:50,885 --> 00:40:55,370
+unless you pair it together with a higher type of perspective.
+
+715
+00:40:55,370 --> 00:40:57,040
+Sweeping a breathing room,
+
+716
+00:40:57,040 --> 00:40:58,640
+then tapping into a CBC,
+
+717
+00:40:58,640 --> 00:41:00,625
+and then utilizing it.
+
+718
+00:41:00,625 --> 00:41:03,280
+If you're only going to trade the CBCs,
+
+719
+00:41:03,280 --> 00:41:05,630
+you will be stopped out more times than not.
+
+720
+00:41:05,630 --> 00:41:05,860
+Why?
+
+721
+00:41:15,140 --> 00:41:16,160
+This is the reason.
+
+722
+00:41:19,820 --> 00:41:21,325
+What will you have at the end of the day?
+
+723
+00:41:21,325 --> 00:41:23,080
+33% win rate or something?
+
+724
+00:41:26,400 --> 00:41:26,890
+Why?
+
+725
+00:41:26,890 --> 00:41:30,060
+Because this is 33% and this is 33%.
+
+726
+00:41:30,060 --> 00:41:33,800
+For example, I don't have the specific statistics on how many times it fails.
+
+727
+00:41:35,140 --> 00:41:39,375
+But if you compare, if you add this to a higher time frame,
+
+728
+00:41:39,375 --> 00:41:42,160
+this is going to turn into a huge amount.
+
+729
+00:41:42,160 --> 00:41:44,280
+Of win rate.
+
+730
+00:41:46,220 --> 00:41:49,475
+So trading CBCs by itself is dumb.
+
+731
+00:41:49,475 --> 00:41:52,660
+Understanding how prices are shifting is good.
+
+732
+00:41:55,360 --> 00:42:00,560
+So this should be viewed as your entry point and how prices are shifting inside something
+
+733
+00:42:00,560 --> 00:42:02,465
+bigger, inside your story,
+
+734
+00:42:02,465 --> 00:42:04,340
+inside the bigger technical.
+
+735
+00:42:04,340 --> 00:42:05,140
+Right?
+
+736
+00:42:07,100 --> 00:42:11,740
+So now you know that every turning point in the market is a sequence.
+
+737
+00:42:13,200 --> 00:42:16,060
+Because CBCs are, in essence,
+
+738
+00:42:16,060 --> 00:42:19,500
+a smaller time frame sequence but shouldn't be viewed as one.
+
+739
+00:42:21,320 --> 00:42:24,545
+Because the lower time frame we go in price,
+
+740
+00:42:24,545 --> 00:42:28,820
+it's more likely stopping you out.
+
+741
+00:42:29,880 --> 00:42:31,485
+If you go down to the take chart,
+
+742
+00:42:31,485 --> 00:42:33,560
+it's more likely to stop you out.
+
+743
+00:42:36,900 --> 00:42:38,585
+If you trade it by itself.
+
+744
+00:42:38,585 --> 00:42:41,740
+But if you add the bigger context of it.
+
+745
+00:42:47,920 --> 00:42:50,160
+Then you have a better win rate.
+
+746
+00:42:55,810 --> 00:42:59,730
+So the 4 and 5, many times,
+
+747
+00:42:59,730 --> 00:43:01,965
+I don't tend to view it as that.
+
+748
+00:43:01,965 --> 00:43:05,955
+Many times, if we reach the 4 and 5 smear,
+
+749
+00:43:05,955 --> 00:43:07,110
+watch this.
+
+750
+00:43:07,110 --> 00:43:10,085
+You're about to be mind blown.
+
+751
+00:43:10,085 --> 00:43:10,730
+Alright?
+
+752
+00:43:11,950 --> 00:43:13,705
+Imagine this being a CBC.
+
+753
+00:43:13,705 --> 00:43:14,290
+Right?
+
+754
+00:43:16,690 --> 00:43:20,205
+Imagine this being a CBC 2 sweeping one candle's high here.
+
+755
+00:43:20,205 --> 00:43:22,850
+And this is the other candle's high up top.
+
+756
+00:43:22,850 --> 00:43:24,170
+Price runs lower.
+
+757
+00:43:27,660 --> 00:43:30,440
+And then we run the sweep that CBC has to 4 and 5.
+
+758
+00:43:33,840 --> 00:43:35,800
+Many times, what this is...
+
+759
+00:43:36,840 --> 00:43:39,955
+Because we know that every 4 and 5 is essentially a 2,
+
+760
+00:43:39,955 --> 00:43:40,200
+right?
+
+761
+00:43:42,460 --> 00:43:44,200
+So what just happened in here...
+
+762
+00:43:44,200 --> 00:43:55,000
+Is that the CBC turned into what I mentioned in the beginning.
+
+763
+00:43:56,300 --> 00:44:00,105
+The CBC just turned into the ISS chart.
+
+764
+00:44:00,105 --> 00:44:03,280
+The ISS 2 from the CBC 4 and 5.
+
+765
+00:44:07,440 --> 00:44:11,340
+And the ISS 2 was swept.
+
+766
+00:44:12,700 --> 00:44:14,025
+So that's the 4 and 5,
+
+767
+00:44:14,025 --> 00:44:14,240
+right?
+
+768
+00:44:15,860 --> 00:44:18,180
+That's just the 2 on the ISS level.
+
+769
+00:44:21,180 --> 00:44:22,580
+And that should be like...
+
+770
+00:44:22,580 --> 00:44:24,540
+Holy smokes.
+
+771
+00:44:34,380 --> 00:44:35,635
+That makes so much sense.
+
+772
+00:44:35,635 --> 00:44:36,280
+Yeah, that's right.
+
+773
+00:44:38,700 --> 00:44:39,960
+And that right there...
+
+774
+00:44:39,960 --> 00:44:47,010
+Is in essence the multi-time frame sequence playing over and over and over and over.
+
+775
+00:44:47,010 --> 00:44:48,120
+And you know...
+
+776
+00:44:48,120 --> 00:44:48,820
+You know what?
+
+777
+00:44:51,100 --> 00:44:53,350
+What is crazy about this...
+
+778
+00:44:53,350 --> 00:44:53,960
+Is...
+
+779
+00:44:55,800 --> 00:44:57,890
+Is that it's just my favorite chart.
+
+780
+00:44:57,890 --> 00:44:59,420
+When you view it from that point.
+
+781
+00:45:07,030 --> 00:45:09,690
+If that's the 2, that means this is the 4 and 5.
+
+782
+00:45:09,690 --> 00:45:11,750
+Which means it's the 2 on the higher time frame.
+
+783
+00:45:11,750 --> 00:45:13,650
+Which means it's the 4 and 5 on the higher time frame.
+
+784
+00:45:13,650 --> 00:45:14,630
+Which means it's the 2.
+
+785
+00:45:19,830 --> 00:45:21,645
+So at the end of the day...
+
+786
+00:45:21,645 --> 00:45:22,730
+Now you're seeing...
+
+787
+00:45:22,730 --> 00:45:23,850
+Oh wait.
+
+788
+00:45:23,850 --> 00:45:24,430
+Everything...
+
+789
+00:45:24,430 --> 00:45:26,555
+Everything starts to fit together.
+
+790
+00:45:26,555 --> 00:45:27,965
+He's speaking about it.
+
+791
+00:45:27,965 --> 00:45:28,755
+I'm not seeing it.
+
+792
+00:45:28,755 --> 00:45:30,255
+But now he's showing it.
+
+793
+00:45:30,255 --> 00:45:33,470
+And now it makes sense to why that's the best drawing of all time.
+
+794
+00:45:41,810 --> 00:45:43,125
+This right here, people,
+
+795
+00:45:43,125 --> 00:45:44,670
+is the multi-time sequence.
+
+796
+00:45:52,490 --> 00:45:53,655
+I love it, man.
+
+797
+00:45:53,655 --> 00:45:54,125
+I love it.
+
+798
+00:45:54,125 --> 00:45:55,480
+I love that you're enjoying it,
+
+799
+00:45:55,480 --> 00:45:55,590
+man.
+
+800
+00:46:00,830 --> 00:46:01,590
+And this...
+
+801
+00:46:01,590 --> 00:46:03,190
+This very thing is what I mean.
+
+802
+00:46:03,190 --> 00:46:05,990
+This is what you will be utilizing when you're trading the markets.
+
+803
+00:46:07,310 --> 00:46:09,610
+You are going to be watching every...
+
+804
+00:46:09,610 --> 00:46:11,370
+Every single time frame.
+
+805
+00:46:11,370 --> 00:46:12,350
+From 1.
+
+806
+00:46:13,350 --> 00:46:14,680
+And it's not hard.
+
+807
+00:46:14,680 --> 00:46:15,085
+Why?
+
+808
+00:46:15,085 --> 00:46:20,065
+Because you understand the numbers characteristics behind the number.
+
+809
+00:46:20,065 --> 00:46:21,925
+You understand how it's fitted together with what?
+
+810
+00:46:21,925 --> 00:46:22,475
+Numbers.
+
+811
+00:46:22,475 --> 00:46:23,895
+And guess what comes first?
+
+812
+00:46:23,895 --> 00:46:24,680
+Numbers.
+
+813
+00:46:24,680 --> 00:46:27,090
+And then the market prints.
+
+814
+00:46:27,090 --> 00:46:30,500
+It shows patterns based on numbers.
+
+815
+00:46:30,500 --> 00:46:31,750
+Numbers comes first.
+
+816
+00:46:33,510 --> 00:46:36,100
+That's why you're going to be ahead of market structure.
+
+817
+00:46:36,100 --> 00:46:38,180
+Because if you know that that's a 2.
+
+818
+00:46:38,180 --> 00:46:40,090
+This is most likely going to be a 4 or 5.
+
+819
+00:46:40,090 --> 00:46:41,810
+Even though we're sitting over here.
+
+820
+00:46:44,270 --> 00:46:47,775
+You can utilize the smaller time frames in here to predict the future.
+
+821
+00:46:47,775 --> 00:46:48,330
+Easily.
+
+822
+00:46:49,930 --> 00:46:50,370
+Easily.
+
+823
+00:47:07,550 --> 00:47:10,830
+And this right here is the multi-time frame sequence.
+
+824
+00:47:17,030 --> 00:47:18,605
+Honestly, I don't think this confuses me.
+
+825
+00:47:18,605 --> 00:47:21,075
+It more makes more sense to comprehend.
+
+826
+00:47:21,075 --> 00:47:21,830
+Yeah, that's right.
+
+827
+00:47:24,470 --> 00:47:26,690
+It just makes sense.
+
+828
+00:47:27,690 --> 00:47:29,005
+You can just be like,
+
+829
+00:47:29,005 --> 00:47:29,485
+all right.
+
+830
+00:47:29,485 --> 00:47:29,830
+Well.
+
+831
+00:47:31,530 --> 00:47:32,330
+I see it.
+
+832
+00:47:36,550 --> 00:47:40,355
+And you will be starting to read price through numbers.
+
+833
+00:47:40,355 --> 00:47:45,850
+And understand the story behind the numbers on how they're playing out.
+
+834
+00:47:47,150 --> 00:47:48,970
+Based on just how they act up.
+
+835
+00:47:50,010 --> 00:47:51,230
+And the market.
+
+836
+00:47:51,230 --> 00:47:53,570
+Just guess what, my people.
+
+837
+00:47:53,570 --> 00:47:54,970
+It's going to be easy.
+
+838
+00:47:56,670 --> 00:48:01,935
+Because didn't I just mention that this is what's going to happen in here.
+
+839
+00:48:01,935 --> 00:48:02,670
+Look it.
+
+840
+00:48:05,130 --> 00:48:11,990
+Didn't I just mention that this was about to happen.
+
+841
+00:48:15,190 --> 00:48:16,470
+As I'm teaching.
+
+842
+00:48:16,470 --> 00:48:18,230
+A random point in price.
+
+843
+00:48:18,230 --> 00:48:19,190
+Random time.
+
+844
+00:48:20,650 --> 00:48:21,370
+Where I said.
+
+845
+00:48:22,590 --> 00:48:25,160
+Now price can go from this point.
+
+846
+00:48:25,160 --> 00:48:26,625
+Because this is what?
+
+847
+00:48:26,625 --> 00:48:27,230
+CBC2.
+
+848
+00:48:32,310 --> 00:48:33,690
+Turned into an ISS2.
+
+849
+00:48:37,210 --> 00:48:39,340
+And what you're starting to see here.
+
+850
+00:48:39,340 --> 00:48:40,310
+It's just a bit.
+
+851
+00:48:42,710 --> 00:48:43,815
+It's just.
+
+852
+00:48:43,815 --> 00:48:45,750
+My favorite chart plan of all time.
+
+853
+00:48:52,550 --> 00:48:54,250
+This is just what we do.
+
+854
+00:49:00,350 --> 00:49:02,280
+Is there a visual CBC in the low?
+
+855
+00:49:02,280 --> 00:49:04,050
+Turning point on the chart?
+
+856
+00:49:06,970 --> 00:49:08,410
+On this one for example.
+
+857
+00:49:08,410 --> 00:49:09,930
+I misdrew this actually.
+
+858
+00:49:09,930 --> 00:49:12,130
+Because what you actually have in here.
+
+859
+00:49:12,130 --> 00:49:13,030
+Is this.
+
+860
+00:49:13,030 --> 00:49:14,005
+Look it.
+
+861
+00:49:14,005 --> 00:49:14,650
+High.
+
+862
+00:49:14,650 --> 00:49:16,115
+And this is also high.
+
+863
+00:49:16,115 --> 00:49:16,960
+Because that's the lowest.
+
+864
+00:49:16,960 --> 00:49:18,500
+We have two highs being swept.
+
+865
+00:49:18,500 --> 00:49:20,630
+As soon as we make an equal low with that.
+
+866
+00:49:20,630 --> 00:49:21,790
+You have a two right here.
+
+867
+00:49:23,130 --> 00:49:24,010
+Oh no lower.
+
+868
+00:49:26,290 --> 00:49:27,010
+And this one.
+
+869
+00:49:37,930 --> 00:49:38,910
+Oh low over the day.
+
+870
+00:49:43,450 --> 00:49:45,610
+Well you can definitely catch this.
+
+871
+00:49:47,350 --> 00:49:48,250
+That's one high.
+
+872
+00:49:49,590 --> 00:49:50,730
+That's the second high.
+
+873
+00:49:52,210 --> 00:49:53,000
+High.
+
+874
+00:49:53,000 --> 00:49:53,955
+Low.
+
+875
+00:49:53,955 --> 00:49:54,905
+Low.
+
+876
+00:49:54,905 --> 00:49:56,190
+You can even do this.
+
+877
+00:50:10,230 --> 00:50:13,860
+And it usually goes back to where you have your entry.
+
+878
+00:50:13,860 --> 00:50:15,210
+That usually tends to happen.
+
+879
+00:50:15,210 --> 00:50:17,590
+And I'm pretty sure this just went right to it.
+
+880
+00:50:19,970 --> 00:50:21,770
+If you're doing something right in the market,
+
+881
+00:50:21,770 --> 00:50:23,385
+it's going to go back up to your entries.
+
+882
+00:50:23,385 --> 00:50:25,055
+So that's a 20R.
+
+883
+00:50:25,055 --> 00:50:26,400
+Right in here.
+
+884
+00:50:26,400 --> 00:50:28,265
+And that's based on what?
+
+885
+00:50:28,265 --> 00:50:29,690
+How did the market turn around?
+
+886
+00:50:31,430 --> 00:50:31,910
+Candle.
+
+887
+00:50:31,910 --> 00:50:32,390
+Candle.
+
+888
+00:50:33,710 --> 00:50:35,970
+Sweeping two highs means that's a fail too.
+
+889
+00:50:35,970 --> 00:50:37,290
+It already actually failed here.
+
+890
+00:50:37,290 --> 00:50:39,275
+You just lived for CBC long.
+
+891
+00:50:39,275 --> 00:50:40,805
+Sweep that.
+
+892
+00:50:40,805 --> 00:50:42,330
+This is the two on CBC.
+
+893
+00:50:45,230 --> 00:50:46,510
+And inside of this two,
+
+894
+00:50:46,510 --> 00:50:51,870
+I promise you, you're going to find in here a tick chart two or a fail two in here.
+
+895
+00:50:53,390 --> 00:50:54,990
+So your trade can even be this.
+
+896
+00:51:05,830 --> 00:51:06,790
+This can be your trade.
+
+897
+00:51:08,750 --> 00:51:09,750
+And you're like, well,
+
+898
+00:51:09,750 --> 00:51:12,490
+I'm pretty unsure about that trade.
+
+899
+00:51:17,450 --> 00:51:18,150
+Now what?
+
+900
+00:51:19,170 --> 00:51:20,550
+Still unsure about that trade?
+
+901
+00:51:23,790 --> 00:51:25,720
+And then taking the tick chart two in here.
+
+902
+00:51:25,720 --> 00:51:27,490
+Or to the CBC two.
+
+903
+00:51:27,490 --> 00:51:29,010
+Or even this CBC two.
+
+904
+00:51:37,290 --> 00:51:42,750
+This right here is the story of how price is playing out.
+
+905
+00:51:44,990 --> 00:51:46,210
+And I'm telling you again.
+
+906
+00:51:48,270 --> 00:51:49,710
+This stuff is just the beginning.
+
+907
+00:51:51,390 --> 00:51:54,190
+This stuff is just the beginning of what's coming.
+
+908
+00:51:55,190 --> 00:51:56,750
+This is just the advanced sequence.
+
+909
+00:51:58,610 --> 00:52:01,845
+This is old news to a lot of guys in here.
+
+910
+00:52:01,845 --> 00:52:04,690
+But they are utilizing it every single day.
+
+911
+00:52:05,770 --> 00:52:07,910
+They're reading it every single day.
+
+912
+00:52:12,130 --> 00:52:13,210
+Any other questions?
+
+913
+00:52:17,010 --> 00:52:19,955
+This should mind-blow a lot of people.
+
+914
+00:52:19,955 --> 00:52:22,170
+This is probably the first class that...
+
+915
+00:52:24,270 --> 00:52:29,935
+The first set of people that is not being completely mind-blown.
+
+916
+00:52:29,935 --> 00:52:31,890
+Or they're at least not showing it.
+
+917
+00:52:35,630 --> 00:52:38,955
+I don't know if you guys seem to be more autistic.
+
+918
+00:52:38,955 --> 00:52:41,110
+Or have gone over more information or something.
+
+919
+00:52:44,070 --> 00:52:49,930
+But I'm pretty sure this should blow your mind.
+
+920
+00:52:51,950 --> 00:52:55,245
+Because you will be able to see every turning point in the market.
+
+921
+00:52:55,245 --> 00:52:55,670
+And guess what?
+
+922
+00:52:58,190 --> 00:53:00,210
+While we're speaking about this.
+
+923
+00:53:00,210 --> 00:53:01,870
+That's the ISS two, right?
+
+924
+00:53:03,110 --> 00:53:04,755
+CBC two, that's a short.
+
+925
+00:53:04,755 --> 00:53:06,550
+ISS two, that's a short.
+
+926
+00:53:06,550 --> 00:53:07,470
+That's the three.
+
+927
+00:53:10,090 --> 00:53:12,130
+Inside that three you have a CBC two.
+
+928
+00:53:13,770 --> 00:53:15,750
+You can take a long in here to target that high.
+
+929
+00:53:22,090 --> 00:53:24,800
+You understand that that three is going to go up in here.
+
+930
+00:53:24,800 --> 00:53:26,630
+You can utilize that to go up in here.
+
+931
+00:53:37,010 --> 00:53:39,250
+And this right here is the story of price.
+
+932
+00:53:45,150 --> 00:53:49,930
+And it gets to the point where you will predict the market.
+
+933
+00:53:51,070 --> 00:53:52,610
+And I'm not afraid to say it.
+
+934
+00:53:53,950 --> 00:53:56,225
+There's so many people saying it's impossible.
+
+935
+00:53:56,225 --> 00:53:57,615
+You can't predict this and that.
+
+936
+00:53:57,615 --> 00:53:58,675
+You can't predict the market.
+
+937
+00:53:58,675 --> 00:53:59,320
+It's impossible.
+
+938
+00:53:59,320 --> 00:53:59,950
+Whatever, whatever.
+
+939
+00:54:01,950 --> 00:54:02,750
+Joke's on you.
+
+940
+00:54:09,290 --> 00:54:11,460
+You can actually do it.
+
+941
+00:54:11,460 --> 00:54:18,930
+Just that people have not been able to view something more powerful than market structure
+
+942
+00:54:18,930 --> 00:54:20,095
+itself.
+
+943
+00:54:20,095 --> 00:54:24,080
+You are predicting market structure.
+
+944
+00:54:24,080 --> 00:54:26,810
+You are ahead of the market.
+
+945
+00:54:26,810 --> 00:54:27,675
+Why?
+
+946
+00:54:27,675 --> 00:54:28,510
+Because of numbers.
+
+947
+00:54:28,510 --> 00:54:29,370
+It tells you.
+
+948
+00:54:32,270 --> 00:54:33,890
+Now go to the high of the day.
+
+949
+00:54:35,910 --> 00:54:38,375
+Either this high or in here.
+
+950
+00:54:38,375 --> 00:54:39,730
+Which one do you want?
+
+951
+00:54:39,730 --> 00:54:40,990
+It's going to happen.
+
+952
+00:54:45,490 --> 00:54:46,350
+Your choice.
+
+953
+00:54:50,930 --> 00:54:54,385
+This is not a CBC but this is a sequence in here.
+
+954
+00:54:54,385 --> 00:54:55,600
+Sweep that low.
+
+955
+00:54:55,600 --> 00:54:56,870
+Sweep that low.
+
+956
+00:54:56,870 --> 00:54:57,770
+Over here.
+
+957
+00:55:00,690 --> 00:55:01,770
+What do you have in here?
+
+958
+00:55:06,580 --> 00:55:09,720
+That's a CBC2 into a CBC3.
+
+959
+00:55:10,840 --> 00:55:12,285
+Price runs that high.
+
+960
+00:55:12,285 --> 00:55:13,180
+What do we have?
+
+961
+00:55:16,960 --> 00:55:17,905
+ISS2.
+
+962
+00:55:17,905 --> 00:55:18,460
+2.
+
+963
+00:55:20,020 --> 00:55:21,580
+Which is the CBC4 and 5.
+
+964
+00:55:26,280 --> 00:55:26,920
+Sweep that.
+
+965
+00:55:26,920 --> 00:55:27,705
+That's the 2.
+
+966
+00:55:27,705 --> 00:55:28,340
+Go down.
+
+967
+00:55:29,980 --> 00:55:33,320
+And you can do this as well if you are unsure about that.
+
+968
+00:55:33,320 --> 00:55:33,840
+Move.
+
+969
+00:55:35,720 --> 00:55:37,265
+That's the top of the 50.
+
+970
+00:55:37,265 --> 00:55:39,110
+When you are listing the ISS,
+
+971
+00:55:39,110 --> 00:55:42,065
+you can use the tick charts within.
+
+972
+00:55:42,065 --> 00:55:45,480
+So your entry will probably be somewhere around here to target that low.
+
+973
+00:55:48,880 --> 00:55:54,725
+Because here, it's telling you that we are going to go down from this point.
+
+974
+00:55:54,725 --> 00:55:55,780
+You can be short in here.
+
+975
+00:56:01,740 --> 00:56:03,560
+Or in this case, on the tick chart,
+
+976
+00:56:03,560 --> 00:56:04,360
+you will be short in here.
+
+977
+00:56:08,480 --> 00:56:11,295
+In this case, I mentioned that before.
+
+978
+00:56:11,295 --> 00:56:13,570
+If you are utilizing the ISS,
+
+979
+00:56:13,570 --> 00:56:16,880
+you will be trading through the tick chart.
+
+980
+00:56:16,880 --> 00:56:20,605
+Because the ISS usually don't provide you with a CBC.
+
+981
+00:56:20,605 --> 00:56:23,290
+The ISS provides you with the tick chart.
+
+982
+00:56:23,290 --> 00:56:23,920
+2.
+
+983
+00:56:25,020 --> 00:56:26,040
+Or fail 2.
+
+984
+00:56:31,950 --> 00:56:35,670
+So, when you are taking entry through ISS,
+
+985
+00:56:35,670 --> 00:56:39,175
+you will be utilizing the tick chart 2.
+
+986
+00:56:39,175 --> 00:56:43,470
+If you are utilizing the shitshow level that's coming from the 50 second chart,
+
+987
+00:56:45,110 --> 00:56:47,270
+that's when you will be utilizing the CBC.
+
+988
+00:56:47,270 --> 00:56:48,510
+Because it's just bigger.
+
+989
+00:56:48,510 --> 00:56:50,820
+So this is how it's formed.
+
+990
+00:56:50,820 --> 00:56:55,630
+CBC is your entry on the ISS.
+
+991
+00:56:57,630 --> 00:57:02,770
+The tick chart is your entry on the ISS.
+
+992
+00:57:05,170 --> 00:57:07,510
+This is usually how it goes.
+
+993
+00:57:07,510 --> 00:57:10,660
+Now you can sometimes get the CBC on ISS.
+
+994
+00:57:10,660 --> 00:57:12,630
+Which is definitely possible.
+
+995
+00:57:12,630 --> 00:57:15,015
+But it's going to happen less amount of times.
+
+996
+00:57:15,015 --> 00:57:18,370
+But I don't want to dig into that too much.
+
+997
+00:57:18,370 --> 00:57:18,490
+But I don't want to dig into that too much.
+
+998
+00:57:18,490 --> 00:57:18,885
+Right now.
+
+999
+00:57:18,885 --> 00:57:20,770
+Because it will just confuse you for that.
+
+1000
+00:57:21,770 --> 00:57:22,620
+But I'm telling you.
+
+1001
+00:57:22,620 --> 00:57:23,845
+Every single point in here.
+
+1002
+00:57:23,845 --> 00:57:24,370
+It's...
+
+1003
+00:57:24,370 --> 00:57:25,370
+It's crazy.
+
+1004
+00:57:28,990 --> 00:57:31,115
+I had this discussion with Renup.
+
+1005
+00:57:31,115 --> 00:57:34,850
+And I believe it was Oviz that explained how the tick chart is different compared to the
+
+1006
+00:57:34,850 --> 00:57:35,325
+seconds chart.
+
+1007
+00:57:35,325 --> 00:57:36,900
+But since I don't have the tick chart.
+
+1008
+00:57:36,900 --> 00:57:39,790
+Is there anything that could be utilized somewhat the same way?
+
+1009
+00:57:39,790 --> 00:57:41,855
+I've tried the 5 second 1 second a lot.
+
+1010
+00:57:41,855 --> 00:57:43,375
+But I know it's not the same.
+
+1011
+00:57:43,375 --> 00:57:44,010
+What are your thoughts Jay?
+
+1012
+00:57:45,330 --> 00:57:48,280
+My viewpoint will always stand on this.
+
+1013
+00:57:48,280 --> 00:57:52,910
+I read the 1 minute chart as the tick chart.
+
+1014
+00:57:53,930 --> 00:57:56,175
+So what I mean by that is.
+
+1015
+00:57:56,175 --> 00:58:00,150
+I print a sequence inside my mind.
+
+1016
+00:58:00,150 --> 00:58:03,415
+As price is playing out inside of these candles.
+
+1017
+00:58:03,415 --> 00:58:04,890
+Now it's going up a bit.
+
+1018
+00:58:04,890 --> 00:58:06,730
+And so if we move down here.
+
+1019
+00:58:06,730 --> 00:58:08,185
+That might be a 2 to run higher.
+
+1020
+00:58:08,185 --> 00:58:09,970
+So now that might be a 2 to run higher.
+
+1021
+00:58:11,370 --> 00:58:13,170
+And if price runs itself.
+
+1022
+00:58:14,270 --> 00:58:17,560
+Then we might have a fail to on the tick chart to go lower.
+
+1023
+00:58:17,560 --> 00:58:19,720
+So this is what I'm utilizing.
+
+1024
+00:58:19,720 --> 00:58:22,085
+So that might be a fail to right in here.
+
+1025
+00:58:22,085 --> 00:58:24,775
+So now it might mean that we are going lower.
+
+1026
+00:58:24,775 --> 00:58:26,650
+And that's why we are going lower.
+
+1027
+00:58:26,650 --> 00:58:27,070
+Right?
+
+1028
+00:58:30,610 --> 00:58:32,165
+And as you can see now.
+
+1029
+00:58:32,165 --> 00:58:33,355
+It ran itself.
+
+1030
+00:58:33,355 --> 00:58:34,270
+Failed to.
+
+1031
+00:58:34,270 --> 00:58:35,585
+Go lower.
+
+1032
+00:58:35,585 --> 00:58:36,725
+See what I mean?
+
+1033
+00:58:36,725 --> 00:58:38,425
+Now price might return back up.
+
+1034
+00:58:38,425 --> 00:58:39,255
+Like it just did.
+
+1035
+00:58:39,255 --> 00:58:41,445
+And then run lower one more time.
+
+1036
+00:58:41,445 --> 00:58:45,010
+Because that's when we have the potential to run lower now.
+
+1037
+00:58:46,130 --> 00:58:47,030
+So fail to.
+
+1038
+00:58:47,030 --> 00:58:48,360
+Into a 2.
+
+1039
+00:58:48,360 --> 00:58:50,150
+To then take it off to the downside.
+
+1040
+00:59:03,330 --> 00:59:04,080
+Yeah exactly.
+
+1041
+00:59:04,080 --> 00:59:07,550
+You can utilize the tick chart on that.
+
+1042
+00:59:08,610 --> 00:59:09,510
+Linear chart as well.
+
+1043
+00:59:09,510 --> 00:59:11,230
+That's the 2 that succeeded to run lower.
+
+1044
+00:59:11,230 --> 00:59:12,215
+I mentioned.
+
+1045
+00:59:12,215 --> 00:59:13,405
+If we run that low.
+
+1046
+00:59:13,405 --> 00:59:14,250
+Failed to.
+
+1047
+00:59:14,250 --> 00:59:15,105
+Into 2.
+
+1048
+00:59:15,105 --> 00:59:16,085
+To go lower.
+
+1049
+00:59:16,085 --> 00:59:16,790
+Now it just did.
+
+1050
+00:59:17,950 --> 00:59:19,690
+And now you see how I read price.
+
+1051
+00:59:19,690 --> 00:59:21,090
+On every single candle.
+
+1052
+00:59:21,090 --> 00:59:22,790
+With the expectation of something.
+
+1053
+00:59:26,610 --> 00:59:27,990
+So now we are sitting at a 2.
+
+1054
+00:59:27,990 --> 00:59:28,390
+Over here.
+
+1055
+00:59:31,470 --> 00:59:33,245
+So now price might run back up.
+
+1056
+00:59:33,245 --> 00:59:34,330
+Sweep that one more time.
+
+1057
+00:59:34,330 --> 00:59:35,805
+That's going to turn into a CBC.
+
+1058
+00:59:35,805 --> 00:59:36,780
+See that?
+
+1059
+00:59:36,780 --> 00:59:38,555
+See that wake up above there.
+
+1060
+00:59:38,555 --> 00:59:39,330
+That's a 2.
+
+1061
+00:59:41,390 --> 00:59:42,670
+We just swept that 2.
+
+1062
+00:59:42,670 --> 00:59:44,350
+So that's a 4 or 5 on the tick chart.
+
+1063
+00:59:49,490 --> 00:59:50,120
+Right?
+
+1064
+00:59:50,120 --> 00:59:51,230
+And now we are in that.
+
+1065
+00:59:51,230 --> 00:59:51,730
+5, 4 and 5.
+
+1066
+00:59:55,290 --> 00:59:56,105
+And this is.
+
+1067
+00:59:56,105 --> 00:59:57,120
+This is what happens.
+
+1068
+00:59:57,120 --> 00:59:58,390
+When you start to view it.
+
+1069
+00:59:58,390 --> 00:59:58,680
+All right.
+
+1070
+00:59:58,680 --> 00:59:59,610
+So it's always bullish.
+
+1071
+01:00:02,010 --> 01:00:02,770
+See what I mean?
+
+1072
+01:00:04,470 --> 01:00:05,995
+And this is what we can do.
+
+1073
+01:00:05,995 --> 01:00:07,915
+We can read through it.
+
+1074
+01:00:07,915 --> 01:00:08,550
+On.
+
+1075
+01:00:10,670 --> 01:00:11,670
+Every single candle.
+
+1076
+01:00:14,470 --> 01:00:16,090
+Every single candle is readable.
+
+1077
+01:00:16,090 --> 01:00:16,670
+It's easy.
+
+1078
+01:00:20,290 --> 01:00:20,780
+Right?
+
+1079
+01:00:20,780 --> 01:00:21,210
+So.
+
+1080
+01:00:22,730 --> 01:00:24,710
+And what just happened in here.
+
+1081
+01:00:24,710 --> 01:00:26,125
+If you don't notice it.
+
+1082
+01:00:26,125 --> 01:00:27,440
+This right here.
+
+1083
+01:00:27,440 --> 01:00:28,215
+Is just.
+
+1084
+01:00:28,215 --> 01:00:28,935
+What?
+
+1085
+01:00:28,935 --> 01:00:30,765
+The CBC 2.
+
+1086
+01:00:30,765 --> 01:00:33,055
+Because we swept that 2.
+
+1087
+01:00:33,055 --> 01:00:34,550
+Created a bigger 2.
+
+1088
+01:00:34,550 --> 01:00:35,530
+To go lower.
+
+1089
+01:00:37,410 --> 01:00:38,480
+So that's.
+
+1090
+01:00:38,480 --> 01:00:39,250
+See that?
+
+1091
+01:00:40,550 --> 01:00:41,145
+Down.
+
+1092
+01:00:41,145 --> 01:00:41,540
+Up.
+
+1093
+01:00:41,540 --> 01:00:42,020
+Down.
+
+1094
+01:00:42,020 --> 01:00:42,845
+CBC 2.
+
+1095
+01:00:42,845 --> 01:00:43,310
+Go lower.
+
+1096
+01:00:51,750 --> 01:00:53,050
+I was just to stick to that.
+
+1097
+01:00:53,050 --> 01:00:53,825
+To CBC entries.
+
+1098
+01:00:53,825 --> 01:00:54,160
+Until.
+
+1099
+01:00:54,160 --> 01:00:55,475
+It sticks hard in your mind.
+
+1100
+01:00:55,475 --> 01:00:55,805
+There's.
+
+1101
+01:00:55,805 --> 01:00:57,445
+Not always an entry on CBC.
+
+1102
+01:00:57,445 --> 01:00:58,030
+But it's okay.
+
+1103
+01:00:58,030 --> 01:00:58,785
+You definitely have.
+
+1104
+01:00:58,785 --> 01:00:59,425
+Loads of opportunities.
+
+1105
+01:00:59,425 --> 01:01:00,445
+On 1 minute chart entries.
+
+1106
+01:01:00,445 --> 01:01:01,220
+And it's better.
+
+1107
+01:01:01,220 --> 01:01:01,700
+At first.
+
+1108
+01:01:01,700 --> 01:01:02,110
+To learn.
+
+1109
+01:01:02,110 --> 01:01:02,875
+Cash trades.
+
+1110
+01:01:02,875 --> 01:01:03,310
+On 1 minute.
+
+1111
+01:01:03,310 --> 01:01:03,915
+Definitely.
+
+1112
+01:01:03,915 --> 01:01:04,350
+Yeah.
+
+1113
+01:01:06,570 --> 01:01:06,990
+Yeah.
+
+1114
+01:01:06,990 --> 01:01:07,550
+I would.
+
+1115
+01:01:07,550 --> 01:01:08,370
+I would say.
+
+1116
+01:01:08,370 --> 01:01:09,430
+Stick to that as well.
+
+1117
+01:01:09,430 --> 01:01:10,440
+Since that's something.
+
+1118
+01:01:10,440 --> 01:01:11,465
+That's going to help you out.
+
+1119
+01:01:11,465 --> 01:01:12,240
+In the beginning.
+
+1120
+01:01:12,240 --> 01:01:12,915
+And then.
+
+1121
+01:01:12,915 --> 01:01:13,125
+When.
+
+1122
+01:01:13,125 --> 01:01:13,920
+When you've gotten.
+
+1123
+01:01:13,920 --> 01:01:15,290
+The idea of.
+
+1124
+01:01:15,290 --> 01:01:16,290
+CBC.
+
+1125
+01:01:16,290 --> 01:01:17,770
+You almost sort of.
+
+1126
+01:01:19,330 --> 01:01:19,690
+Instinctively.
+
+1127
+01:01:23,050 --> 01:01:23,470
+Move into.
+
+1128
+01:01:24,690 --> 01:01:25,590
+The tick charts.
+
+1129
+01:01:26,750 --> 01:01:27,695
+The tick charts.
+
+1130
+01:01:27,695 --> 01:01:28,130
+Happen.
+
+1131
+01:01:28,130 --> 01:01:29,195
+Almost automatically.
+
+1132
+01:01:29,195 --> 01:01:30,200
+After you've understood.
+
+1133
+01:01:30,200 --> 01:01:31,375
+The CBC.
+
+1134
+01:01:31,375 --> 01:01:32,370
+You will.
+
+1135
+01:01:32,370 --> 01:01:32,870
+Automatically.
+
+1136
+01:01:32,870 --> 01:01:33,760
+Your brain will be.
+
+1137
+01:01:33,760 --> 01:01:34,305
+Forced.
+
+1138
+01:01:34,305 --> 01:01:34,725
+Into.
+
+1139
+01:01:34,725 --> 01:01:35,920
+Seeing those things.
+
+1140
+01:01:35,920 --> 01:01:36,210
+Right.
+
+1141
+01:01:43,190 --> 01:01:44,000
+I would say.
+
+1142
+01:01:44,000 --> 01:01:44,670
+We're essentially.
+
+1143
+01:01:44,670 --> 01:01:45,255
+Already.
+
+1144
+01:01:45,255 --> 01:01:46,110
+Watching.
+
+1145
+01:01:46,110 --> 01:01:46,715
+Live.
+
+1146
+01:01:46,715 --> 01:01:47,070
+Price.
+
+1147
+01:01:47,070 --> 01:01:47,410
+In here.
+
+1148
+01:01:47,410 --> 01:01:47,655
+So.
+
+1149
+01:01:47,655 --> 01:01:48,445
+We might as well.
+
+1150
+01:01:48,445 --> 01:01:49,390
+Just keep on going.
+
+1151
+01:01:49,390 --> 01:01:49,755
+Live.
+
+1152
+01:01:49,755 --> 01:01:50,135
+Price.
+
+1153
+01:01:50,135 --> 01:01:50,350
+Right.
+
+1154
+01:01:51,590 --> 01:01:52,435
+Okay.
+
+1155
+01:01:52,435 --> 01:01:53,010
+So.
+
+1156
+01:01:55,890 --> 01:01:56,670
+So.
+
+1157
+01:01:56,670 --> 01:01:57,170
+Right now.
+
+1158
+01:01:57,170 --> 01:01:57,495
+This is.
+
+1159
+01:01:57,495 --> 01:01:58,215
+The power of it.
+
+1160
+01:01:58,215 --> 01:01:58,790
+Right.
+
+1161
+01:01:58,790 --> 01:01:59,505
+This is.
+
+1162
+01:01:59,505 --> 01:01:59,960
+This is.
+
+1163
+01:01:59,960 --> 01:02:01,215
+The power of it.
+
+1164
+01:02:01,215 --> 01:02:01,905
+This.
+
+1165
+01:02:01,905 --> 01:02:02,310
+This is.
+
+1166
+01:02:03,470 --> 01:02:03,830
+Next.

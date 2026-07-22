@@ -1,0 +1,4655 @@
+1
+00:00:02,420 --> 00:00:02,900
+Alright.
+
+2
+00:00:02,900 --> 00:00:04,035
+Good morning, good evening,
+
+3
+00:00:04,035 --> 00:00:04,805
+good afternoon.
+
+4
+00:00:04,805 --> 00:00:06,855
+We have a lot of shit to get into,
+
+5
+00:00:06,855 --> 00:00:16,020
+so I can't sit here and talk through a bunch of anecdotes and being all funny and chatting
+
+6
+00:00:16,020 --> 00:00:17,380
+with you guys and what not.
+
+7
+00:00:18,740 --> 00:00:23,200
+I will say I've been chatting with a couple of you though on the DMs,
+
+8
+00:00:23,200 --> 00:00:23,950
+right?
+
+9
+00:00:23,950 --> 00:00:26,200
+And just seeing how your progress is,
+
+10
+00:00:26,200 --> 00:00:27,610
+how everything is working,
+
+11
+00:00:27,610 --> 00:00:29,780
+if there's any add-ons that could be added.
+
+12
+00:00:31,460 --> 00:00:34,465
+And so far, people are crushing it.
+
+13
+00:00:34,465 --> 00:00:36,160
+They're learning really,
+
+14
+00:00:36,160 --> 00:00:36,760
+really fast.
+
+15
+00:00:39,180 --> 00:00:40,895
+And also to this day,
+
+16
+00:00:40,895 --> 00:00:45,350
+if you have ever traded market structure as a core foundation,
+
+17
+00:00:45,350 --> 00:00:47,160
+I want to ask you this,
+
+18
+00:00:47,160 --> 00:00:48,070
+my friend.
+
+19
+00:00:48,070 --> 00:00:50,600
+How much market structure do you watch now?
+
+20
+00:00:53,240 --> 00:00:54,260
+Yeah, that's right.
+
+21
+00:00:55,560 --> 00:00:56,750
+You have to understand,
+
+22
+00:00:56,750 --> 00:00:58,190
+I can predict the market,
+
+23
+00:00:58,190 --> 00:00:59,760
+but I also predict...
+
+24
+00:01:01,460 --> 00:01:03,885
+your level of learning.
+
+25
+00:01:03,885 --> 00:01:06,600
+Even though I have never talked to you.
+
+26
+00:01:06,600 --> 00:01:09,355
+I understand the process because guess what?
+
+27
+00:01:09,355 --> 00:01:10,810
+I've been there.
+
+28
+00:01:10,810 --> 00:01:14,360
+Multiple students have gone through this very process.
+
+29
+00:01:16,780 --> 00:01:18,245
+So at the end of the day,
+
+30
+00:01:18,245 --> 00:01:22,380
+you're just doing what everybody found success with.
+
+31
+00:01:23,480 --> 00:01:31,555
+If you have not yet deleted your past knowledge of market structure specifically,
+
+32
+00:01:31,555 --> 00:01:35,980
+I highly advise you to go and do more sequences.
+
+33
+00:01:35,980 --> 00:01:38,305
+Just numbers, nothing else.
+
+34
+00:01:38,305 --> 00:01:40,910
+You're trying to hold on to information.
+
+35
+00:01:40,910 --> 00:01:43,675
+You need to throw that shit out the window.
+
+36
+00:01:43,675 --> 00:01:45,620
+And that's important that you do.
+
+37
+00:01:46,680 --> 00:01:50,460
+Otherwise, you will not be able to read price like I do in the future.
+
+38
+00:01:50,460 --> 00:01:55,240
+It's going to do wonders for you if you can let go of that stuff as soon as possible.
+
+39
+00:01:57,000 --> 00:01:58,180
+Do me that favor.
+
+40
+00:02:00,200 --> 00:02:04,020
+Today's lecture is about numbers characteristics.
+
+41
+00:02:04,020 --> 00:02:06,200
+And hey, good job making it to week four,
+
+42
+00:02:06,200 --> 00:02:07,180
+whatever.
+
+43
+00:02:07,180 --> 00:02:08,630
+Numbers characteristics,
+
+44
+00:02:08,630 --> 00:02:14,020
+a very, very powerful way to see price.
+
+45
+00:02:15,740 --> 00:02:20,220
+What we are currently tapping into here in today's lecture...
+
+46
+00:02:20,220 --> 00:02:27,820
+is a very small introduction of the numbers becoming people.
+
+47
+00:02:31,470 --> 00:02:32,870
+You might think to yourself,
+
+48
+00:02:32,870 --> 00:02:35,460
+what is this guy on, man?
+
+49
+00:02:35,460 --> 00:02:36,650
+No, but for real.
+
+50
+00:02:38,210 --> 00:02:39,915
+Because at some point,
+
+51
+00:02:39,915 --> 00:02:42,610
+you have to understand that the story...
+
+52
+00:02:43,790 --> 00:02:46,000
+that is sort of the end,
+
+53
+00:02:46,000 --> 00:02:50,670
+the last boss of the sequence in my model...
+
+54
+00:02:50,670 --> 00:02:56,800
+the story of price, that stuff right there,
+
+55
+00:02:56,800 --> 00:02:59,840
+that is extremely powerful.
+
+56
+00:02:59,840 --> 00:03:03,145
+And Mark Douglas basically talked about almost the same thing.
+
+57
+00:03:03,145 --> 00:03:04,970
+It's not specifically the same thing,
+
+58
+00:03:04,970 --> 00:03:09,385
+but he talked about trading in the zone.
+
+59
+00:03:09,385 --> 00:03:11,630
+You started tapping into a zone.
+
+60
+00:03:13,270 --> 00:03:15,295
+That is essentially the story,
+
+61
+00:03:15,295 --> 00:03:20,230
+but this time the story also explains what the zone is.
+
+62
+00:03:23,450 --> 00:03:27,910
+So, when it comes to understanding the story,
+
+63
+00:03:27,910 --> 00:03:29,955
+this is a very key factor.
+
+64
+00:03:29,955 --> 00:03:35,210
+You will not be able to understand the story if you do not understand numbers
+
+65
+00:03:35,210 --> 00:03:36,500
+characteristics.
+
+66
+00:03:36,500 --> 00:03:38,270
+And I'll get into that here.
+
+67
+00:03:40,910 --> 00:03:48,410
+You can also say that the numbers characteristic can be seen as sort of the job.
+
+68
+00:03:49,710 --> 00:03:51,330
+The job of each number.
+
+69
+00:03:52,850 --> 00:03:56,000
+In the beginning when I was utilizing this,
+
+70
+00:03:56,000 --> 00:03:57,150
+my own model...
+
+71
+00:03:57,150 --> 00:04:04,220
+I actually started to see it all from a perspective of what does he want to do?
+
+72
+00:04:04,220 --> 00:04:06,025
+What does he want to do?
+
+73
+00:04:06,025 --> 00:04:07,500
+What does he want to do?
+
+74
+00:04:07,500 --> 00:04:09,410
+And I started to create in my mind,
+
+75
+00:04:09,410 --> 00:04:12,030
+I started to create what they look like.
+
+76
+00:04:13,310 --> 00:04:15,360
+These specific price points,
+
+77
+00:04:15,360 --> 00:04:17,230
+I made them into different people.
+
+78
+00:04:18,410 --> 00:04:26,620
+It's more understandable for my brain if it's an image or if it's sort of this painting.
+
+79
+00:04:26,620 --> 00:04:28,150
+I'll remember the painting,
+
+80
+00:04:28,150 --> 00:04:33,630
+but I will not necessarily remember all of the numbers and all these crazy words and this
+
+81
+00:04:33,630 --> 00:04:34,045
+and that.
+
+82
+00:04:34,045 --> 00:04:35,290
+No, I can't do that.
+
+83
+00:04:35,290 --> 00:04:40,210
+But what I can do, what I'm really good at is understanding and I can see pictures in my
+
+84
+00:04:40,210 --> 00:04:42,720
+mind about these different people.
+
+85
+00:04:42,720 --> 00:04:44,850
+What their name is, how they look like,
+
+86
+00:04:44,850 --> 00:04:47,370
+what they've got going on in their life.
+
+87
+00:04:47,370 --> 00:04:49,710
+See, I make them people.
+
+88
+00:04:49,710 --> 00:04:52,720
+And it brings life to the market.
+
+89
+00:04:52,720 --> 00:04:56,030
+It brings life to the candles that you're seeing in front of you.
+
+90
+00:04:57,650 --> 00:05:00,545
+And when I can understand how they think,
+
+91
+00:05:00,545 --> 00:05:08,150
+that means that I know how to operate based on what that person thinks.
+
+92
+00:05:10,530 --> 00:05:14,145
+So back in the day, before it was a simple one,
+
+93
+00:05:14,145 --> 00:05:14,950
+two, three, four, five.
+
+94
+00:05:17,370 --> 00:05:20,435
+It was essentially this guy,
+
+95
+00:05:20,435 --> 00:05:21,645
+this guy, this guy, this guy,
+
+96
+00:05:21,645 --> 00:05:22,070
+this guy.
+
+97
+00:05:23,350 --> 00:05:26,715
+And they were all working together to reach a goal.
+
+98
+00:05:26,715 --> 00:05:28,285
+They were discussing with another.
+
+99
+00:05:28,285 --> 00:05:29,295
+What do you want to do?
+
+100
+00:05:29,295 --> 00:05:30,280
+Well, I want to do this.
+
+101
+00:05:30,280 --> 00:05:31,140
+Do you want to do that?
+
+102
+00:05:31,140 --> 00:05:32,140
+No, I don't want to do that.
+
+103
+00:05:32,140 --> 00:05:35,035
+See, I created life into the market.
+
+104
+00:05:35,035 --> 00:05:36,040
+It makes it alive.
+
+105
+00:05:36,040 --> 00:05:37,740
+And when you make it alive,
+
+106
+00:05:37,740 --> 00:05:39,130
+you can also predict it.
+
+107
+00:05:41,390 --> 00:05:43,205
+Because now it's becoming what?
+
+108
+00:05:43,205 --> 00:05:45,630
+It's now no longer objective.
+
+109
+00:05:46,630 --> 00:05:47,350
+It's subjective.
+
+110
+00:05:48,370 --> 00:05:52,585
+When the market is in an ever state of flow.
+
+111
+00:05:52,585 --> 00:05:58,010
+And you ask yourself the question multiple times about what is going on.
+
+112
+00:05:58,010 --> 00:06:01,195
+In this very three...
+
+113
+00:06:01,195 --> 00:06:02,010
+Three...
+
+114
+00:06:05,780 --> 00:06:08,000
+Completely brain loss here.
+
+115
+00:06:08,000 --> 00:06:11,180
+In this very word, as they say.
+
+116
+00:06:12,920 --> 00:06:13,800
+You can understand.
+
+117
+00:06:16,920 --> 00:06:18,180
+What is going to happen.
+
+118
+00:06:18,180 --> 00:06:20,960
+In the entirety of market for all eternity.
+
+119
+00:06:20,960 --> 00:06:23,740
+If you ask yourself the very question.
+
+120
+00:06:24,900 --> 00:06:25,640
+Why?
+
+121
+00:06:26,980 --> 00:06:29,840
+If you ask that question enough times.
+
+122
+00:06:30,960 --> 00:06:37,320
+You will dig to the deepest of deepest of deepest of deepest of deepest of course.
+
+123
+00:06:37,320 --> 00:06:38,880
+Into the market.
+
+124
+00:06:40,660 --> 00:06:43,460
+There will be no so-called stop.
+
+125
+00:06:44,960 --> 00:06:48,215
+You will be at an existentially.
+
+126
+00:06:48,215 --> 00:06:50,715
+Existential question at the end of it.
+
+127
+00:06:50,715 --> 00:06:53,060
+If you ask yourself the question why enough times.
+
+128
+00:06:56,040 --> 00:06:57,210
+And...
+
+129
+00:06:57,210 --> 00:06:59,410
+But with this.
+
+130
+00:06:59,410 --> 00:07:00,360
+With the...
+
+131
+00:07:00,360 --> 00:07:02,180
+With the numbers characteristics.
+
+132
+00:07:03,680 --> 00:07:04,820
+The different people.
+
+133
+00:07:06,460 --> 00:07:07,420
+They essentially...
+
+134
+00:07:07,420 --> 00:07:09,220
+You can be asking them.
+
+135
+00:07:09,220 --> 00:07:10,145
+Why?
+
+136
+00:07:10,145 --> 00:07:12,195
+Why do you want to do that?
+
+137
+00:07:12,195 --> 00:07:14,370
+But he wants to do this.
+
+138
+00:07:14,370 --> 00:07:17,000
+So you are basically acting as the middle man.
+
+139
+00:07:17,000 --> 00:07:19,530
+Then in between all these people.
+
+140
+00:07:19,530 --> 00:07:20,960
+That you have on your screen.
+
+141
+00:07:22,380 --> 00:07:25,205
+And basically communicating for them.
+
+142
+00:07:25,205 --> 00:07:27,150
+And you bring price from here to here.
+
+143
+00:07:27,150 --> 00:07:27,355
+All right.
+
+144
+00:07:27,355 --> 00:07:28,435
+You got what you wanted.
+
+145
+00:07:28,435 --> 00:07:30,405
+Now let him get what he wants.
+
+146
+00:07:30,405 --> 00:07:31,020
+All right.
+
+147
+00:07:31,020 --> 00:07:32,820
+And you essentially start to do that.
+
+148
+00:07:33,820 --> 00:07:35,080
+See what is happening here.
+
+149
+00:07:36,820 --> 00:07:38,260
+You are no longer seeing.
+
+150
+00:07:39,820 --> 00:07:42,800
+This needs to hold because this is at this time.
+
+151
+00:07:42,800 --> 00:07:44,655
+So it has to go up.
+
+152
+00:07:44,655 --> 00:07:45,340
+Objective.
+
+153
+00:07:48,470 --> 00:07:49,350
+Here comes the subjective.
+
+154
+00:07:50,810 --> 00:07:51,200
+Yeah.
+
+155
+00:07:51,200 --> 00:07:53,330
+So he wants to go down.
+
+156
+00:07:54,570 --> 00:07:56,075
+But what do you feel about that?
+
+157
+00:07:56,075 --> 00:07:57,060
+Well I want to go up.
+
+158
+00:07:57,060 --> 00:07:57,320
+All right.
+
+159
+00:07:57,320 --> 00:07:57,710
+Can we...
+
+160
+00:07:57,710 --> 00:07:59,705
+Can we come up with a solution?
+
+161
+00:07:59,705 --> 00:08:00,215
+No.
+
+162
+00:08:00,215 --> 00:08:01,810
+We cannot come up with a solution.
+
+163
+00:08:01,810 --> 00:08:02,430
+Mark it.
+
+164
+00:08:03,470 --> 00:08:04,490
+Consolidation.
+
+165
+00:08:04,490 --> 00:08:05,230
+Right there.
+
+166
+00:08:06,690 --> 00:08:07,220
+All right.
+
+167
+00:08:07,220 --> 00:08:08,030
+He wants to go down.
+
+168
+00:08:08,030 --> 00:08:09,295
+Do you want to go up?
+
+169
+00:08:09,295 --> 00:08:10,505
+Do you want to go up?
+
+170
+00:08:10,505 --> 00:08:11,935
+Or do you want to go down?
+
+171
+00:08:11,935 --> 00:08:13,325
+I am not so sure.
+
+172
+00:08:13,325 --> 00:08:14,720
+But I will let him go down.
+
+173
+00:08:14,720 --> 00:08:15,995
+Price goes up a bit.
+
+174
+00:08:15,995 --> 00:08:16,670
+Into three.
+
+175
+00:08:17,690 --> 00:08:19,210
+And then it starts to go lower again.
+
+176
+00:08:21,330 --> 00:08:23,030
+And then that number three.
+
+177
+00:08:23,030 --> 00:08:25,075
+That person says, you know what?
+
+178
+00:08:25,075 --> 00:08:27,315
+Now I want to go to reach up into that two.
+
+179
+00:08:27,315 --> 00:08:29,380
+If I get to do that, then we are all good.
+
+180
+00:08:29,380 --> 00:08:30,275
+Two says fine.
+
+181
+00:08:30,275 --> 00:08:30,875
+You can do that.
+
+182
+00:08:30,875 --> 00:08:31,740
+That is okay with me.
+
+183
+00:08:31,740 --> 00:08:32,920
+I already got what I want.
+
+184
+00:08:32,920 --> 00:08:33,410
+Bang.
+
+185
+00:08:33,410 --> 00:08:34,125
+Three goes up.
+
+186
+00:08:34,125 --> 00:08:34,750
+Takes up to two.
+
+187
+00:08:37,730 --> 00:08:39,445
+Four or five comes as a person.
+
+188
+00:08:39,445 --> 00:08:43,780
+And that person says let me decide for you two.
+
+189
+00:08:43,780 --> 00:08:45,400
+For the number two here.
+
+190
+00:08:45,400 --> 00:08:45,910
+You guy.
+
+191
+00:08:47,030 --> 00:08:49,590
+Let me decide what direction we are going.
+
+192
+00:08:49,590 --> 00:08:49,785
+All right.
+
+193
+00:08:49,785 --> 00:08:50,560
+That is fine by me.
+
+194
+00:08:50,560 --> 00:08:50,780
+All right.
+
+195
+00:08:50,780 --> 00:08:51,420
+Cool.
+
+196
+00:08:51,420 --> 00:08:52,770
+Four or five shows direction.
+
+197
+00:08:54,530 --> 00:08:57,125
+Next two comes into play.
+
+198
+00:08:57,125 --> 00:08:57,970
+There it is.
+
+199
+00:08:59,890 --> 00:09:02,375
+That is how I started to view it.
+
+200
+00:09:02,375 --> 00:09:04,750
+The market started to speak to me.
+
+201
+00:09:04,750 --> 00:09:05,985
+It becomes subjective.
+
+202
+00:09:05,985 --> 00:09:07,540
+They are talking to one another.
+
+203
+00:09:07,540 --> 00:09:08,440
+Different sides.
+
+204
+00:09:08,440 --> 00:09:12,690
+Different opportunities are speaking against and with one another.
+
+205
+00:09:12,690 --> 00:09:15,760
+To do what everybody wants.
+
+206
+00:09:15,760 --> 00:09:18,085
+What everybody wants to do at the end of the day.
+
+207
+00:09:18,085 --> 00:09:22,290
+A lot of people love to say that it is a battle between sellers and buyers.
+
+208
+00:09:22,290 --> 00:09:24,555
+I don't necessarily believe in that.
+
+209
+00:09:24,555 --> 00:09:26,110
+What I believe in is...
+
+210
+00:09:27,130 --> 00:09:28,430
+I don't see it as a battle.
+
+211
+00:09:28,430 --> 00:09:31,310
+It is a beautiful symphony between everything.
+
+212
+00:09:32,910 --> 00:09:36,230
+How everybody gets sort of what they want at the end of the day.
+
+213
+00:09:37,390 --> 00:09:38,640
+If you get to go down.
+
+214
+00:09:38,640 --> 00:09:39,735
+I get to go up.
+
+215
+00:09:39,735 --> 00:09:40,395
+Deal.
+
+216
+00:09:40,395 --> 00:09:41,100
+Goes down.
+
+217
+00:09:41,100 --> 00:09:41,470
+Goes up.
+
+218
+00:09:42,510 --> 00:09:43,270
+See what I mean?
+
+219
+00:09:44,790 --> 00:09:49,670
+I don't see it as this dangerous place where they are all fighting and it is always a
+
+220
+00:09:49,670 --> 00:09:50,175
+warfare.
+
+221
+00:09:50,175 --> 00:09:50,425
+No.
+
+222
+00:09:50,425 --> 00:09:52,785
+I see it as just alright you get this and I get that.
+
+223
+00:09:52,785 --> 00:09:53,105
+Alright.
+
+224
+00:09:53,105 --> 00:09:54,210
+I am fine with that.
+
+225
+00:09:55,850 --> 00:09:56,995
+It is just a deal.
+
+226
+00:09:56,995 --> 00:09:58,070
+Playing out all the time.
+
+227
+00:10:00,470 --> 00:10:02,695
+So I see it as different people.
+
+228
+00:10:02,695 --> 00:10:04,130
+That might help somebody.
+
+229
+00:10:04,130 --> 00:10:07,250
+They have again a different purpose.
+
+230
+00:10:07,250 --> 00:10:11,550
+Every single number has a different purpose.
+
+231
+00:10:13,270 --> 00:10:15,355
+And it is very important to understand that as well.
+
+232
+00:10:15,355 --> 00:10:16,755
+And that is what we are coming into today.
+
+233
+00:10:16,755 --> 00:10:17,400
+Numbers.
+
+234
+00:10:17,400 --> 00:10:18,185
+Characteristics.
+
+235
+00:10:18,185 --> 00:10:23,450
+The reason why it is called characteristics is because I see the numbers basically as
+
+236
+00:10:23,450 --> 00:10:24,425
+people.
+
+237
+00:10:24,425 --> 00:10:26,550
+That want to do specific things.
+
+238
+00:10:29,090 --> 00:10:32,070
+And these different people they have a different purpose.
+
+239
+00:10:32,070 --> 00:10:33,130
+They want different things.
+
+240
+00:10:34,930 --> 00:10:39,815
+And with that it also comes with different probabilities against you,
+
+241
+00:10:39,815 --> 00:10:42,090
+with you, whatever you might think.
+
+242
+00:10:45,210 --> 00:10:49,910
+Different probabilities will be understood more and more as we go deeper into this of
+
+243
+00:10:49,910 --> 00:10:50,210
+course.
+
+244
+00:10:51,550 --> 00:10:58,305
+But essentially what is happening here is the market no longer is objective.
+
+245
+00:10:58,305 --> 00:11:00,425
+And that is a good thing.
+
+246
+00:11:00,425 --> 00:11:07,090
+Because at the end of the day this model is a flow state model.
+
+247
+00:11:07,090 --> 00:11:09,275
+And I have said that billions of times.
+
+248
+00:11:09,275 --> 00:11:12,190
+It is not an objective model at all times.
+
+249
+00:11:13,650 --> 00:11:18,365
+In the beginning I have made it very very very very objective.
+
+250
+00:11:18,365 --> 00:11:20,120
+1, 2, 3, 4, 5.
+
+251
+00:11:20,120 --> 00:11:23,430
+As a matter of fact you could only at this point if you have done your homework you can
+
+252
+00:11:23,430 --> 00:11:24,690
+understand that you can count 1,
+
+253
+00:11:24,690 --> 00:11:26,250
+2, 1, 2, 1, 2.
+
+254
+00:11:27,770 --> 00:11:29,390
+And 1, 2, 3, 4.
+
+255
+00:11:29,390 --> 00:11:30,740
+1, 2, 3, 4.
+
+256
+00:11:30,740 --> 00:11:32,415
+And don't care about the 5.
+
+257
+00:11:32,415 --> 00:11:35,530
+It is just still in there because I am way too autistic to get rid of it.
+
+258
+00:11:37,470 --> 00:11:37,790
+So...
+
+259
+00:11:40,170 --> 00:11:41,670
+Essentially at the end of the day here.
+
+260
+00:11:42,930 --> 00:11:43,250
+This.
+
+261
+00:11:44,950 --> 00:11:46,230
+This right here.
+
+262
+00:11:48,590 --> 00:11:50,810
+Is what you will be utilizing.
+
+263
+00:11:53,250 --> 00:11:54,850
+What the shit do you mean Jay?
+
+264
+00:11:56,670 --> 00:12:05,155
+You have to understand that if you look at this carousel.
+
+265
+00:12:05,155 --> 00:12:08,790
+It goes around and around and around.
+
+266
+00:12:11,110 --> 00:12:13,230
+Your objective and your model.
+
+267
+00:12:13,230 --> 00:12:16,535
+Is to be on the inside of this circle.
+
+268
+00:12:16,535 --> 00:12:19,490
+So you can just fly with it.
+
+269
+00:12:19,490 --> 00:12:20,750
+Going around and around.
+
+270
+00:12:22,730 --> 00:12:24,125
+So you just go with the flow.
+
+271
+00:12:24,125 --> 00:12:25,580
+You don't have to fight it.
+
+272
+00:12:25,580 --> 00:12:27,465
+You are not dragging it.
+
+273
+00:12:27,465 --> 00:12:29,790
+You are not trying to change direction of it.
+
+274
+00:12:29,790 --> 00:12:30,970
+You are not trying to do anything.
+
+275
+00:12:30,970 --> 00:12:33,315
+You are just trying to get on board.
+
+276
+00:12:33,315 --> 00:12:35,450
+On this carousel that is playing out.
+
+277
+00:12:37,810 --> 00:12:38,610
+Current price.
+
+278
+00:12:41,110 --> 00:12:43,130
+Together with the expectation of the future.
+
+279
+00:12:43,130 --> 00:12:45,660
+And you will just act as the middle man.
+
+280
+00:12:45,660 --> 00:12:47,115
+And it just goes.
+
+281
+00:12:47,115 --> 00:12:48,905
+From expectation of future.
+
+282
+00:12:48,905 --> 00:12:50,015
+Back to current.
+
+283
+00:12:50,015 --> 00:12:51,845
+Current confirms the future.
+
+284
+00:12:51,845 --> 00:12:53,215
+Future confirms current.
+
+285
+00:12:53,215 --> 00:12:54,940
+Current confirms future.
+
+286
+00:12:54,940 --> 00:12:56,325
+Future confirms current.
+
+287
+00:12:56,325 --> 00:12:57,810
+It goes around and around.
+
+288
+00:12:57,810 --> 00:12:59,305
+And you are just sitting there in the middle.
+
+289
+00:12:59,305 --> 00:13:01,510
+Just seeing it exactly where it moves.
+
+290
+00:13:07,180 --> 00:13:08,750
+But to understand.
+
+291
+00:13:08,750 --> 00:13:11,240
+How it is moving.
+
+292
+00:13:12,740 --> 00:13:15,335
+You need to make it.
+
+293
+00:13:15,335 --> 00:13:16,020
+Subjective.
+
+294
+00:13:17,180 --> 00:13:19,785
+Your mind needs to be willing to.
+
+295
+00:13:19,785 --> 00:13:21,440
+Change very fast.
+
+296
+00:13:21,440 --> 00:13:23,325
+Change perspective very fast.
+
+297
+00:13:23,325 --> 00:13:25,180
+Change direction very fast.
+
+298
+00:13:25,180 --> 00:13:28,555
+You can't be stuck in one single idea.
+
+299
+00:13:28,555 --> 00:13:29,610
+It doesn't work like that.
+
+300
+00:13:29,610 --> 00:13:31,510
+You need to be sitting there.
+
+301
+00:13:31,510 --> 00:13:33,180
+Having a discussion.
+
+302
+00:13:33,180 --> 00:13:34,420
+With the market.
+
+303
+00:13:34,420 --> 00:13:38,020
+It is almost looking at a political debate.
+
+304
+00:13:38,020 --> 00:13:40,400
+They are bouncing back and forth.
+
+305
+00:13:40,400 --> 00:13:41,390
+Between different things.
+
+306
+00:13:41,390 --> 00:13:42,460
+All over the place.
+
+307
+00:13:42,460 --> 00:13:44,685
+And you are just trying to follow along.
+
+308
+00:13:44,685 --> 00:13:46,060
+With what everybody is saying.
+
+309
+00:13:47,920 --> 00:13:50,115
+And you need to actually be listening.
+
+310
+00:13:50,115 --> 00:13:51,375
+To the conversation.
+
+311
+00:13:51,375 --> 00:13:52,515
+So that means.
+
+312
+00:13:52,515 --> 00:13:54,225
+You can't just be watching the market.
+
+313
+00:13:54,225 --> 00:13:55,035
+And seeing it too.
+
+314
+00:13:55,035 --> 00:13:57,105
+No it doesn't work like that.
+
+315
+00:13:57,105 --> 00:13:58,605
+It doesn't.
+
+316
+00:13:58,605 --> 00:14:01,645
+And since you have decided to go through the six week program.
+
+317
+00:14:01,645 --> 00:14:04,450
+It is very important for me to say that.
+
+318
+00:14:04,450 --> 00:14:06,940
+This is not an objective model.
+
+319
+00:14:08,760 --> 00:14:09,860
+It is really not.
+
+320
+00:14:13,480 --> 00:14:15,895
+But in order for you to understand.
+
+321
+00:14:15,895 --> 00:14:17,635
+That it is subjective.
+
+322
+00:14:17,635 --> 00:14:19,200
+You need to first understand.
+
+323
+00:14:19,200 --> 00:14:20,925
+The objectiveness.
+
+324
+00:14:20,925 --> 00:14:21,960
+Behind it.
+
+325
+00:14:23,340 --> 00:14:24,870
+You need to understand.
+
+326
+00:14:24,870 --> 00:14:26,940
+That one, two, three.
+
+327
+00:14:26,940 --> 00:14:28,015
+And four, five.
+
+328
+00:14:28,015 --> 00:14:31,320
+They have all a different purpose.
+
+329
+00:14:31,320 --> 00:14:33,035
+They are different people.
+
+330
+00:14:33,035 --> 00:14:35,045
+They have different probabilities.
+
+331
+00:14:35,045 --> 00:14:36,470
+They have different jobs.
+
+332
+00:14:36,470 --> 00:14:37,805
+All of these things.
+
+333
+00:14:37,805 --> 00:14:39,815
+To set up in your mind.
+
+334
+00:14:39,815 --> 00:14:42,385
+Somebody that wants to do something.
+
+335
+00:14:42,385 --> 00:14:44,300
+And discuss with.
+
+336
+00:14:44,300 --> 00:14:46,510
+So number two wants to discuss with number three.
+
+337
+00:14:46,510 --> 00:14:47,700
+Or number one what to do.
+
+338
+00:14:50,650 --> 00:14:51,915
+And if you can do that.
+
+339
+00:14:51,915 --> 00:14:53,815
+Now you are just listening to a conversation.
+
+340
+00:14:53,815 --> 00:14:55,415
+And you are now my friend.
+
+341
+00:14:55,415 --> 00:14:56,735
+Just hopping on the flow.
+
+342
+00:14:56,735 --> 00:14:58,395
+You are in the middle of it all.
+
+343
+00:14:58,395 --> 00:14:59,915
+In the middle of the shit storm.
+
+344
+00:14:59,915 --> 00:15:02,065
+You are getting all the good stuff in there.
+
+345
+00:15:02,065 --> 00:15:04,805
+You are just following the carousel.
+
+346
+00:15:04,805 --> 00:15:05,945
+That goes around and around.
+
+347
+00:15:05,945 --> 00:15:08,170
+It becomes very very simple.
+
+348
+00:15:09,250 --> 00:15:11,245
+That right there is the best explanation.
+
+349
+00:15:11,245 --> 00:15:12,630
+Of the story you can ever get.
+
+350
+00:15:13,870 --> 00:15:15,160
+Instead of saying.
+
+351
+00:15:15,160 --> 00:15:16,290
+You just know.
+
+352
+00:15:17,910 --> 00:15:19,445
+Then I had this conversation.
+
+353
+00:15:19,445 --> 00:15:21,885
+With multiple high tier people.
+
+354
+00:15:21,885 --> 00:15:22,830
+In the group.
+
+355
+00:15:22,830 --> 00:15:23,470
+The other day.
+
+356
+00:15:25,890 --> 00:15:28,155
+Where they essentially all explained.
+
+357
+00:15:28,155 --> 00:15:30,135
+This is the craziest stuff.
+
+358
+00:15:30,135 --> 00:15:32,220
+That I used to get really pissed at you.
+
+359
+00:15:32,220 --> 00:15:32,750
+For saying.
+
+360
+00:15:32,750 --> 00:15:33,570
+You just know.
+
+361
+00:15:34,630 --> 00:15:37,140
+But now when I am sitting in this spot.
+
+362
+00:15:37,140 --> 00:15:38,810
+I can't explain.
+
+363
+00:15:38,810 --> 00:15:39,535
+Why I know.
+
+364
+00:15:39,535 --> 00:15:40,090
+I just know.
+
+365
+00:15:43,080 --> 00:15:44,760
+This is also a guy who has had.
+
+366
+00:15:46,260 --> 00:15:48,290
+60 green days in a row.
+
+367
+00:15:48,290 --> 00:15:48,840
+But.
+
+368
+00:15:50,260 --> 00:15:50,900
+But still.
+
+369
+00:15:52,460 --> 00:15:53,620
+It is pretty crazy.
+
+370
+00:15:53,620 --> 00:15:53,880
+Right?
+
+371
+00:15:55,640 --> 00:15:56,830
+And that is not just one.
+
+372
+00:15:56,830 --> 00:15:58,390
+Everybody is feeling that way.
+
+373
+00:15:58,390 --> 00:15:59,140
+They just know.
+
+374
+00:16:00,560 --> 00:16:02,465
+Literally I am having a problem.
+
+375
+00:16:02,465 --> 00:16:04,860
+And I am troubled right now.
+
+376
+00:16:04,860 --> 00:16:06,600
+Because I don't know what to teach.
+
+377
+00:16:09,340 --> 00:16:10,655
+I really don't know.
+
+378
+00:16:10,655 --> 00:16:12,740
+I can show them all kinds of things.
+
+379
+00:16:12,740 --> 00:16:13,620
+They are like yeah I know.
+
+380
+00:16:15,720 --> 00:16:16,900
+Yeah I know you know.
+
+381
+00:16:16,900 --> 00:16:19,095
+But I need to tell you something important here.
+
+382
+00:16:19,095 --> 00:16:20,140
+So you find some value.
+
+383
+00:16:20,140 --> 00:16:21,420
+So you are just not sitting around.
+
+384
+00:16:22,540 --> 00:16:23,320
+Now it is fine.
+
+385
+00:16:25,200 --> 00:16:26,050
+Good stuff.
+
+386
+00:16:26,050 --> 00:16:28,215
+And now they are all becoming scientists.
+
+387
+00:16:28,215 --> 00:16:29,500
+Of the market instead.
+
+388
+00:16:31,120 --> 00:16:32,505
+And that is.
+
+389
+00:16:32,505 --> 00:16:34,665
+One of the dreams I have had.
+
+390
+00:16:34,665 --> 00:16:37,210
+Really high tier individuals.
+
+391
+00:16:37,210 --> 00:16:38,610
+High IQ.
+
+392
+00:16:38,610 --> 00:16:40,610
+That develop their own things.
+
+393
+00:16:40,610 --> 00:16:42,605
+We have people developing indicators.
+
+394
+00:16:42,605 --> 00:16:44,735
+We have people developing own systems.
+
+395
+00:16:44,735 --> 00:16:45,910
+There was this guy.
+
+396
+00:16:45,910 --> 00:16:47,300
+He messaged me last night.
+
+397
+00:16:47,300 --> 00:16:48,180
+In the middle of the night.
+
+398
+00:16:49,840 --> 00:16:50,840
+He told me.
+
+399
+00:16:50,840 --> 00:16:53,175
+AJ I found something very powerful.
+
+400
+00:16:53,175 --> 00:16:53,895
+I looked into it.
+
+401
+00:16:53,895 --> 00:16:56,380
+It is the most powerful shit I have seen in a long time.
+
+402
+00:17:00,160 --> 00:17:02,010
+That stuff right there.
+
+403
+00:17:02,010 --> 00:17:03,095
+Is unbeatable.
+
+404
+00:17:03,095 --> 00:17:04,660
+That is one person.
+
+405
+00:17:04,660 --> 00:17:07,400
+We have many people that do that.
+
+406
+00:17:09,640 --> 00:17:10,595
+They just do it.
+
+407
+00:17:10,595 --> 00:17:11,375
+They just know.
+
+408
+00:17:11,375 --> 00:17:14,290
+They can create all kinds of things out of this.
+
+409
+00:17:14,290 --> 00:17:16,310
+And that is what I am trying to do here.
+
+410
+00:17:16,310 --> 00:17:17,210
+I am trying to make you.
+
+411
+00:17:17,210 --> 00:17:18,340
+Become better than me.
+
+412
+00:17:18,340 --> 00:17:20,620
+But I am also trying to make you understand.
+
+413
+00:17:22,620 --> 00:17:23,685
+How to utilize.
+
+414
+00:17:23,685 --> 00:17:25,290
+The market efficiently.
+
+415
+00:17:25,290 --> 00:17:26,855
+And also.
+
+416
+00:17:26,855 --> 00:17:28,405
+Adding to that.
+
+417
+00:17:28,405 --> 00:17:31,550
+You need to create your own.
+
+418
+00:17:31,550 --> 00:17:33,235
+Model with this.
+
+419
+00:17:33,235 --> 00:17:35,040
+Baseline information.
+
+420
+00:17:37,580 --> 00:17:38,540
+My foundation.
+
+421
+00:17:39,700 --> 00:17:40,660
+Your brain.
+
+422
+00:17:42,180 --> 00:17:43,160
+That is powerful.
+
+423
+00:17:45,240 --> 00:17:46,380
+No one else.
+
+424
+00:17:46,380 --> 00:17:49,210
+Will ever be able to access.
+
+425
+00:17:49,210 --> 00:17:50,565
+Your model.
+
+426
+00:17:50,565 --> 00:17:52,700
+No one else will be able to trade.
+
+427
+00:17:52,700 --> 00:17:53,850
+Just like you do.
+
+428
+00:17:53,850 --> 00:17:56,020
+They will not be able to see the market.
+
+429
+00:17:56,020 --> 00:17:56,785
+Just like you do.
+
+430
+00:17:56,785 --> 00:17:58,440
+You should take advantage of that.
+
+431
+00:18:00,180 --> 00:18:01,310
+You need to find.
+
+432
+00:18:01,310 --> 00:18:03,575
+What works for you in.
+
+433
+00:18:03,575 --> 00:18:04,780
+Essentially the model.
+
+434
+00:18:06,420 --> 00:18:07,385
+In this case.
+
+435
+00:18:07,385 --> 00:18:08,210
+I would say.
+
+436
+00:18:08,210 --> 00:18:09,755
+What works for you.
+
+437
+00:18:09,755 --> 00:18:13,480
+Is creating exactly what your brain.
+
+438
+00:18:14,600 --> 00:18:15,055
+Exactly.
+
+439
+00:18:15,055 --> 00:18:16,020
+What your brain.
+
+440
+00:18:18,260 --> 00:18:19,420
+Thinks.
+
+441
+00:18:19,420 --> 00:18:20,100
+Works.
+
+442
+00:18:23,260 --> 00:18:24,300
+That is it right there.
+
+443
+00:18:27,390 --> 00:18:27,995
+Alright.
+
+444
+00:18:27,995 --> 00:18:30,030
+Should we run into some charts here.
+
+445
+00:18:31,330 --> 00:18:31,970
+This is.
+
+446
+00:18:35,230 --> 00:18:36,095
+I am not.
+
+447
+00:18:36,095 --> 00:18:37,655
+The slide type of guy.
+
+448
+00:18:37,655 --> 00:18:39,790
+Now you saw three slides.
+
+449
+00:18:39,790 --> 00:18:42,105
+That is the best you will see from me.
+
+450
+00:18:42,105 --> 00:18:44,080
+I love painting on a chart.
+
+451
+00:18:44,080 --> 00:18:45,090
+To teach it.
+
+452
+00:18:46,590 --> 00:18:46,770
+So.
+
+453
+00:18:47,870 --> 00:18:48,970
+See you right there in a second.
+
+454
+00:18:51,410 --> 00:18:52,170
+Alright.
+
+455
+00:18:52,170 --> 00:18:54,310
+So you will get access to the.
+
+456
+00:18:55,870 --> 00:18:56,625
+The lecture.
+
+457
+00:18:56,625 --> 00:18:57,805
+As well that I have had.
+
+458
+00:18:57,805 --> 00:18:58,470
+With the.
+
+459
+00:19:00,230 --> 00:19:02,560
+With the members that joined up.
+
+460
+00:19:02,560 --> 00:19:04,325
+For the previous.
+
+461
+00:19:04,325 --> 00:19:06,260
+Focus group where.
+
+462
+00:19:06,260 --> 00:19:08,310
+They got to learn these lectures.
+
+463
+00:19:08,310 --> 00:19:09,050
+Inside of it.
+
+464
+00:19:10,810 --> 00:19:12,440
+But I will do the same thing.
+
+465
+00:19:12,440 --> 00:19:13,575
+For you guys here as well.
+
+466
+00:19:13,575 --> 00:19:15,590
+So you have access to both of them.
+
+467
+00:19:16,750 --> 00:19:17,970
+If I were to.
+
+468
+00:19:17,970 --> 00:19:19,265
+For some reason.
+
+469
+00:19:19,265 --> 00:19:21,205
+Mention something sort of differently.
+
+470
+00:19:21,205 --> 00:19:22,470
+You get double the value.
+
+471
+00:19:25,090 --> 00:19:26,195
+At this stage.
+
+472
+00:19:26,195 --> 00:19:27,130
+You should understand.
+
+473
+00:19:27,130 --> 00:19:27,870
+That we are in.
+
+474
+00:19:29,510 --> 00:19:30,310
+This right.
+
+475
+00:19:32,930 --> 00:19:34,645
+I know somebody.
+
+476
+00:19:34,645 --> 00:19:35,670
+Got pissed off.
+
+477
+00:19:35,670 --> 00:19:38,350
+That I drew over my name here.
+
+478
+00:19:38,350 --> 00:19:40,090
+Means you are in the right spot.
+
+479
+00:19:40,090 --> 00:19:42,455
+Because I got pissed off.
+
+480
+00:19:42,455 --> 00:19:43,530
+At myself for doing that.
+
+481
+00:19:43,530 --> 00:19:44,590
+And accepting the fact.
+
+482
+00:19:44,590 --> 00:19:45,210
+That I did that.
+
+483
+00:19:47,590 --> 00:19:48,550
+You have this.
+
+484
+00:19:48,550 --> 00:19:49,690
+One two three four five.
+
+485
+00:19:51,570 --> 00:19:52,110
+Right.
+
+486
+00:19:52,110 --> 00:19:53,805
+And we are going to do a little.
+
+487
+00:19:53,805 --> 00:19:56,140
+Some drawings here essentially.
+
+488
+00:19:56,140 --> 00:19:57,070
+The two.
+
+489
+00:19:58,930 --> 00:20:00,750
+Should do what at this stage.
+
+490
+00:20:00,750 --> 00:20:01,550
+You should know this.
+
+491
+00:20:01,550 --> 00:20:04,815
+The basic objective sequence.
+
+492
+00:20:04,815 --> 00:20:06,290
+Two runs into one.
+
+493
+00:20:07,750 --> 00:20:09,130
+Three should run into two.
+
+494
+00:20:11,070 --> 00:20:12,310
+Four and five.
+
+495
+00:20:12,310 --> 00:20:13,475
+Depending on.
+
+496
+00:20:13,475 --> 00:20:14,575
+Right.
+
+497
+00:20:14,575 --> 00:20:16,300
+If we run the two.
+
+498
+00:20:16,300 --> 00:20:17,935
+That is for the four and five.
+
+499
+00:20:17,935 --> 00:20:19,730
+The four and five can run itself.
+
+500
+00:20:21,290 --> 00:20:22,890
+Or it can run number three.
+
+501
+00:20:24,690 --> 00:20:25,715
+As you may see.
+
+502
+00:20:25,715 --> 00:20:27,410
+This is the entire sequence right here.
+
+503
+00:20:28,710 --> 00:20:29,740
+Right.
+
+504
+00:20:29,740 --> 00:20:31,135
+Makes sense.
+
+505
+00:20:31,135 --> 00:20:33,750
+This right here is the entire sequence.
+
+506
+00:20:33,750 --> 00:20:34,815
+And number one.
+
+507
+00:20:34,815 --> 00:20:36,855
+Again creates the three.
+
+508
+00:20:36,855 --> 00:20:37,530
+So.
+
+509
+00:20:40,130 --> 00:20:41,085
+This right here.
+
+510
+00:20:41,085 --> 00:20:42,390
+Is the objective sequence.
+
+511
+00:20:44,050 --> 00:20:46,285
+The objective sequence is.
+
+512
+00:20:46,285 --> 00:20:47,110
+Alright.
+
+513
+00:20:47,110 --> 00:20:48,350
+This has to happen.
+
+514
+00:20:48,350 --> 00:20:49,820
+This needs to go here.
+
+515
+00:20:49,820 --> 00:20:51,240
+Very squared up.
+
+516
+00:20:51,240 --> 00:20:53,690
+You should just know.
+
+517
+00:20:53,690 --> 00:20:55,035
+See what I mean.
+
+518
+00:20:55,035 --> 00:20:58,110
+That is essentially the sequence right here.
+
+519
+00:20:58,110 --> 00:20:59,450
+The objective one.
+
+520
+00:21:18,480 --> 00:21:20,105
+What I now will do.
+
+521
+00:21:20,105 --> 00:21:21,120
+Is create the.
+
+522
+00:21:22,520 --> 00:21:23,320
+Subjective one.
+
+523
+00:21:25,820 --> 00:21:26,860
+Listen to.
+
+524
+00:21:26,860 --> 00:21:28,710
+How I am outlining this stuff right here.
+
+525
+00:21:28,710 --> 00:21:28,900
+Alright.
+
+526
+00:21:31,440 --> 00:21:33,635
+Thinking through my process.
+
+527
+00:21:33,635 --> 00:21:34,605
+What am I.
+
+528
+00:21:34,605 --> 00:21:36,660
+How I am discussing with myself.
+
+529
+00:21:36,660 --> 00:21:37,740
+I am talking through it.
+
+530
+00:21:37,740 --> 00:21:39,815
+This is usually how it goes when I am sitting.
+
+531
+00:21:39,815 --> 00:21:40,875
+Streaming live.
+
+532
+00:21:40,875 --> 00:21:43,665
+I mean live price action inside the group.
+
+533
+00:21:43,665 --> 00:21:45,495
+And the back testing.
+
+534
+00:21:45,495 --> 00:21:47,495
+That we have very often.
+
+535
+00:21:47,495 --> 00:21:50,040
+This is my very thought process right here.
+
+536
+00:21:52,500 --> 00:21:53,360
+Two's job.
+
+537
+00:21:55,620 --> 00:21:56,915
+He might want to.
+
+538
+00:21:56,915 --> 00:21:58,060
+Run into one here.
+
+539
+00:21:59,200 --> 00:22:01,030
+That is what he wants to do.
+
+540
+00:22:01,030 --> 00:22:02,975
+So since he ran into one.
+
+541
+00:22:02,975 --> 00:22:05,610
+That means that now the number three is created.
+
+542
+00:22:05,610 --> 00:22:07,160
+And when three is created.
+
+543
+00:22:08,600 --> 00:22:09,645
+Based on the story.
+
+544
+00:22:09,645 --> 00:22:10,295
+And many things.
+
+545
+00:22:10,295 --> 00:22:11,940
+I think it is going to just.
+
+546
+00:22:11,940 --> 00:22:13,760
+Not run into the two here.
+
+547
+00:22:16,040 --> 00:22:17,220
+And when that happens.
+
+548
+00:22:17,220 --> 00:22:18,640
+That usually means that.
+
+549
+00:22:18,640 --> 00:22:19,670
+We are going to be bearish.
+
+550
+00:22:19,670 --> 00:22:21,345
+So we are looking for a new two.
+
+551
+00:22:21,345 --> 00:22:22,440
+To form into one.
+
+552
+00:22:25,120 --> 00:22:26,835
+Because the three essentially does.
+
+553
+00:22:26,835 --> 00:22:28,220
+This thing right here.
+
+554
+00:22:31,800 --> 00:22:33,495
+But to the downside.
+
+555
+00:22:33,495 --> 00:22:35,095
+So we have that.
+
+556
+00:22:35,095 --> 00:22:36,600
+And now that one.
+
+557
+00:22:36,600 --> 00:22:38,190
+Turns into the three.
+
+558
+00:22:38,190 --> 00:22:40,280
+Three runs into two in this case.
+
+559
+00:22:41,820 --> 00:22:43,610
+Which leads into four and five.
+
+560
+00:22:43,610 --> 00:22:45,110
+Four and five runs itself.
+
+561
+00:22:45,110 --> 00:22:46,615
+So we are bearish again.
+
+562
+00:22:46,615 --> 00:22:48,440
+That means we are looking for the next two.
+
+563
+00:22:50,480 --> 00:22:52,215
+To the downside in here.
+
+564
+00:22:52,215 --> 00:22:55,370
+And the number one is creating number three.
+
+565
+00:22:55,370 --> 00:22:57,320
+And that means that.
+
+566
+00:22:59,400 --> 00:23:00,705
+Whenever that happens.
+
+567
+00:23:00,705 --> 00:23:02,840
+Three should be running two.
+
+568
+00:23:02,840 --> 00:23:03,805
+Which also does.
+
+569
+00:23:03,805 --> 00:23:05,845
+And when that two is created.
+
+570
+00:23:05,845 --> 00:23:08,255
+That four and five is running.
+
+571
+00:23:08,255 --> 00:23:09,540
+In here.
+
+572
+00:23:09,540 --> 00:23:12,295
+And that four and five runs number three.
+
+573
+00:23:12,295 --> 00:23:13,910
+Which means that.
+
+574
+00:23:13,910 --> 00:23:15,365
+The next sequence.
+
+575
+00:23:15,365 --> 00:23:17,555
+That we are playing out with here.
+
+576
+00:23:17,555 --> 00:23:20,485
+Is bullish.
+
+577
+00:23:20,485 --> 00:23:21,970
+To the upside here.
+
+578
+00:23:21,970 --> 00:23:24,120
+So that should happen.
+
+579
+00:23:25,300 --> 00:23:26,965
+But two ran itself.
+
+580
+00:23:26,965 --> 00:23:28,240
+So now we are bearish again.
+
+581
+00:23:30,540 --> 00:23:31,850
+So that is a failed two.
+
+582
+00:23:31,850 --> 00:23:32,945
+So now we are actually.
+
+583
+00:23:32,945 --> 00:23:33,770
+Looking for a new two.
+
+584
+00:23:33,770 --> 00:23:35,060
+To form after the breathing.
+
+585
+00:23:35,060 --> 00:23:36,590
+That we just created.
+
+586
+00:23:36,590 --> 00:23:39,705
+And that will create the number three as well.
+
+587
+00:23:39,705 --> 00:23:41,540
+Which will create the number two.
+
+588
+00:23:43,580 --> 00:23:45,035
+And there it is.
+
+589
+00:23:45,035 --> 00:23:47,960
+So three should be running.
+
+590
+00:23:47,960 --> 00:23:49,520
+Now the two.
+
+591
+00:23:49,520 --> 00:23:51,000
+In which we don't.
+
+592
+00:23:51,000 --> 00:23:52,710
+So when we don't do that.
+
+593
+00:23:52,710 --> 00:23:54,420
+It is essentially saying running itself.
+
+594
+00:23:54,420 --> 00:23:55,820
+When it is running itself.
+
+595
+00:23:55,820 --> 00:23:57,735
+It is showing us bearish conditions.
+
+596
+00:23:57,735 --> 00:24:00,195
+So we will look for a new two here.
+
+597
+00:24:00,195 --> 00:24:01,440
+To create the.
+
+598
+00:24:03,920 --> 00:24:04,465
+One.
+
+599
+00:24:04,465 --> 00:24:06,620
+One will create the three.
+
+600
+00:24:06,620 --> 00:24:09,020
+Three will potentially run into two.
+
+601
+00:24:09,020 --> 00:24:09,735
+Which it does.
+
+602
+00:24:09,735 --> 00:24:10,990
+That creates four and five.
+
+603
+00:24:10,990 --> 00:24:12,095
+Four and five is created.
+
+604
+00:24:12,095 --> 00:24:13,860
+Four and five will potentially run into three.
+
+605
+00:24:16,240 --> 00:24:16,680
+Alright.
+
+606
+00:24:21,620 --> 00:24:23,865
+That is my thought process.
+
+607
+00:24:23,865 --> 00:24:26,360
+That is how my brain goes automatically.
+
+608
+00:24:26,360 --> 00:24:28,530
+Of course I am not speaking it out loud.
+
+609
+00:24:28,530 --> 00:24:29,000
+In the beginning.
+
+610
+00:24:30,420 --> 00:24:32,335
+That is also going to be your homework for later.
+
+611
+00:24:32,335 --> 00:24:34,020
+And I will talk more about that.
+
+612
+00:24:34,020 --> 00:24:35,780
+But what you instead have here.
+
+613
+00:24:40,140 --> 00:24:42,900
+Is now the subjective way.
+
+614
+00:24:45,280 --> 00:24:47,220
+Of seeing the market.
+
+615
+00:24:58,200 --> 00:25:00,060
+So the white lines in here.
+
+616
+00:25:01,080 --> 00:25:03,420
+That is the objective way.
+
+617
+00:25:04,760 --> 00:25:06,340
+Everything else is subjective.
+
+618
+00:25:07,560 --> 00:25:08,940
+And as you may see.
+
+619
+00:25:11,240 --> 00:25:13,360
+There are many many many opportunities.
+
+620
+00:25:14,620 --> 00:25:16,695
+This is what will spike.
+
+621
+00:25:16,695 --> 00:25:17,860
+Your brain.
+
+622
+00:25:18,980 --> 00:25:20,605
+This is what will completely shift.
+
+623
+00:25:20,605 --> 00:25:21,820
+Your perspective on things.
+
+624
+00:25:23,280 --> 00:25:25,630
+When you start to tap into the story.
+
+625
+00:25:25,630 --> 00:25:27,445
+Tap into the job.
+
+626
+00:25:27,445 --> 00:25:28,780
+Speak about.
+
+627
+00:25:28,780 --> 00:25:31,435
+What these numbers jobs are.
+
+628
+00:25:31,435 --> 00:25:33,910
+That is when you will get the bigger picture.
+
+629
+00:25:33,910 --> 00:25:35,045
+The broader picture.
+
+630
+00:25:35,045 --> 00:25:37,145
+You will be able to ask the question why.
+
+631
+00:25:37,145 --> 00:25:39,075
+And it will be able to answer you.
+
+632
+00:25:39,075 --> 00:25:40,435
+Because you understand.
+
+633
+00:25:40,435 --> 00:25:42,835
+That there is a story behind price.
+
+634
+00:25:42,835 --> 00:25:44,115
+And all of these numbers.
+
+635
+00:25:44,115 --> 00:25:46,080
+Are just trying to make sure.
+
+636
+00:25:46,080 --> 00:25:48,260
+That story goes into target.
+
+637
+00:25:50,940 --> 00:25:52,920
+They have all a purpose.
+
+638
+00:25:52,920 --> 00:25:54,035
+Together.
+
+639
+00:25:54,035 --> 00:25:55,350
+With one another.
+
+640
+00:25:55,350 --> 00:25:57,010
+But also for themselves.
+
+641
+00:25:57,010 --> 00:25:58,230
+And inside of that.
+
+642
+00:25:58,230 --> 00:25:59,510
+They have more for themselves.
+
+643
+00:25:59,510 --> 00:25:59,880
+Right?
+
+644
+00:26:01,660 --> 00:26:03,485
+So essentially what you can do here.
+
+645
+00:26:03,485 --> 00:26:04,160
+Is this.
+
+646
+00:26:10,100 --> 00:26:11,350
+Number one's job.
+
+647
+00:26:11,350 --> 00:26:12,200
+Is to get ran.
+
+648
+00:26:13,840 --> 00:26:15,725
+Number two's job.
+
+649
+00:26:15,725 --> 00:26:17,060
+Run one.
+
+650
+00:26:21,320 --> 00:26:22,460
+Number three's job.
+
+651
+00:26:24,980 --> 00:26:26,015
+Run two.
+
+652
+00:26:26,015 --> 00:26:26,600
+Run two.
+
+653
+00:26:28,980 --> 00:26:30,080
+Don't.
+
+654
+00:26:30,080 --> 00:26:31,740
+I'll get into that in a sec.
+
+655
+00:26:33,920 --> 00:26:35,320
+Number four and five's job.
+
+656
+00:26:42,310 --> 00:26:43,570
+Is to give direction.
+
+657
+00:26:44,570 --> 00:26:45,450
+Is to give direction.
+
+658
+00:26:45,450 --> 00:26:46,860
+What this essentially means.
+
+659
+00:26:46,860 --> 00:26:47,310
+Is.
+
+660
+00:26:48,550 --> 00:26:49,970
+If you look at these.
+
+661
+00:26:53,600 --> 00:26:54,660
+Which one.
+
+662
+00:26:54,660 --> 00:26:56,740
+Of these four situations.
+
+663
+00:26:58,740 --> 00:27:00,040
+Are the highest probability.
+
+664
+00:27:02,620 --> 00:27:03,840
+If you said two.
+
+665
+00:27:03,840 --> 00:27:04,840
+That is correct.
+
+666
+00:27:06,200 --> 00:27:07,655
+If you said three.
+
+667
+00:27:07,655 --> 00:27:08,875
+Less correct.
+
+668
+00:27:08,875 --> 00:27:10,435
+Four and five.
+
+669
+00:27:10,435 --> 00:27:11,540
+Not good enough.
+
+670
+00:27:13,360 --> 00:27:14,450
+If you said one.
+
+671
+00:27:14,450 --> 00:27:14,905
+Hey man.
+
+672
+00:27:14,905 --> 00:27:15,560
+You should literally.
+
+673
+00:27:16,900 --> 00:27:18,460
+You should consider giving up.
+
+674
+00:27:19,800 --> 00:27:21,150
+I'm just kidding.
+
+675
+00:27:21,150 --> 00:27:21,860
+So.
+
+676
+00:27:22,920 --> 00:27:24,380
+We understand that.
+
+677
+00:27:26,060 --> 00:27:27,840
+When the two is created.
+
+678
+00:27:27,840 --> 00:27:29,415
+It has one job.
+
+679
+00:27:29,415 --> 00:27:30,820
+And that is to run number one.
+
+680
+00:27:30,820 --> 00:27:33,980
+If it fails to do so.
+
+681
+00:27:35,140 --> 00:27:36,200
+That's why it's called.
+
+682
+00:27:36,200 --> 00:27:37,150
+A failed two.
+
+683
+00:27:37,150 --> 00:27:38,815
+Number three's job.
+
+684
+00:27:38,815 --> 00:27:40,285
+Is to run three.
+
+685
+00:27:40,285 --> 00:27:42,810
+Or not run three.
+
+686
+00:27:42,810 --> 00:27:45,810
+Or to not run two.
+
+687
+00:27:45,810 --> 00:27:46,885
+That means.
+
+688
+00:27:46,885 --> 00:27:49,010
+If it doesn't run two.
+
+689
+00:27:49,010 --> 00:27:50,320
+It's not a failed three.
+
+690
+00:27:53,870 --> 00:27:55,990
+If three doesn't run two.
+
+691
+00:27:55,990 --> 00:27:59,190
+It doesn't mean that the job has failed to do so,
+
+692
+00:27:59,190 --> 00:28:01,005
+because at the end of the day,
+
+693
+00:28:01,005 --> 00:28:06,530
+its job is to either run two or not two.
+
+694
+00:28:09,170 --> 00:28:16,970
+What it means is that is telling you right there that you can read based on what the three
+
+695
+00:28:16,970 --> 00:28:19,265
+is doing what the next thing is going to happen.
+
+696
+00:28:19,265 --> 00:28:27,270
+4 and 5 cannot fail because it can give direction through running 3 or running itself.
+
+697
+00:28:29,010 --> 00:28:36,510
+4 and 5 gives direction based on running 3 or 4 and 5 running itself.
+
+698
+00:28:38,650 --> 00:28:42,830
+When that happens, at that stage,
+
+699
+00:28:42,830 --> 00:28:46,390
+you also understand that hey,
+
+700
+00:28:46,390 --> 00:28:47,325
+wait a second.
+
+701
+00:28:47,325 --> 00:28:48,705
+4 and 5 can't fail.
+
+702
+00:28:48,705 --> 00:28:50,395
+It's just doing its purpose.
+
+703
+00:28:50,395 --> 00:28:51,370
+It's giving direction.
+
+704
+00:28:51,370 --> 00:28:56,150
+Number 3 can't fail because it should run two or it should not run two.
+
+705
+00:28:56,150 --> 00:28:59,920
+But if number 2 cannot seem to run into one,
+
+706
+00:28:59,920 --> 00:29:01,690
+it has failed with its purpose.
+
+707
+00:29:01,690 --> 00:29:10,165
+And now suddenly you have the idea behind why something is happening.
+
+708
+00:29:10,165 --> 00:29:12,795
+You can explain your way through price,
+
+709
+00:29:12,795 --> 00:29:13,935
+through words.
+
+710
+00:29:13,935 --> 00:29:16,085
+You can explain what is happening.
+
+711
+00:29:16,085 --> 00:29:18,705
+You can be able to talk through the market.
+
+712
+00:29:18,705 --> 00:29:20,280
+You're not only saying 1,
+
+713
+00:29:20,280 --> 00:29:21,140
+2, 3, 4, 5.
+
+714
+00:29:21,140 --> 00:29:22,340
+1, 2, 3, 4, 5.
+
+715
+00:29:22,340 --> 00:29:23,360
+1, 2, 3, 4, 5.
+
+716
+00:29:23,360 --> 00:29:25,025
+You're saying, 1 because of this.
+
+717
+00:29:25,025 --> 00:29:26,690
+2 because of this.
+
+718
+00:29:26,690 --> 00:29:28,215
+3 because of this.
+
+719
+00:29:28,215 --> 00:29:29,590
+4, 5, because of this.
+
+720
+00:29:31,030 --> 00:29:32,910
+So you should consider this.
+
+721
+00:29:32,910 --> 00:29:35,305
+If you say it's a 2, if I ask you,
+
+722
+00:29:35,305 --> 00:29:35,570
+Why?
+
+723
+00:29:37,030 --> 00:29:38,640
+Why do you think that is a 2?
+
+724
+00:29:38,640 --> 00:29:41,110
+You should be able to explain all the back end things,
+
+725
+00:29:41,110 --> 00:29:43,580
+why this and that, this and that.
+
+726
+00:29:43,580 --> 00:29:45,570
+You're certainly having a conversation about it.
+
+727
+00:29:47,810 --> 00:29:50,340
+Trading in the markets through my model,
+
+728
+00:29:50,340 --> 00:29:54,750
+it's about having a conversation with the market.
+
+729
+00:29:54,750 --> 00:29:56,080
+What is happening?
+
+730
+00:29:56,080 --> 00:29:57,700
+What is playing out?
+
+731
+00:29:57,700 --> 00:29:59,290
+How can I utilize this?
+
+732
+00:30:00,330 --> 00:30:01,580
+What does it want to do?
+
+733
+00:30:01,580 --> 00:30:02,800
+How does it want to move?
+
+734
+00:30:02,800 --> 00:30:04,240
+How does it want to give direction?
+
+735
+00:30:04,240 --> 00:30:07,440
+How does it want to... it's all about how,
+
+736
+00:30:07,440 --> 00:30:10,390
+why, how, why, how, why.
+
+737
+00:30:10,390 --> 00:30:12,150
+Balancing back and forth in between these two.
+
+738
+00:30:15,250 --> 00:30:17,310
+This is the numbers characteristic.
+
+739
+00:30:17,310 --> 00:30:20,370
+And as you can see, now you understand why I made them people.
+
+740
+00:30:22,730 --> 00:30:24,150
+Number one is just a,
+
+741
+00:30:24,150 --> 00:30:25,805
+you know, piece of shit.
+
+742
+00:30:25,805 --> 00:30:27,915
+You know, he sucks ass at everything.
+
+743
+00:30:27,915 --> 00:30:30,240
+It's a low-tier ICT mindset,
+
+744
+00:30:30,240 --> 00:30:31,440
+right?
+
+745
+00:30:31,440 --> 00:30:38,590
+Yes, he doesn't do anything but play games and hope that his dreams comes true.
+
+746
+00:30:38,590 --> 00:30:40,695
+He doesn't do anything about the situation.
+
+747
+00:30:40,695 --> 00:30:42,980
+That sucker gets ran over by everybody.
+
+748
+00:30:42,980 --> 00:30:46,670
+Number two, it's the strongest guy of them all.
+
+749
+00:30:48,030 --> 00:30:50,515
+He always wants to freaking run up,
+
+750
+00:30:50,515 --> 00:30:51,240
+take out one.
+
+751
+00:30:51,240 --> 00:30:54,370
+He always wants to get his job done.
+
+752
+00:30:54,370 --> 00:30:56,220
+No matter what the cost,
+
+753
+00:30:56,220 --> 00:30:58,085
+he's trying to get his job done.
+
+754
+00:30:58,085 --> 00:30:59,705
+He's going to argue very,
+
+755
+00:30:59,705 --> 00:31:00,725
+very hard for it.
+
+756
+00:31:00,725 --> 00:31:03,150
+Number three is more of the,
+
+757
+00:31:03,150 --> 00:31:09,920
+alright let me see what everybody wants and I'll just do whatever... what everybody wants.
+
+758
+00:31:09,920 --> 00:31:12,790
+And this is the dad of the situation.
+
+759
+00:31:12,790 --> 00:31:18,670
+He literally just says I'm gonna give you guys direction and you can fight to decide how
+
+760
+00:31:18,670 --> 00:31:19,370
+we're playing out.
+
+761
+00:31:21,670 --> 00:31:28,135
+That stuff right there is asking the question why enough times.
+
+762
+00:31:28,135 --> 00:31:29,130
+This is what happens.
+
+763
+00:31:30,650 --> 00:31:33,370
+You have many many many more opportunities.
+
+764
+00:31:35,910 --> 00:31:38,560
+It's a very important...
+
+765
+00:31:38,560 --> 00:31:44,310
+This is a very important key factor into understanding and seeing the market from the same
+
+766
+00:31:44,310 --> 00:31:46,250
+perspective as I do.
+
+767
+00:31:48,130 --> 00:31:51,240
+I have all these opportunities so many times.
+
+768
+00:31:51,240 --> 00:31:55,470
+I don't think you guys... if you have watched some lives that I've had I've actually just
+
+769
+00:31:55,470 --> 00:31:57,670
+posted one of the lives on YouTube so you can check it out.
+
+770
+00:31:59,410 --> 00:31:59,890
+But...
+
+771
+00:32:01,890 --> 00:32:05,450
+But in those things you will see me just drag out multiple situations.
+
+772
+00:32:06,970 --> 00:32:10,710
+That's one situation and we have another one that is doing this stuff.
+
+773
+00:32:11,750 --> 00:32:15,635
+And I just draw them out on the screen right next to the price.
+
+774
+00:32:15,635 --> 00:32:22,130
+The reason why I do that is to get my brain working together with...
+
+775
+00:32:22,130 --> 00:32:26,010
+If I ask the question why and what everybody wants to do,
+
+776
+00:32:26,010 --> 00:32:31,930
+I have essentially one of these things playing out inside my brain before it happens.
+
+777
+00:32:31,930 --> 00:32:37,855
+That's the expectation of the future together with the current price action.
+
+778
+00:32:37,855 --> 00:32:39,650
+We might be sitting here...
+
+779
+00:32:40,710 --> 00:32:42,415
+In price as we're going up.
+
+780
+00:32:42,415 --> 00:32:45,585
+And I'll play... I draw all these things out.
+
+781
+00:32:45,585 --> 00:32:48,860
+That's the expectation of future together with the current.
+
+782
+00:32:48,860 --> 00:32:52,670
+And I will act in here as the mailman when that happens.
+
+783
+00:32:52,670 --> 00:32:55,765
+And then I'll keep on reading the future expectation of price.
+
+784
+00:32:55,765 --> 00:33:03,030
+That means I'm always getting ready for what the next upcoming futuristic idea of market
+
+785
+00:33:03,030 --> 00:33:04,510
+structure is going to be.
+
+786
+00:33:04,510 --> 00:33:08,855
+And you can understand all of what the next swing is going to look like.
+
+787
+00:33:08,855 --> 00:33:10,705
+You're going to understand how it's going to look.
+
+788
+00:33:10,705 --> 00:33:12,100
+How it's going to move.
+
+789
+00:33:12,100 --> 00:33:13,955
+When it's going to turn around.
+
+790
+00:33:13,955 --> 00:33:15,410
+Where it's going to change direction.
+
+791
+00:33:15,410 --> 00:33:17,510
+All of these things just by counting to five.
+
+792
+00:33:19,750 --> 00:33:27,325
+You just have to think and make trading a story.
+
+793
+00:33:27,325 --> 00:33:28,350
+A book.
+
+794
+00:33:28,350 --> 00:33:29,670
+A predictable book.
+
+795
+00:33:31,250 --> 00:33:36,545
+And very soon you will see that every single day almost looks the same.
+
+796
+00:33:36,545 --> 00:33:38,980
+You will take the same old trades.
+
+797
+00:33:38,980 --> 00:33:42,430
+You will see this market in the same direction or way.
+
+798
+00:33:43,730 --> 00:33:49,195
+You will essentially be able to speak your way through price at all times.
+
+799
+00:33:49,195 --> 00:33:50,630
+Through consolidations.
+
+800
+00:33:50,630 --> 00:33:51,625
+Through this and that.
+
+801
+00:33:51,625 --> 00:33:53,070
+You'll make sense of everything.
+
+802
+00:33:53,070 --> 00:33:56,530
+And it also gets more fun reading price when you reach that point.
+
+803
+00:33:56,530 --> 00:34:01,730
+It gets a lot of fun digging deeper into creating these stories behind price.
+
+804
+00:34:03,510 --> 00:34:05,210
+You can take advantage of that shit.
+
+805
+00:34:09,450 --> 00:34:11,490
+So when it comes to this stuff.
+
+806
+00:34:11,490 --> 00:34:14,430
+What is going to happen in the next week.
+
+807
+00:34:15,650 --> 00:34:18,130
+Is we are going to go more into autism mode.
+
+808
+00:34:21,110 --> 00:34:23,050
+Because in that too.
+
+809
+00:34:46,300 --> 00:34:48,370
+What you just didn't know.
+
+810
+00:34:48,370 --> 00:34:50,880
+Was that this sequence right here.
+
+811
+00:34:52,700 --> 00:34:56,280
+That was just a smaller time frame sequence.
+
+812
+00:34:56,280 --> 00:34:57,340
+This entire thing.
+
+813
+00:34:59,140 --> 00:35:02,135
+This entire thing that I've drawn here.
+
+814
+00:35:02,135 --> 00:35:04,100
+Was just a smaller sequence.
+
+815
+00:35:06,300 --> 00:35:08,340
+Inside the number two.
+
+816
+00:35:08,340 --> 00:35:09,340
+In the higher sequence.
+
+817
+00:35:14,630 --> 00:35:16,135
+Activate your brain buddy.
+
+818
+00:35:16,135 --> 00:35:17,980
+Just don't sit and watch.
+
+819
+00:35:17,980 --> 00:35:19,470
+Let me say this again.
+
+820
+00:35:20,770 --> 00:35:22,670
+What we were drawing over here.
+
+821
+00:35:24,270 --> 00:35:28,490
+That was just a smaller time frame sequence playing out.
+
+822
+00:35:28,490 --> 00:35:30,690
+Inside the bigger sequence two.
+
+823
+00:35:33,450 --> 00:35:35,210
+That's multi time frame sequence.
+
+824
+00:35:38,780 --> 00:35:39,970
+That right there.
+
+825
+00:35:39,970 --> 00:35:42,235
+That's the multi time frame sequence.
+
+826
+00:35:42,235 --> 00:35:45,715
+And we are going to dig deeper into this stuff.
+
+827
+00:35:45,715 --> 00:35:49,650
+In the upcoming lecture next week.
+
+828
+00:35:49,650 --> 00:35:52,120
+Where we are going to jump into multi time frame sequences.
+
+829
+00:35:53,400 --> 00:35:54,695
+Again.
+
+830
+00:35:54,695 --> 00:35:57,205
+Take it one step at a time.
+
+831
+00:35:57,205 --> 00:35:59,820
+Really understand the number of characteristics.
+
+832
+00:35:59,820 --> 00:36:04,905
+Now you understand why you need to understand the number of characteristics.
+
+833
+00:36:04,905 --> 00:36:08,260
+In order for you to make sense out of this.
+
+834
+00:36:10,560 --> 00:36:14,315
+This is a very very important part.
+
+835
+00:36:14,315 --> 00:36:17,600
+For when it comes to multi time frame sequence.
+
+836
+00:36:17,600 --> 00:36:18,640
+Here up in the future.
+
+837
+00:36:20,080 --> 00:36:20,660
+It's...
+
+838
+00:36:21,840 --> 00:36:25,090
+Like I can't even explain how important this is.
+
+839
+00:36:25,090 --> 00:36:26,705
+Because if you don't understand this.
+
+840
+00:36:26,705 --> 00:36:29,140
+You will not understand the full idea.
+
+841
+00:36:29,140 --> 00:36:29,990
+Of my model.
+
+842
+00:36:29,990 --> 00:36:31,225
+Of the flow state.
+
+843
+00:36:31,225 --> 00:36:33,320
+Of the future expectation of price.
+
+844
+00:36:33,320 --> 00:36:36,000
+To give you sort of directions.
+
+845
+00:36:36,000 --> 00:36:38,770
+To give you sort of different paths to take.
+
+846
+00:36:38,770 --> 00:36:40,585
+Based on what the current price is doing.
+
+847
+00:36:40,585 --> 00:36:42,315
+What could be happening next.
+
+848
+00:36:42,315 --> 00:36:43,925
+What could be happening next.
+
+849
+00:36:43,925 --> 00:36:45,255
+That's what you are doing.
+
+850
+00:36:45,255 --> 00:36:47,340
+You are wanting to lean into price.
+
+851
+00:36:49,060 --> 00:36:51,885
+Based on what the job is for each number.
+
+852
+00:36:51,885 --> 00:36:55,110
+And if you do these enough times.
+
+853
+00:36:55,110 --> 00:36:56,415
+If you are smart.
+
+854
+00:36:56,415 --> 00:36:58,860
+And you might have already been asking you this.
+
+855
+00:36:58,860 --> 00:37:00,660
+Years after this very question.
+
+856
+00:37:00,660 --> 00:37:02,815
+If I read.
+
+857
+00:37:02,815 --> 00:37:04,980
+All the outcomes from the market.
+
+858
+00:37:06,120 --> 00:37:07,270
+Doesn't that mean.
+
+859
+00:37:07,270 --> 00:37:10,715
+Doesn't that mean I will be able to adapt into that very fast.
+
+860
+00:37:10,715 --> 00:37:13,380
+And be accurate with almost every single trade I take.
+
+861
+00:37:14,960 --> 00:37:15,440
+Yes.
+
+862
+00:37:19,100 --> 00:37:22,755
+If I am expecting every single situation that can come out of this.
+
+863
+00:37:22,755 --> 00:37:24,165
+And I know this looks like a lot.
+
+864
+00:37:24,165 --> 00:37:26,720
+But it doesn't feel like a lot when you are sitting watching.
+
+865
+00:37:26,720 --> 00:37:27,840
+And watching price.
+
+866
+00:37:30,180 --> 00:37:31,530
+It looks like a lot.
+
+867
+00:37:31,530 --> 00:37:32,755
+It looks very autistic.
+
+868
+00:37:32,755 --> 00:37:34,650
+But I promise you.
+
+869
+00:37:34,650 --> 00:37:37,705
+It's not a lot when you are sitting and watching it.
+
+870
+00:37:37,705 --> 00:37:39,440
+And when you burn this stuff into your brain.
+
+871
+00:37:39,440 --> 00:37:40,300
+That's why I say.
+
+872
+00:37:41,600 --> 00:37:42,780
+Breathing rooms for example.
+
+873
+00:37:44,180 --> 00:37:45,060
+You need.
+
+874
+00:37:46,180 --> 00:37:50,640
+To make sure that all these baseline informational points.
+
+875
+00:37:50,640 --> 00:37:52,445
+Need to sit inside your bones.
+
+876
+00:37:52,445 --> 00:37:55,345
+So you can essentially utilize this stuff.
+
+877
+00:37:55,345 --> 00:37:56,430
+At all times.
+
+878
+00:37:56,430 --> 00:37:57,145
+Whenever.
+
+879
+00:37:57,145 --> 00:37:57,820
+Where ever.
+
+880
+00:37:57,820 --> 00:38:00,080
+You can just jump into price.
+
+881
+00:38:00,080 --> 00:38:01,340
+Find the first two.
+
+882
+00:38:01,340 --> 00:38:02,965
+Bang found the two.
+
+883
+00:38:02,965 --> 00:38:04,610
+That means I will find everything else.
+
+884
+00:38:04,610 --> 00:38:06,545
+And bang bang bang you start connecting the dots.
+
+885
+00:38:06,545 --> 00:38:08,240
+And now you are almost reading price backwards.
+
+886
+00:38:12,310 --> 00:38:13,210
+Because.
+
+887
+00:38:13,210 --> 00:38:14,530
+You understand.
+
+888
+00:38:14,530 --> 00:38:16,720
+How everything is correlating.
+
+889
+00:38:16,720 --> 00:38:18,375
+The smaller time frames.
+
+890
+00:38:18,375 --> 00:38:19,965
+With the bigger time frames.
+
+891
+00:38:19,965 --> 00:38:22,340
+And the bigger time frames with the smaller time frames.
+
+892
+00:38:22,340 --> 00:38:25,765
+It all works together in a beautiful beautiful symphony.
+
+893
+00:38:25,765 --> 00:38:26,250
+And.
+
+894
+00:38:27,350 --> 00:38:29,855
+If you can't get your head around.
+
+895
+00:38:29,855 --> 00:38:30,410
+Understanding.
+
+896
+00:38:32,410 --> 00:38:34,270
+The job of each number.
+
+897
+00:38:35,690 --> 00:38:37,160
+You need to push yourself.
+
+898
+00:38:37,160 --> 00:38:38,415
+To actually do it.
+
+899
+00:38:38,415 --> 00:38:38,990
+Harder.
+
+900
+00:38:38,990 --> 00:38:40,325
+You need to do it more.
+
+901
+00:38:40,325 --> 00:38:43,490
+This is one of the most important parts.
+
+902
+00:38:43,490 --> 00:38:46,190
+Of these entire six weeks.
+
+903
+00:38:48,830 --> 00:38:49,840
+If you get.
+
+904
+00:38:49,840 --> 00:38:50,770
+If you can't.
+
+905
+00:38:50,770 --> 00:38:52,330
+Wrap your head around.
+
+906
+00:38:52,330 --> 00:38:54,330
+Understanding how prices.
+
+907
+00:38:54,330 --> 00:38:56,070
+Essentially playing out.
+
+908
+00:38:56,070 --> 00:38:56,930
+At all times.
+
+909
+00:39:00,360 --> 00:39:01,850
+You need to work harder.
+
+910
+00:39:01,850 --> 00:39:02,420
+Because you can.
+
+911
+00:39:03,640 --> 00:39:04,655
+I do it.
+
+912
+00:39:04,655 --> 00:39:06,560
+Multiple people in the focus group do it.
+
+913
+00:39:08,500 --> 00:39:09,620
+Because they are putting.
+
+914
+00:39:09,620 --> 00:39:10,970
+A lot of work.
+
+915
+00:39:10,970 --> 00:39:13,075
+To understand how these.
+
+916
+00:39:13,075 --> 00:39:14,360
+Things play out.
+
+917
+00:39:18,340 --> 00:39:19,685
+It's very very.
+
+918
+00:39:19,685 --> 00:39:21,215
+Very important.
+
+919
+00:39:21,215 --> 00:39:23,010
+That you understand.
+
+920
+00:39:23,010 --> 00:39:25,835
+And you are able to start to discuss.
+
+921
+00:39:25,835 --> 00:39:27,100
+With yourself.
+
+922
+00:39:27,100 --> 00:39:29,215
+How things are playing out.
+
+923
+00:39:29,215 --> 00:39:31,275
+Why it should play out.
+
+924
+00:39:31,275 --> 00:39:32,695
+Let the numbers.
+
+925
+00:39:32,695 --> 00:39:34,035
+Speak to one another.
+
+926
+00:39:34,035 --> 00:39:35,100
+Make the people.
+
+927
+00:39:35,100 --> 00:39:36,600
+Make the market come alive.
+
+928
+00:39:37,640 --> 00:39:39,870
+That's what you need to get out of this lecture.
+
+929
+00:39:39,870 --> 00:39:41,690
+If you are not getting anything else.
+
+930
+00:39:41,690 --> 00:39:43,900
+Make the market come alive.
+
+931
+00:39:43,900 --> 00:39:46,240
+Let the numbers speak to you.
+
+932
+00:39:46,240 --> 00:39:48,065
+Speak through the numbers.
+
+933
+00:39:48,065 --> 00:39:49,690
+What does he want to do?
+
+934
+00:39:49,690 --> 00:39:50,995
+Alright he wants to do this.
+
+935
+00:39:50,995 --> 00:39:52,175
+Sound like a madman.
+
+936
+00:39:52,175 --> 00:39:53,360
+Speak it out loud.
+
+937
+00:39:53,360 --> 00:39:54,260
+As a matter of fact.
+
+938
+00:39:54,260 --> 00:39:55,520
+That's one of the.
+
+939
+00:39:57,680 --> 00:39:58,490
+One of the.
+
+940
+00:39:58,490 --> 00:39:59,660
+Homeworks that you will be having.
+
+941
+00:40:01,180 --> 00:40:02,785
+And I will dig into that right now.
+
+942
+00:40:02,785 --> 00:40:04,455
+One of the.
+
+943
+00:40:04,455 --> 00:40:06,385
+Topics and important parts.
+
+944
+00:40:06,385 --> 00:40:08,400
+Is that from this point on.
+
+945
+00:40:08,400 --> 00:40:10,715
+You will draw out 1,2,3,4,5.
+
+946
+00:40:10,715 --> 00:40:12,035
+But your mind needs to think.
+
+947
+00:40:12,035 --> 00:40:13,245
+What does he want to do?
+
+948
+00:40:13,245 --> 00:40:14,280
+What does he want to do?
+
+949
+00:40:15,940 --> 00:40:17,170
+That's what you need to think.
+
+950
+00:40:17,170 --> 00:40:18,460
+Behind each number.
+
+951
+00:40:19,900 --> 00:40:21,120
+So from this point on.
+
+952
+00:40:22,160 --> 00:40:24,250
+You write out F2,2,3.
+
+953
+00:40:24,250 --> 00:40:25,220
+3,1,4,5.
+
+954
+00:40:25,220 --> 00:40:26,660
+When you are drawing out all these sequences.
+
+955
+00:40:28,020 --> 00:40:30,185
+But what I also want you to do.
+
+956
+00:40:30,185 --> 00:40:31,420
+Is say.
+
+957
+00:40:31,420 --> 00:40:33,455
+What is the back end?
+
+958
+00:40:33,455 --> 00:40:35,030
+What does he want to do?
+
+959
+00:40:35,030 --> 00:40:36,680
+Why did he do that?
+
+960
+00:40:36,680 --> 00:40:39,005
+You have to ask yourself that question.
+
+961
+00:40:39,005 --> 00:40:41,025
+Many, many, many, many times.
+
+962
+00:40:41,025 --> 00:40:43,560
+And this stuff will come automatically as well.
+
+963
+00:40:43,560 --> 00:40:46,260
+But you need to force that shit into your brain.
+
+964
+00:40:47,680 --> 00:40:49,140
+That's one topic of the homework.
+
+965
+00:40:50,660 --> 00:40:52,060
+The second topic.
+
+966
+00:40:52,060 --> 00:40:53,000
+Of the homework.
+
+967
+00:40:53,000 --> 00:40:54,700
+Will again be.
+
+968
+00:40:56,040 --> 00:40:57,365
+So first and foremost.
+
+969
+00:40:57,365 --> 00:40:59,490
+Turn numbers into words.
+
+970
+00:40:59,490 --> 00:41:00,840
+Make it a story.
+
+971
+00:41:01,960 --> 00:41:02,840
+Ask the question.
+
+972
+00:41:02,840 --> 00:41:03,040
+Why?
+
+973
+00:41:04,300 --> 00:41:06,575
+I want you to do that with at least.
+
+974
+00:41:06,575 --> 00:41:07,580
+500 sequences.
+
+975
+00:41:08,820 --> 00:41:11,110
+This time not only draw 1,2,3,4,5.
+
+976
+00:41:11,110 --> 00:41:11,930
+Brain dead.
+
+977
+00:41:11,930 --> 00:41:13,065
+Now I want you to say.
+
+978
+00:41:13,065 --> 00:41:14,190
+Why would that be a 2?
+
+979
+00:41:14,190 --> 00:41:15,585
+Why would that be a 1?
+
+980
+00:41:15,585 --> 00:41:18,780
+Every time you write a number on the chart.
+
+981
+00:41:18,780 --> 00:41:21,100
+Your question should come up popping.
+
+982
+00:41:21,100 --> 00:41:21,680
+Bang.
+
+983
+00:41:21,680 --> 00:41:22,060
+Why?
+
+984
+00:41:23,300 --> 00:41:24,230
+Every time.
+
+985
+00:41:24,230 --> 00:41:25,215
+Every time.
+
+986
+00:41:25,215 --> 00:41:27,165
+And I know it sounds annoying.
+
+987
+00:41:27,165 --> 00:41:27,880
+Tedious.
+
+988
+00:41:27,880 --> 00:41:31,600
+And it doesn't sound like it's worth it.
+
+989
+00:41:31,600 --> 00:41:32,970
+I promise you.
+
+990
+00:41:32,970 --> 00:41:35,850
+The people that are willing to do that stuff.
+
+991
+00:41:35,850 --> 00:41:38,910
+They will understand the story faster than everybody else.
+
+992
+00:41:38,910 --> 00:41:40,585
+They will not get stuck in the story.
+
+993
+00:41:40,585 --> 00:41:42,120
+Which at least.
+
+994
+00:41:42,120 --> 00:41:43,515
+50% of you will.
+
+995
+00:41:43,515 --> 00:41:45,700
+Because you will not be doing this homework enough.
+
+996
+00:41:47,020 --> 00:41:48,650
+50% of the people.
+
+997
+00:41:48,650 --> 00:41:49,300
+Will say.
+
+998
+00:41:49,300 --> 00:41:50,655
+Alright but I did.
+
+999
+00:41:50,655 --> 00:41:53,640
+I just did barely enough.
+
+1000
+00:41:54,880 --> 00:41:55,500
+Hey man.
+
+1001
+00:41:55,500 --> 00:41:56,795
+Who are you doing this for?
+
+1002
+00:41:56,795 --> 00:41:58,135
+Are you doing that for yourself?
+
+1003
+00:41:58,135 --> 00:41:59,160
+Or are you doing it for me?
+
+1004
+00:42:01,520 --> 00:42:04,330
+Are you understanding trading and learning trading for me?
+
+1005
+00:42:04,330 --> 00:42:05,470
+Or for yourself?
+
+1006
+00:42:05,470 --> 00:42:06,700
+Which one do you want?
+
+1007
+00:42:09,860 --> 00:42:10,805
+At the end of the day.
+
+1008
+00:42:10,805 --> 00:42:12,575
+I can give you exactly what to do.
+
+1009
+00:42:12,575 --> 00:42:14,710
+But I'm not going to stick my thumb up your ass.
+
+1010
+00:42:14,710 --> 00:42:15,660
+Because you don't do it.
+
+1011
+00:42:17,540 --> 00:42:18,580
+So that means.
+
+1012
+00:42:20,340 --> 00:42:20,810
+If you want to get your shit done.
+
+1013
+00:42:20,810 --> 00:42:22,115
+Just do it.
+
+1014
+00:42:22,115 --> 00:42:23,440
+Work your ass off.
+
+1015
+00:42:24,460 --> 00:42:26,860
+Turn the numbers into words.
+
+1016
+00:42:26,860 --> 00:42:30,240
+Every time you put a number.
+
+1017
+00:42:30,240 --> 00:42:31,390
+On your chart.
+
+1018
+00:42:31,390 --> 00:42:33,100
+Over these 500 sequences.
+
+1019
+00:42:34,100 --> 00:42:35,465
+Ask yourself the question.
+
+1020
+00:42:35,465 --> 00:42:36,360
+Why?
+
+1021
+00:42:36,360 --> 00:42:37,160
+How?
+
+1022
+00:42:38,380 --> 00:42:40,005
+How should it play out?
+
+1023
+00:42:40,005 --> 00:42:42,005
+Why would it play out?
+
+1024
+00:42:42,005 --> 00:42:44,165
+I'm talking every number.
+
+1025
+00:42:44,165 --> 00:42:47,740
+The only one you can't necessarily speak about.
+
+1026
+00:42:47,740 --> 00:42:48,360
+Is number one.
+
+1027
+00:42:48,360 --> 00:42:50,400
+Because his job is to literally get ran.
+
+1028
+00:42:52,640 --> 00:42:53,970
+But every single else.
+
+1029
+00:42:53,970 --> 00:42:55,960
+Every single opportunity else.
+
+1030
+00:42:55,960 --> 00:42:56,760
+There is there.
+
+1031
+00:42:57,780 --> 00:42:59,050
+Those things.
+
+1032
+00:42:59,050 --> 00:43:01,980
+You need to speak out the why.
+
+1033
+00:43:03,120 --> 00:43:04,560
+When you put out.
+
+1034
+00:43:04,560 --> 00:43:06,595
+Three and four or five.
+
+1035
+00:43:06,595 --> 00:43:08,565
+You should draw out.
+
+1036
+00:43:08,565 --> 00:43:09,860
+On your screen.
+
+1037
+00:43:11,160 --> 00:43:12,130
+On your screen.
+
+1038
+00:43:12,130 --> 00:43:13,435
+You should draw out.
+
+1039
+00:43:13,435 --> 00:43:15,865
+The different opportunities that you can see.
+
+1040
+00:43:15,865 --> 00:43:16,520
+Come out of that.
+
+1041
+00:43:17,740 --> 00:43:18,450
+The numbers characteristics.
+
+1042
+00:43:18,450 --> 00:43:19,640
+And explain why.
+
+1043
+00:43:20,920 --> 00:43:21,520
+That means.
+
+1044
+00:43:23,240 --> 00:43:24,580
+This is what it can look like.
+
+1045
+00:43:26,140 --> 00:43:27,170
+You have this.
+
+1046
+00:43:27,170 --> 00:43:27,885
+In price.
+
+1047
+00:43:27,885 --> 00:43:29,280
+Price does that.
+
+1048
+00:43:29,280 --> 00:43:30,275
+A two.
+
+1049
+00:43:30,275 --> 00:43:30,780
+Immediately.
+
+1050
+00:43:32,220 --> 00:43:33,075
+It should pop in.
+
+1051
+00:43:33,075 --> 00:43:33,595
+Why?
+
+1052
+00:43:33,595 --> 00:43:36,070
+It does that still for me to this day.
+
+1053
+00:43:36,070 --> 00:43:37,100
+Why would that be a two?
+
+1054
+00:43:39,100 --> 00:43:40,270
+Because of this and that.
+
+1055
+00:43:40,270 --> 00:43:41,800
+But I need to confirm it.
+
+1056
+00:43:47,740 --> 00:43:48,420
+Now you have that three.
+
+1057
+00:43:51,690 --> 00:43:53,175
+But that three can do.
+
+1058
+00:43:53,175 --> 00:43:53,630
+This.
+
+1059
+00:44:00,890 --> 00:44:02,110
+And that two.
+
+1060
+00:44:02,110 --> 00:44:03,880
+Or that three in here.
+
+1061
+00:44:03,880 --> 00:44:04,390
+Right.
+
+1062
+00:44:05,850 --> 00:44:07,505
+That is sitting up top.
+
+1063
+00:44:07,505 --> 00:44:09,875
+That created a four or five down here.
+
+1064
+00:44:09,875 --> 00:44:11,170
+Which means that it can go.
+
+1065
+00:44:15,810 --> 00:44:16,210
+Right.
+
+1066
+00:44:20,080 --> 00:44:22,035
+It should actually do that.
+
+1067
+00:44:22,035 --> 00:44:23,280
+But it can also go this.
+
+1068
+00:44:43,200 --> 00:44:44,080
+See what is happening.
+
+1069
+00:44:46,000 --> 00:44:47,955
+Based around what that two did.
+
+1070
+00:44:47,955 --> 00:44:50,020
+I just created three different scenarios.
+
+1071
+00:44:50,020 --> 00:44:51,005
+That price can do.
+
+1072
+00:44:51,005 --> 00:44:52,480
+It can play out in this way.
+
+1073
+00:44:55,880 --> 00:44:56,640
+In a four.
+
+1074
+00:44:56,640 --> 00:44:58,640
+And it becomes larger and larger and larger.
+
+1075
+00:44:58,640 --> 00:45:00,120
+It becomes more and more opportunity.
+
+1076
+00:45:03,000 --> 00:45:04,315
+Do you see them?
+
+1077
+00:45:04,315 --> 00:45:05,315
+Four and five.
+
+1078
+00:45:05,315 --> 00:45:06,415
+Four and five can run itself.
+
+1079
+00:45:06,415 --> 00:45:07,100
+Create another two.
+
+1080
+00:45:07,100 --> 00:45:07,675
+Run lower.
+
+1081
+00:45:07,675 --> 00:45:08,960
+But that two can also pay to go higher.
+
+1082
+00:45:10,140 --> 00:45:11,010
+We have the four and five.
+
+1083
+00:45:11,010 --> 00:45:12,280
+That just immediately runs that three.
+
+1084
+00:45:12,280 --> 00:45:14,730
+And we would most likely have a sequence up top here to go higher.
+
+1085
+00:45:14,730 --> 00:45:16,575
+That three decided not to run two.
+
+1086
+00:45:16,575 --> 00:45:18,470
+And then instead it tried to run lower.
+
+1087
+00:45:18,470 --> 00:45:19,120
+But it didn't.
+
+1088
+00:45:19,120 --> 00:45:20,740
+And then we created that two to run higher instead.
+
+1089
+00:45:22,660 --> 00:45:23,900
+That is what you need to do.
+
+1090
+00:45:23,900 --> 00:45:25,490
+This is what you need to practice on.
+
+1091
+00:45:25,490 --> 00:45:27,200
+When it comes to the story.
+
+1092
+00:45:27,200 --> 00:45:28,525
+Numbers characteristics.
+
+1093
+00:45:28,525 --> 00:45:29,900
+All of these suckers.
+
+1094
+00:45:31,860 --> 00:45:33,980
+Very very very important stuff.
+
+1095
+00:45:35,800 --> 00:45:37,455
+So I want you to do this.
+
+1096
+00:45:37,455 --> 00:45:39,255
+To a 100% degree.
+
+1097
+00:45:39,255 --> 00:45:40,900
+Really dig deeper into it.
+
+1098
+00:45:40,900 --> 00:45:42,220
+500 sequences.
+
+1099
+00:45:42,220 --> 00:45:43,280
+Play them out.
+
+1100
+00:45:43,280 --> 00:45:44,810
+Play the different opportunities,
+
+1101
+00:45:44,810 --> 00:45:45,925
+situations out.
+
+1102
+00:45:45,925 --> 00:45:48,295
+And work your ass off to get there.
+
+1103
+00:45:48,295 --> 00:45:49,645
+With that said.
+
+1104
+00:45:49,645 --> 00:45:51,715
+Good luck with this weeks homework.
+
+1105
+00:45:51,715 --> 00:45:54,370
+I am always available in the chat room.
+
+1106
+00:45:54,370 --> 00:45:56,115
+If you have any questions.
+
+1107
+00:45:56,115 --> 00:45:56,710
+And what not.
+
+1108
+00:45:56,710 --> 00:46:00,300
+If you ask me a question that will be taught in the lecture.
+
+1109
+00:46:00,300 --> 00:46:02,055
+I will most likely just.
+
+1110
+00:46:02,055 --> 00:46:04,135
+Re-guide you into the lecture again.
+
+1111
+00:46:04,135 --> 00:46:05,100
+Watch it again.
+
+1112
+00:46:05,100 --> 00:46:06,230
+Watch it again.
+
+1113
+00:46:06,230 --> 00:46:10,510
+I haven't had to do this till this day.
+
+1114
+00:46:10,510 --> 00:46:11,500
+When I record this stuff.
+
+1115
+00:46:13,060 --> 00:46:13,500
+But.
+
+1116
+00:46:15,480 --> 00:46:17,025
+I will definitely say that.
+
+1117
+00:46:17,025 --> 00:46:17,780
+I have been.
+
+1118
+00:46:19,060 --> 00:46:20,400
+Very focused on.
+
+1119
+00:46:22,340 --> 00:46:23,785
+Seeing what your progress is.
+
+1120
+00:46:23,785 --> 00:46:24,570
+At all times.
+
+1121
+00:46:24,570 --> 00:46:26,100
+But for now it looks pretty good.
+
+1122
+00:46:27,380 --> 00:46:29,450
+People don't seem to have too many questions.
+
+1123
+00:46:29,450 --> 00:46:31,360
+Actually no questions so far.
+
+1124
+00:46:31,360 --> 00:46:32,355
+About the model.
+
+1125
+00:46:32,355 --> 00:46:33,805
+Which means they are putting in the work.
+
+1126
+00:46:33,805 --> 00:46:35,400
+I know this stuff works.
+
+1127
+00:46:35,400 --> 00:46:36,285
+Because I have done it.
+
+1128
+00:46:36,285 --> 00:46:37,140
+I am still doing it.
+
+1129
+00:46:37,140 --> 00:46:39,390
+I am doing it the exact same way.
+
+1130
+00:46:39,390 --> 00:46:40,850
+You are learning exactly.
+
+1131
+00:46:40,850 --> 00:46:41,800
+How I think.
+
+1132
+00:46:41,800 --> 00:46:42,555
+How I operate.
+
+1133
+00:46:42,555 --> 00:46:43,350
+How I trade.
+
+1134
+00:46:43,350 --> 00:46:45,100
+Of course I have more things to it.
+
+1135
+00:46:46,400 --> 00:46:48,525
+But this is the baseline foundation.
+
+1136
+00:46:48,525 --> 00:46:52,400
+You will never be able to 100% trade like I do.
+
+1137
+00:46:52,400 --> 00:46:53,620
+But this is the foundation.
+
+1138
+00:46:53,620 --> 00:46:56,655
+On which every single show sequence.
+
+1139
+00:46:56,655 --> 00:46:57,570
+Model.
+
+1140
+00:46:57,570 --> 00:46:58,695
+Idea.
+
+1141
+00:46:58,695 --> 00:47:00,550
+Framework is built upon.
+
+1142
+00:47:00,550 --> 00:47:01,680
+This stuff right here.
+
+1143
+00:47:03,840 --> 00:47:05,040
+And as you can see.
+
+1144
+00:47:06,420 --> 00:47:08,440
+We might be sitting in here.
+
+1145
+00:47:09,680 --> 00:47:11,495
+That is where we are sitting right now.
+
+1146
+00:47:11,495 --> 00:47:12,185
+Right.
+
+1147
+00:47:12,185 --> 00:47:14,635
+And I created all these different opportunities.
+
+1148
+00:47:14,635 --> 00:47:15,060
+Out of it.
+
+1149
+00:47:16,700 --> 00:47:17,675
+We are here.
+
+1150
+00:47:17,675 --> 00:47:20,135
+We don't know what is going to happen over here.
+
+1151
+00:47:20,135 --> 00:47:20,700
+Right?
+
+1152
+00:47:22,020 --> 00:47:24,600
+We are predicting the future.
+
+1153
+00:47:24,600 --> 00:47:25,340
+Of price.
+
+1154
+00:47:26,580 --> 00:47:27,660
+That is why.
+
+1155
+00:47:27,660 --> 00:47:29,175
+It is kicking ass.
+
+1156
+00:47:29,175 --> 00:47:30,380
+With market structure.
+
+1157
+00:47:31,680 --> 00:47:34,340
+That's why this is going to take over market structure.
+
+1158
+00:47:36,100 --> 00:47:37,540
+Welcome to the shit show.
+
+1159
+00:47:37,540 --> 00:47:38,815
+Enjoy your week.
+
+1160
+00:47:38,815 --> 00:47:39,940
+Hard ass work.
+
+1161
+00:47:39,940 --> 00:47:40,610
+Beats.
+
+1162
+00:47:40,610 --> 00:47:41,305
+Talent.
+
+1163
+00:47:41,305 --> 00:47:42,645
+Every single time.
+
+1164
+00:47:42,645 --> 00:47:43,720
+Talk to y'all in a bit.
